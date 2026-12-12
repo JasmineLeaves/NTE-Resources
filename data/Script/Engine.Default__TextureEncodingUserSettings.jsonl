@@ -1,0 +1,1 @@
+{"kind":"GameplayAsset","object":"/Script/Engine.Default__TextureEncodingUserSettings","class":"/Script/Engine.TextureEncodingUserSettings","outer":"/Script/Engine","is_default":true,"coverage":"loaded_reflected_values_only","values":{"ForceEncodeSpeed":{"value":255,"name":"ETextureEncodeSpeedOverride::Disabled"}}}

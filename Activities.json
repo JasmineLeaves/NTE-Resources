@@ -1,0 +1,39 @@
+{
+  "Version": 1,
+  "Enabled": true,
+  "UtcOffsetMinutes": 480,
+  "ResetHour": 4,
+  "StaminaCapacity": 120,
+  "StaminaRecoverySeconds": 360,
+  "SignInRewards": [
+    [{ "TemplateId": "SkillUpMaterial_01_lv1", "Quantity": 1 }],
+    [{ "TemplateId": "SkillUpMaterial_01_lv1", "Quantity": 2 }],
+    [{ "TemplateId": "SkillUpMaterial_01_lv1", "Quantity": 3 }],
+    [{ "TemplateId": "SkillUpMaterial_01_lv1", "Quantity": 4 }],
+    [{ "TemplateId": "SkillUpMaterial_01_lv1", "Quantity": 5 }],
+    [{ "TemplateId": "SkillUpMaterial_01_lv1", "Quantity": 6 }],
+    [{ "TemplateId": "SkillUpMaterial_01_lv1", "Quantity": 7 }]
+  ],
+  "Commissions": [
+    { "Id": "local-daily-login", "Period": "daily", "Event": "login", "Target": 1,
+      "Rewards": [{ "TemplateId": "SkillUpMaterial_01_lv1", "Quantity": 1 }] },
+    { "Id": "local-daily-stamina", "Period": "daily", "Event": "stamina.spend", "Target": 40,
+      "Rewards": [{ "TemplateId": "SkillUpMaterial_01_lv1", "Quantity": 2 }] },
+    { "Id": "local-weekly-signin", "Period": "weekly", "Event": "signin", "Target": 3,
+      "Rewards": [{ "TemplateId": "SkillUpMaterial_01_lv1", "Quantity": 5 }] }
+  ],
+  "Activities": [
+    { "Id": "local-signin-2026", "StartsUtc": "2026-01-01T00:00:00Z", "EndsUtc": "2027-01-01T00:00:00Z",
+      "Event": "signin", "Milestones": [
+        { "Id": "first", "Target": 1, "Rewards": [{ "TemplateId": "SkillUpMaterial_01_lv1", "Quantity": 1 }] },
+        { "Id": "three", "Target": 3, "Rewards": [{ "TemplateId": "SkillUpMaterial_01_lv1", "Quantity": 3 }] }
+      ] }
+  ],
+  "StaminaActions": [
+    { "Id": "local-practice", "Cost": 20, "Rewards": [{ "TemplateId": "SkillUpMaterial_01_lv1", "Quantity": 1 }] }
+  ],
+  "MailTemplates": [
+    { "Id": "local-welcome", "Title": "MintServer 本地示例奖励", "Body": "这是一份 MintServer 本地示例奖励。领取后可在背包查看雏鸟的希冀。",
+      "LifetimeSeconds": 604800, "Rewards": [{ "TemplateId": "SkillUpMaterial_01_lv1", "Quantity": 5 }] }
+  ]
+}

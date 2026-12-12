@@ -1,0 +1,1 @@
+{"kind":"ClassDefaults","object":"/Script/HTGame.Default__FindSpawnScaleObj_Param","class":"/Script/HTGame.FindSpawnScaleObj_Param","outer":"/Script/HTGame","is_default":true,"coverage":"loaded_reflected_values_only","values":{"SpawnScale":{"X":1,"Y":1,"Z":1},"NormalSacleHalfHeight":95,"fMaxTargetSizeScale":1,"fMinTargetSizeScale":1}}

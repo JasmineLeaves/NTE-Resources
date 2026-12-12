@@ -1,0 +1,1 @@
+{"kind":"ClassDefaults","object":"/Script/HTGame.Default__NotifyState_DisableMotionMatching","class":"/Script/HTGame.NotifyState_DisableMotionMatching","outer":"/Script/HTGame","is_default":true,"coverage":"loaded_reflected_values_only","values":{"bDisableMMWhenInterrupted":true,"bShowDebugInfo":false}}

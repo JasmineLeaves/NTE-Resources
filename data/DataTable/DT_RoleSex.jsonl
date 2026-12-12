@@ -1,0 +1,3 @@
+{"kind":"DataTable","object":"/Game/DataTable/DT_RoleSex.DT_RoleSex","row_type":"/Script/HTGame.RoleSexData","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"female","values":{"CharacterID":"1051"}}
+{"row":"male","values":{"CharacterID":"1046"}}

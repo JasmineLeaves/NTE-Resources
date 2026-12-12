@@ -1,0 +1,2 @@
+{"kind":"DataTable","object":"/Game/DataTable/Drum/DT_DrumPlayLevelData.DT_DrumPlayLevelData","row_type":"/Script/HTGame.DrumPlayLevelData","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"NewRow","values":{"bNeedShow":false,"UpgradeNote":0,"UpgradeWorldLevel":-1,"UpgradeLevelLimit":-1,"UpgradeWorldLevelLimit":-1,"BrokenQuestID":"None","DescArray":[],"BrokenDescArray":[],"AwardDropID":"None","BrokenAwardDropID":"None"}}

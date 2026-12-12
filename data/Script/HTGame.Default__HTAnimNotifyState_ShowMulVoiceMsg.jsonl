@@ -1,0 +1,1 @@
+{"kind":"ClassDefaults","object":"/Script/HTGame.Default__HTAnimNotifyState_ShowMulVoiceMsg","class":"/Script/HTGame.HTAnimNotifyState_ShowMulVoiceMsg","outer":"/Script/HTGame","is_default":true,"coverage":"loaded_reflected_values_only","values":{"MsgType":{"value":0,"name":"EVoiceMsgType::Sequence"},"Msg":[],"bEndMsgIfExitState":false}}

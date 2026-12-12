@@ -1,0 +1,2 @@
+{"kind":"DataTable","object":"/Game/DataTable/Gashapon/DT_GashaponBaseDataConfig.DT_GashaponBaseDataConfig","row_type":"/Script/HTGame.GashaponBaseDataConfig","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"1","values":{"CurrencyID":"DSDshop_RaffleTickets","OneCurrencyNum":1,"TenCurrencyNum":10,"ReplacementID":"Fons","ReplacementFraction":4000}}

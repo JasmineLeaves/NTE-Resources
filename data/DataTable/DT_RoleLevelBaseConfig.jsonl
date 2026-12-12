@@ -1,0 +1,2 @@
+{"kind":"DataTable","object":"/Game/DataTable/DT_RoleLevelBaseConfig.DT_RoleLevelBaseConfig","row_type":"/Script/HTGame.RoleLevelBaseConfig","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"1","values":{"InitMaxWorldLevel":0,"RoleLevelLimit":60,"ConversionCapitalID":"gold","ConversionRatio":10,"MinRestorWorldLevel":3,"BrokenAwardDropID":"None","LevelRedPointTag":"Redpoint.Menu.RoleLevelReward","AjustWorldLevelCD":86400,"LevelStageNum":10,"FunctionUnlockId":"WorldLevelReward","FunctionUnlockTechID":"LevelReward","BrokenQuestTechID":"LevelBreak"}}

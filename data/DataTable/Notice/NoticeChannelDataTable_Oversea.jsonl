@@ -1,0 +1,33 @@
+{"kind":"DataTable","object":"/Game/DataTable/Notice/NoticeChannelDataTable_Oversea.NoticeChannelDataTable_Oversea","row_type":"/Script/HTGame.NoticeChannelConfig","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"Default","values":{"Description":"默认","URLPostfix":"/Notice/default/Notice.json"}}
+{"row":"0","values":{"Description":"iOS","URLPostfix":"/Notice/0/Notice.json"}}
+{"row":"1","values":{"Description":"onestore","URLPostfix":"/Notice/1/Notice.json"}}
+{"row":"3","values":{"Description":"Huawei","URLPostfix":"/Notice/3/Notice.json"}}
+{"row":"4","values":{"Description":"Google","URLPostfix":"/Notice/4/Notice.json"}}
+{"row":"5","values":{"Description":"amazon","URLPostfix":"/Notice/5/Notice.json"}}
+{"row":"6","values":{"Description":"samsungapps","URLPostfix":"/Notice/6/Notice.json"}}
+{"row":"7","values":{"Description":"huaweiappgallery","URLPostfix":"/Notice/7/Notice.json"}}
+{"row":"8","values":{"Description":"apt","URLPostfix":"/Notice/8/Notice.json"}}
+{"row":"9","values":{"Description":"蓝叠","URLPostfix":"/Notice/9/Notice.json"}}
+{"row":"10","values":{"Description":"Android官网包","URLPostfix":"/Notice/10/Notice.json"}}
+{"row":"11","values":{"Description":"PC官网包","URLPostfix":"/Notice/11/Notice.json"}}
+{"row":"12","values":{"Description":"小米","URLPostfix":"/Notice/12/Notice.json"}}
+{"row":"13","values":{"Description":"Honor","URLPostfix":"/Notice/13/Notice.json"}}
+{"row":"14","values":{"Description":"xsolla","URLPostfix":"/Notice/14/Notice.json"}}
+{"row":"15","values":{"Description":"samsung","URLPostfix":"/Notice/15/Notice.json"}}
+{"row":"16","values":{"Description":"razer","URLPostfix":"/Notice/16/Notice.json"}}
+{"row":"44","values":{"Description":"razer客户端支付【新梦诛-东南亚】","URLPostfix":"/Notice/44/Notice.json"}}
+{"row":"49","values":{"Description":"steam","URLPostfix":"/Notice/49/Notice.json"}}
+{"row":"67","values":{"Description":"PS4","URLPostfix":"/Notice/67/Notice.json"}}
+{"row":"68","values":{"Description":"PS5","URLPostfix":"/Notice/68/Notice.json"}}
+{"row":"69","values":{"Description":"MAC","URLPostfix":"/Notice/69/Notice.json"}}
+{"row":"70","values":{"Description":"web网页储值","URLPostfix":"/Notice/70/Notice.json"}}
+{"row":"71","values":{"Description":"RuStore","URLPostfix":"/Notice/71/Notice.json"}}
+{"row":"109","values":{"Description":"海外web网页活动","URLPostfix":"/Notice/109/Notice.json"}}
+{"row":"111","values":{"Description":"PC端谷歌支付包","URLPostfix":"/Notice/111/Notice.json"}}
+{"row":"113","values":{"Description":"PC端VK Play渠道包","URLPostfix":"/Notice/113/Notice.json"}}
+{"row":"118","values":{"Description":"海外二测新加坡PC官方","URLPostfix":"/Notice/118/Notice.json"}}
+{"row":"119","values":{"Description":"海外二测港澳台PC官方","URLPostfix":"/Notice/119/Notice.json"}}
+{"row":"120","values":{"Description":"海外二测谷歌","URLPostfix":"/Notice/120/Notice.json"}}
+{"row":"121","values":{"Description":"异环海外媒体PC 渠道","URLPostfix":"/Notice/121/Notice.json"}}
+{"row":"154","values":{"Description":"","URLPostfix":"/Notice/154/Notice.json"}}

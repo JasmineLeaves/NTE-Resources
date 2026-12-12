@@ -1,0 +1,5 @@
+{"kind":"DataTable","object":"/Game/DataTable/Racing/DT_RacingPVPMap.DT_RacingPVPMap","row_type":"/Script/HTGame.RacingPVPMapData","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"DLC_RT_C1","values":{"TracksID":["DLC_RT_C1_F","DLC_RT_C1_R"]}}
+{"row":"DLC_RT_C2","values":{"TracksID":["DLC_RT_C2_F"]}}
+{"row":"DLC_RT_C2_Racing","values":{"TracksID":["DLC_RT_C2_Racing"]}}
+{"row":"XL_map_bigworld_test","values":{"TracksID":["Track001_03_pvp","Track003_02_pvp","Track004_06_pvp","Track005_04_pvp"]}}

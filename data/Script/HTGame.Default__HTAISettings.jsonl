@@ -1,0 +1,1 @@
+{"kind":"ClassDefaults","object":"/Script/HTGame.Default__HTAISettings","class":"/Script/HTGame.HTAISettings","outer":"/Script/HTGame","is_default":true,"coverage":"loaded_reflected_values_only","values":{"bOverrideAttributeID":false,"AttributeID":"None","bOverrideDropGroupID":false,"DropGroupID":"None","bOverrideDropRollID":false,"DropRollID":"None"}}

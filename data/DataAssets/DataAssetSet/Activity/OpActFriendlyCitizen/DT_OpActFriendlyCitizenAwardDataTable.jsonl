@@ -1,0 +1,7 @@
+{"kind":"DataTable","object":"/Game/DataAssets/DataAssetSet/Activity/OpActFriendlyCitizen/DT_OpActFriendlyCitizenAwardDataTable.DT_OpActFriendlyCitizenAwardDataTable","row_type":"/Script/HTGame.OpActFriendlyCitizenAwardData","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"1","values":{"UniqueID":0,"ReqScore":50,"DropID":"drop_opactfriendly_lv1"}}
+{"row":"2","values":{"UniqueID":1,"ReqScore":100,"DropID":"drop_opactfriendly_lv2"}}
+{"row":"3","values":{"UniqueID":2,"ReqScore":200,"DropID":"drop_opactfriendly_lv3"}}
+{"row":"4","values":{"UniqueID":3,"ReqScore":300,"DropID":"drop_opactfriendly_lv4"}}
+{"row":"5","values":{"UniqueID":4,"ReqScore":400,"DropID":"drop_opactfriendly_lv5"}}
+{"row":"6","values":{"UniqueID":5,"ReqScore":500,"DropID":"drop_opactfriendly_lv6"}}

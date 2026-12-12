@@ -1,0 +1,1 @@
+{"kind":"ClassDefaults","object":"/Script/HTGame.Default__BidKingRecordObject","class":"/Script/HTGame.BidKingRecordObject","outer":"/Script/HTGame","is_default":true,"coverage":"loaded_reflected_values_only","values":{"RecordData":{"Timestamp":0,"CloneID":"None","CharacterID":"None","ResultType":0,"TotalValue":0,"MaxBid":0,"Income":0}}}

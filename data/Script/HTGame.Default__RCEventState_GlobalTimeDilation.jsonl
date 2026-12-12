@@ -1,0 +1,1 @@
+{"kind":"ClassDefaults","object":"/Script/HTGame.Default__RCEventState_GlobalTimeDilation","class":"/Script/HTGame.RCEventState_GlobalTimeDilation","outer":"/Script/HTGame","is_default":true,"coverage":"loaded_reflected_values_only","values":{"_super":{"CurDuration":0},"StartTimeDilation":0.300000012,"EndTimeDilation":1,"ProgressCurve":null}}

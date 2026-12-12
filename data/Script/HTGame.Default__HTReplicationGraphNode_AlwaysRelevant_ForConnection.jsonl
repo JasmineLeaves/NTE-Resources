@@ -1,0 +1,1 @@
+{"kind":"ClassDefaults","object":"/Script/HTGame.Default__HTReplicationGraphNode_AlwaysRelevant_ForConnection","class":"/Script/HTGame.HTReplicationGraphNode_AlwaysRelevant_ForConnection","outer":"/Script/HTGame","is_default":true,"coverage":"loaded_reflected_values_only","values":{"_super":{"_super":{"_super":{"AllChildNodes":[]}},"PastRelevantActors":[]}}}

@@ -1,0 +1,1 @@
+{"kind":"ClassDefaults","object":"/Script/HTGame.Default__NotifyState_CumulateAdditionalCooldown","class":"/Script/HTGame.NotifyState_CumulateAdditionalCooldown","outer":"/Script/HTGame","is_default":true,"coverage":"loaded_reflected_values_only","values":{"AnimTimeConvertToCDRatio":{"Value":1,"curve":{"CurveTable":null,"RowName":"None"},"RegistryType":{"Name":"None"}}}}

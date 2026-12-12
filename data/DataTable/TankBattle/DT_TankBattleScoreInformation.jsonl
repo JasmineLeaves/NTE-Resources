@@ -1,0 +1,10 @@
+{"kind":"DataTable","object":"/Game/DataTable/TankBattle/DT_TankBattleScoreInformation.DT_TankBattleScoreInformation","row_type":"/Script/HTGame.TankBattleScoreInformation","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"TankBattleBehavior_01","values":{"ScoreType":{"value":0,"name":"ETankBattleScoreType::Kill"},"Conditions":{"Count":1,"Amount":0,"ID":""},"score":100}}
+{"row":"TankBattleBehavior_02_1","values":{"ScoreType":{"value":1,"name":"ETankBattleScoreType::EarlyKill"},"Conditions":{"Count":1,"Amount":3,"ID":""},"score":400}}
+{"row":"TankBattleBehavior_02_2","values":{"ScoreType":{"value":2,"name":"ETankBattleScoreType::BattleAreaKill"},"Conditions":{"Count":1,"Amount":0,"ID":""},"score":80}}
+{"row":"TankBattleBehavior_03","values":{"ScoreType":{"value":3,"name":"ETankBattleScoreType::DamageAmount"},"Conditions":{"Count":1,"Amount":1000,"ID":""},"score":80}}
+{"row":"TankBattleBehavior_04_1","values":{"ScoreType":{"value":4,"name":"ETankBattleScoreType::PickItem"},"Conditions":{"Count":1,"Amount":0,"ID":"TankBattleBox_Bullet"},"score":50}}
+{"row":"TankBattleBehavior_04_2","values":{"ScoreType":{"value":4,"name":"ETankBattleScoreType::PickItem"},"Conditions":{"Count":1,"Amount":0,"ID":"TankBattleBox_Defense"},"score":75}}
+{"row":"TankBattleBehavior_04_3","values":{"ScoreType":{"value":4,"name":"ETankBattleScoreType::PickItem"},"Conditions":{"Count":1,"Amount":0,"ID":"TankBattleBox_Functional"},"score":75}}
+{"row":"TankBattleBehavior_04_4","values":{"ScoreType":{"value":4,"name":"ETankBattleScoreType::PickItem"},"Conditions":{"Count":1,"Amount":0,"ID":"TankBattleBox_Airdrop"},"score":300}}
+{"row":"TankBattleBehavior_05","values":{"ScoreType":{"value":7,"name":"ETankBattleScoreType::CommonResult"},"Conditions":{"Count":1,"Amount":0,"ID":""},"score":1500}}

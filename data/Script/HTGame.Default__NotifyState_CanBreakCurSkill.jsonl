@@ -1,0 +1,1 @@
+{"kind":"ClassDefaults","object":"/Script/HTGame.Default__NotifyState_CanBreakCurSkill","class":"/Script/HTGame.NotifyState_CanBreakCurSkill","outer":"/Script/HTGame","is_default":true,"coverage":"loaded_reflected_values_only","values":{"BreakSkillTypes":[],"bCacheInput":false,"CacheInputTime":0.300000012,"MaxCacheInputTriggerDeltaTime":-1,"SavedSkills":[]}}

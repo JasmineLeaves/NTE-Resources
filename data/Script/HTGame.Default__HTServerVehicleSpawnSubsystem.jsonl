@@ -1,0 +1,1 @@
+{"kind":"ClassDefaults","object":"/Script/HTGame.Default__HTServerVehicleSpawnSubsystem","class":"/Script/HTGame.HTServerVehicleSpawnSubsystem","outer":"/Script/HTGame","is_default":true,"coverage":"loaded_reflected_values_only","values":{"RefreshInterval":0.300000012,"HTMassVehicleSpawner":null,"HTServerModeDebugVehicleActor":null,"ServerVehicleSpawnDatas":[]}}

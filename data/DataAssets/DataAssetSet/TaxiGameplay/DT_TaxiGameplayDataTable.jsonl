@@ -1,0 +1,2 @@
+{"kind":"DataTable","object":"/Game/DataAssets/DataAssetSet/TaxiGameplay/DT_TaxiGameplayDataTable.DT_TaxiGameplayDataTable","row_type":"/Script/HTGame.TaxiGameplayOrderData","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"TaxiOrder001","values":{"TaxiOrderID":"TaxiOrder001","SpecialEventType":{"value":0,"name":"ETaxiGameplaySpecialEventType::ETaxiGameplaySpecialEventType_Null"},"bRandomGuest":true,"GuestLocationID":"test_Target001","bRandomGuestTarget":true,"GuestTargetLocationID":"test_Target002","OrderStateQuestMap":[],"Prop":100,"ConsumeStamina":0}}

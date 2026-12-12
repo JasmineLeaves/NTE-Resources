@@ -1,0 +1,1 @@
+{"kind":"ClassDefaults","object":"/Script/HTGame.Default__HTGroupAISM_Vehicle_Back","class":"/Script/HTGame.HTGroupAISM_Vehicle_Back","outer":"/Script/HTGame","is_default":true,"coverage":"loaded_reflected_values_only","values":{"_super":{"Transitions":[{"object":"/Script/HTGame.HTGroupAISMT_Vehicle_ToWait","index":6730}],"TickCheckTransitions":[],"EventCheckTransitions":[]}}}

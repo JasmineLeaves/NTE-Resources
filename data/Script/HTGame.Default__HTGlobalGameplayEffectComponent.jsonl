@@ -1,0 +1,1 @@
+{"kind":"ClassDefaults","object":"/Script/HTGame.Default__HTGlobalGameplayEffectComponent","class":"/Script/HTGame.HTGlobalGameplayEffectComponent","outer":"/Script/HTGame","is_default":true,"coverage":"loaded_reflected_values_only","values":{"CheckSourceDeath":true,"CheckSourceUnequip":true,"OnlyMainCharacterTriggered":false,"NonSourceRemoveAll":false}}

@@ -1,0 +1,2 @@
+{"kind":"DataTable","object":"/Game/DataTable/Vehicle/DT_DynamicLevelInstanceHoldActor.DT_DynamicLevelInstanceHoldActor","row_type":"/Script/HTGame.DynamicLevelInstanceHoldActorConfig","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"Vehicle054","values":{"VehicleDLC":{"asset_path":"/Game/Blueprints/Vehicle/Vehicle_054/DLC_Vehicle_054.DLC_Vehicle_054","value":{"AssetPath":{"PackageName":"/Game/Blueprints/Vehicle/Vehicle_054/DLC_Vehicle_054","AssetName":"DLC_Vehicle_054"},"SubPathString":""}},"LoadDistance":20000}}

@@ -1,0 +1,1 @@
+{"kind":"ClassDefaults","object":"/Script/HTGame.Default__HTGamepadTouchpadSubsystem","class":"/Script/HTGame.HTGamepadTouchpadSubsystem","outer":"/Script/HTGame","is_default":true,"coverage":"loaded_reflected_values_only","values":{"Config":{"bEnabled":true,"Layout":{"value":1,"name":"EHTGamepadTouchpadLayout::Vertical6"},"TouchpadResolution":{"X":1920,"Y":1080}}}}

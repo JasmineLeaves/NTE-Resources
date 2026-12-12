@@ -1,0 +1,1 @@
+{"kind":"ClassDefaults","object":"/Script/HTGame.Default__AnHunReactionSeventhGEComp","class":"/Script/HTGame.AnHunReactionSeventhGEComp","outer":"/Script/HTGame","is_default":true,"coverage":"loaded_reflected_values_only","values":{"ExcludedDamageGENames":["GE_Reaction_4_new_1042_Damage","Buff_Reaction_4_new"],"CharacterID":"1042"}}

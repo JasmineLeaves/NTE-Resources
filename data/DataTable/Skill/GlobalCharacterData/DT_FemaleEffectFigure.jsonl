@@ -1,0 +1,8 @@
+{"kind":"CurveTable","object":"/Game/DataTable/Skill/GlobalCharacterData/DT_FemaleEffectFigure.DT_FemaleEffectFigure","class":"/Script/Engine.CurveTable","row_map_offset":48,"curve_mode":"SimpleCurves","layout":"validated_native_candidate"}
+{"row":"Female_Leve2","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":0,"Keys":[{"Time":1,"Value":8}]}}
+{"row":"Female_Leve3","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":0,"Keys":[{"Time":1,"Value":1}]}}
+{"row":"Female_Leve4_1","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":0,"Keys":[{"Time":1,"Value":1}]}}
+{"row":"Female_Leve4_2","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":0,"Keys":[{"Time":1,"Value":0.00150000001}]}}
+{"row":"Female_Leve5","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":0,"Keys":[{"Time":1,"Value":0.5}]}}
+{"row":"Female_Extra1_1","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":0,"Keys":[{"Time":1,"Value":0.119999997}]}}
+{"row":"Female_Extra1_2","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":0,"Keys":[{"Time":1,"Value":20}]}}

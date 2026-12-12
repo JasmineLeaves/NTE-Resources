@@ -1,0 +1,1 @@
+{"kind":"ClassDefaults","object":"/Script/HTGame.Default__HTPlayerVoiceSubsystem","class":"/Script/HTGame.HTPlayerVoiceSubsystem","outer":"/Script/HTGame","is_default":true,"coverage":"loaded_reflected_values_only","values":{"LastPlayingAudioEvent":null,"HPVoiceEventData":{"EventType":{"value":0,"name":"NoEvent"},"TriggerCharacter":null}}}

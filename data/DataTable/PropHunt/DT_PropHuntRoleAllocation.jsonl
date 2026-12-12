@@ -1,0 +1,2 @@
+{"kind":"DataTable","object":"/Game/DataTable/PropHunt/DT_PropHuntRoleAllocation.DT_PropHuntRoleAllocation","row_type":"/Script/HTGame.PropHuntRoleAllocation","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"1","values":{"PropCount":5,"HuntCount":1,"PropWinCount":1,"PropDrawCount":0,"DrawRate":0,"WinRate":1}}

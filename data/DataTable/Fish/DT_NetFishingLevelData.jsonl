@@ -1,0 +1,9 @@
+{"kind":"DataTable","object":"/Game/DataTable/Fish/DT_NetFishingLevelData.DT_NetFishingLevelData","row_type":"/Script/HTGame.NetFishingLevelData","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"2","values":{"NeedFishingExp":850,"SkillPoints":1,"Gifts":["Annulith:60","CharacterUpMaterial_lv3:5","OrdinaryMonMaterial_01_lv1:5"]}}
+{"row":"3","values":{"NeedFishingExp":1350,"SkillPoints":1,"Gifts":["Annulith:60","WeaponUpMaterial_lv3:5","OrdinaryMonMaterial_02_lv1:5"]}}
+{"row":"4","values":{"NeedFishingExp":1900,"SkillPoints":2,"Gifts":["DiceNormal:1","Gold:50000","OrdinaryMonMaterial_03_lv1:5"]}}
+{"row":"5","values":{"NeedFishingExp":2900,"SkillPoints":2,"Gifts":["Annulith:80","Fons:40000","OrdinaryMonMaterial_04_lv1:5"]}}
+{"row":"6","values":{"NeedFishingExp":3860,"SkillPoints":2,"Gifts":["DiceNormal:1","CharacterUpMaterial_lv3:8","Common_material_01:8"]}}
+{"row":"7","values":{"NeedFishingExp":4600,"SkillPoints":3,"Gifts":["DiceNormal:2","WeaponUpMaterial_lv3:8","Common_material_01:8"]}}
+{"row":"8","values":{"NeedFishingExp":5450,"SkillPoints":3,"Gifts":["SpecialGift_ticket:1","Gold:80000","Common_material_02:8"]}}
+{"row":"9","values":{"NeedFishingExp":6300,"SkillPoints":3,"Gifts":["SpecialGift_ticket:1","Fons:60000","Common_material_01:8"]}}

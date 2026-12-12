@@ -1,0 +1,17 @@
+{"kind":"CurveTable","object":"/Game/DataTable/Skill/GlobalCharacterData/DT_KuharaEffectFigure.DT_KuharaEffectFigure","class":"/Script/Engine.CurveTable","row_map_offset":48,"curve_mode":"SimpleCurves","layout":"validated_native_candidate"}
+{"row":"Buff_Kuhara_Seed_Duration","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":5}]}}
+{"row":"Buff_Kuhara_Bud_Duration","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":25}]}}
+{"row":"Kuhara_BudBoom_CoefAddL4","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":0.5}]}}
+{"row":"Kuhara_Seed_CoefAddL2","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":1}]}}
+{"row":"Kuhara_DmgUp_L5","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":0.0799999982}]}}
+{"row":"Buff_Kuhara_TargetActivateSkillDmg_CD","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":5}]}}
+{"row":"Kuhara_DmgResistDownNature","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":-0.100000001}]}}
+{"row":"Kuhara_BudBoomAddQEnergy","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":40}]}}
+{"row":"Buff_Kuhara_Seed_AtkUp","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":0.0500000007}]}}
+{"row":"Kuhara_BudBoomTreat_Coef","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":0.0500000007}]}}
+{"row":"Melee_Heterochrome_Show","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":27}]}}
+{"row":"BranchPower_Heterochrome_Show","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":3.5}]}}
+{"row":"Branch_Heterochrome_Show","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":8}]}}
+{"row":"Skill_Heterochrome_Show","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":12}]}}
+{"row":"Kuhara_BudBoom_CoefAddUltraSkill","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":4}]}}
+{"row":"Kuhara_BudBoom_EnergyCoefAddUltraSkill","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":4}]}}

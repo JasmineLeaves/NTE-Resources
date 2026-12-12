@@ -1,0 +1,4 @@
+{"kind":"DataTable","object":"/Game/DataTable/DT_ViewerInteractionReward.DT_ViewerInteractionReward","row_type":"/Script/HTGame.ViewerInteractionRewardData","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"ViewerInteraction1","values":{"RewardDropID":"drop_SpecialGift_elyms1"}}
+{"row":"ViewerInteraction2","values":{"RewardDropID":"drop_SpecialGift_elyms2"}}
+{"row":"ViewerInteraction3","values":{"RewardDropID":"drop_SpecialGift_elyms3"}}

@@ -1,0 +1,13 @@
+{"kind":"DataTable","object":"/Game/DataTable/Equipment/DT_EquipmentShapeFeatureData.DT_EquipmentShapeFeatureData","row_type":"/Script/HTGame.EquipmentShapeFeatureData","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"EquipmentGeometry_Hen2","values":{"Shape":[{"X":0,"Y":0},{"X":0,"Y":1}],"FirstGridDeltaPos":{"X":0,"Y":0}}}
+{"row":"EquipmentGeometry_Shu2","values":{"Shape":[{"X":0,"Y":0},{"X":1,"Y":0}],"FirstGridDeltaPos":{"X":0,"Y":0}}}
+{"row":"EquipmentGeometry_Hen3","values":{"Shape":[{"X":0,"Y":0},{"X":0,"Y":-1},{"X":0,"Y":1}],"FirstGridDeltaPos":{"X":1,"Y":0}}}
+{"row":"EquipmentGeometry_Shu3","values":{"Shape":[{"X":0,"Y":0},{"X":-1,"Y":0},{"X":1,"Y":0}],"FirstGridDeltaPos":{"X":0,"Y":1}}}
+{"row":"EquipmentGeometry_Hen4","values":{"Shape":[{"X":0,"Y":0},{"X":0,"Y":-1},{"X":0,"Y":1},{"X":0,"Y":2}],"FirstGridDeltaPos":{"X":1,"Y":0}}}
+{"row":"EquipmentGeometry_Shu4","values":{"Shape":[{"X":0,"Y":0},{"X":-1,"Y":0},{"X":1,"Y":0},{"X":2,"Y":0}],"FirstGridDeltaPos":{"X":0,"Y":1}}}
+{"row":"EquipmentGeometry_ZhiJiao1","values":{"Shape":[{"X":0,"Y":0},{"X":1,"Y":0},{"X":1,"Y":1}],"FirstGridDeltaPos":{"X":0,"Y":0}}}
+{"row":"EquipmentGeometry_ZhiJiao2","values":{"Shape":[{"X":0,"Y":0},{"X":0,"Y":1},{"X":1,"Y":0}],"FirstGridDeltaPos":{"X":0,"Y":0}}}
+{"row":"EquipmentGeometry_ZhiJiao3","values":{"Shape":[{"X":0,"Y":0},{"X":0,"Y":1},{"X":1,"Y":1}],"FirstGridDeltaPos":{"X":0,"Y":0}}}
+{"row":"EquipmentGeometry_ZhiJiao4","values":{"Shape":[{"X":0,"Y":0},{"X":1,"Y":-1},{"X":1,"Y":0}],"FirstGridDeltaPos":{"X":1,"Y":0}}}
+{"row":"EquipmentGeometry_Z3","values":{"Shape":[{"X":0,"Y":0},{"X":0,"Y":1},{"X":1,"Y":-1},{"X":1,"Y":0}],"FirstGridDeltaPos":{"X":1,"Y":0}}}
+{"row":"EquipmentGeometry_Z4","values":{"Shape":[{"X":0,"Y":0},{"X":0,"Y":1},{"X":-1,"Y":1},{"X":1,"Y":0}],"FirstGridDeltaPos":{"X":0,"Y":1}}}

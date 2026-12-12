@@ -1,0 +1,12 @@
+{"kind":"DataTable","object":"/Game/DataTable/TetrisGame/DT_TetrisGameTimeData.DT_TetrisGameTimeData","row_type":"/Script/HTGame.TetrisGameTimeData","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"1","values":{"Time":0,"GameTimeLevel":1,"SecondsPerRow":1,"SecondsPerRowSoft":0.0500000007}}
+{"row":"2","values":{"Time":30,"GameTimeLevel":2,"SecondsPerRow":0.833333015,"SecondsPerRowSoft":0.0500000007}}
+{"row":"3","values":{"Time":50,"GameTimeLevel":3,"SecondsPerRow":0.666666985,"SecondsPerRowSoft":0.0333329998}}
+{"row":"4","values":{"Time":70,"GameTimeLevel":4,"SecondsPerRow":0.5,"SecondsPerRowSoft":0.0333329998}}
+{"row":"5","values":{"Time":90,"GameTimeLevel":5,"SecondsPerRow":0.333332986,"SecondsPerRowSoft":0.0166669991}}
+{"row":"6","values":{"Time":110,"GameTimeLevel":5,"SecondsPerRow":0.166666999,"SecondsPerRowSoft":0.0166669991}}
+{"row":"7","values":{"Time":130,"GameTimeLevel":5,"SecondsPerRow":0.133332998,"SecondsPerRowSoft":0.0166669991}}
+{"row":"8","values":{"Time":150,"GameTimeLevel":5,"SecondsPerRow":0.100000001,"SecondsPerRowSoft":0.0166669991}}
+{"row":"9","values":{"Time":170,"GameTimeLevel":5,"SecondsPerRow":0.066666998,"SecondsPerRowSoft":0.0166669991}}
+{"row":"10","values":{"Time":190,"GameTimeLevel":5,"SecondsPerRow":0.0333329998,"SecondsPerRowSoft":0.0166669991}}
+{"row":"11","values":{"Time":210,"GameTimeLevel":5,"SecondsPerRow":0.0166669991,"SecondsPerRowSoft":0.0166669991}}

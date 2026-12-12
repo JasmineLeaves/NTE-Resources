@@ -1,0 +1,8 @@
+{"kind":"DataTable","object":"/Game/DataTable/Racing/DT_RacingGameMode.DT_RacingGameMode","row_type":"/Script/HTGame.RacingGameModeData","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"PVE","values":{"UseVehicleKeyTypes":[{"value":0,"name":"EVehicleKeyUseType::EKUT_Car"},{"value":4,"name":"EVehicleKeyUseType::EKUT_Kart"}]}}
+{"row":"pvp","values":{"UseVehicleKeyTypes":[{"value":0,"name":"EVehicleKeyUseType::EKUT_Car"},{"value":4,"name":"EVehicleKeyUseType::EKUT_Kart"}]}}
+{"row":"InviteMode","values":{"UseVehicleKeyTypes":[{"value":0,"name":"EVehicleKeyUseType::EKUT_Car"},{"value":4,"name":"EVehicleKeyUseType::EKUT_Kart"}]}}
+{"row":"UGC_PVE","values":{"UseVehicleKeyTypes":[{"value":0,"name":"EVehicleKeyUseType::EKUT_Car"},{"value":4,"name":"EVehicleKeyUseType::EKUT_Kart"}]}}
+{"row":"UGC_Preview","values":{"UseVehicleKeyTypes":[{"value":0,"name":"EVehicleKeyUseType::EKUT_Car"},{"value":4,"name":"EVehicleKeyUseType::EKUT_Kart"}]}}
+{"row":"UGC_PVP","values":{"UseVehicleKeyTypes":[{"value":0,"name":"EVehicleKeyUseType::EKUT_Car"},{"value":4,"name":"EVehicleKeyUseType::EKUT_Kart"}]}}
+{"row":"UGC_Friend","values":{"UseVehicleKeyTypes":[{"value":0,"name":"EVehicleKeyUseType::EKUT_Car"},{"value":4,"name":"EVehicleKeyUseType::EKUT_Kart"}]}}

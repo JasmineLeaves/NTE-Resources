@@ -1,0 +1,17 @@
+{"kind":"CurveTable","object":"/Game/DataTable/Skill/GlobalCharacterData/DT_MitsukiEffectFigure.DT_MitsukiEffectFigure","class":"/Script/Engine.CurveTable","row_map_offset":48,"curve_mode":"SimpleCurves","layout":"validated_native_candidate"}
+{"row":"Mitsuki_EnergyCost","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":0.686600029}]}}
+{"row":"Mitsuki_Star5_CritUp","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":0.150000006}]}}
+{"row":"Mitsuki_Star6exra_DmgUpDur","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":15}]}}
+{"row":"Mitsuki_Star6extra_DmgUp","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":0.0799999982}]}}
+{"row":"Melee_Heterochrome_Show","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":24}]}}
+{"row":"Stamina_Persecond_Show","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":38}]}}
+{"row":"Attack_Duration_Show","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":6}]}}
+{"row":"Skill_Heterochrome_Show","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":11}]}}
+{"row":"Mitsuki_SkillBuffDur","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":12}]}}
+{"row":"Mitsuki_Star4_DefUp","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":0.200000003}]}}
+{"row":"Mitsuki_Passive2AtkUp","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":0.00999999978}]}}
+{"row":"Mitsuki_Passive2Dur","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":5}]}}
+{"row":"Mitsuki_Star1_dur","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":15}]}}
+{"row":"Mitsuki_Star1_CritUp","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":0.150000006}]}}
+{"row":"Mitsuki_Star3_DmgUp","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":0.200000003}]}}
+{"row":"Mitsuki_Star2_Dur","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":5}]}}

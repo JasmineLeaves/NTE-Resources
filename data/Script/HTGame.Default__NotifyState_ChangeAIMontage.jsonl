@@ -1,0 +1,1 @@
+{"kind":"ClassDefaults","object":"/Script/HTGame.Default__NotifyState_ChangeAIMontage","class":"/Script/HTGame.NotifyState_ChangeAIMontage","outer":"/Script/HTGame","is_default":true,"coverage":"loaded_reflected_values_only","values":{"NewDeathAnimation":null,"NewArmorBrokenMontage":null,"OldDeathAnimation":null,"OldArmorBrokenMontage":null}}

@@ -1,0 +1,1 @@
+{"kind":"GameplayAsset","object":"/Script/OpacityMicroMap.Default__OpacityMicromapPluginSettings","class":"/Script/OpacityMicroMap.OpacityMicromapPluginSettings","outer":"/Script/OpacityMicroMap","is_default":true,"coverage":"loaded_reflected_values_only","values":{"bEnableOpacityMicromaps":true,"bUseOMMSDKBaker":true,"bBuildOMMsOnUIChanges":true}}

@@ -1,0 +1,1 @@
+{"kind":"ClassDefaults","object":"/Script/HTGame.Default__HTGlobals","class":"/Script/HTGame.HTGlobals","outer":"/Script/HTGame","is_default":true,"coverage":"loaded_reflected_values_only","values":{"RedPointManager":null,"HTGameData":null,"PrimalGameDataAsset":{"AssetPath":{"PackageName":"None","AssetName":"None"},"SubPathString":""},"bDontSpawnNpc":false}}

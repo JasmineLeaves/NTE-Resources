@@ -1,0 +1,15 @@
+{"kind":"CurveTable","object":"/Game/DataTable/Skill/GlobalCharacterData/DT_Female051EffectFigure.DT_Female051EffectFigure","class":"/Script/Engine.CurveTable","row_map_offset":48,"curve_mode":"SimpleCurves","layout":"validated_native_candidate"}
+{"row":"Female051_SkillEnergy","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":100}]}}
+{"row":"Female051_Pas2","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":0.25}]}}
+{"row":"Female051_LV1","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":0.75}]}}
+{"row":"Female051_LV2","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":8}]}}
+{"row":"Female051_LV3","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":0.5}]}}
+{"row":"Female051_LV4_3","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":0.25}]}}
+{"row":"Female051_LV4_1","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":1}]}}
+{"row":"Female051_LV4_2","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":0.00100000005}]}}
+{"row":"Female051_LV5","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":0.100000001}]}}
+{"row":"Female051_Extra1_1","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":0.119999997}]}}
+{"row":"Female051_Extra1_2","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":20}]}}
+{"row":"Melee_Heterochrome_Show","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":24}]}}
+{"row":"Skill_Heterochrome_Show","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":100}]}}
+{"row":"MeleeMale_Heterochrome_Show","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":28}]}}

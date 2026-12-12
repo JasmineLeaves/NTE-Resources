@@ -1,0 +1,13 @@
+{"kind":"DataTable","object":"/Game/DataTable/Vehicle/DT_VehicleExpropriate.DT_VehicleExpropriate","row_type":"/Script/HTGame.VehicleExpropriateConfig","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"vehicle002","values":{"ExpropriateSuccessRate":0.5,"DriverGetOffRate":1}}
+{"row":"vehicle003","values":{"ExpropriateSuccessRate":0.600000024,"DriverGetOffRate":0.699999988}}
+{"row":"vehicle004","values":{"ExpropriateSuccessRate":0.5,"DriverGetOffRate":1}}
+{"row":"vehicle006","values":{"ExpropriateSuccessRate":0.800000012,"DriverGetOffRate":0.5}}
+{"row":"Vehicle007","values":{"ExpropriateSuccessRate":0.800000012,"DriverGetOffRate":0.5}}
+{"row":"Vehicle007c","values":{"ExpropriateSuccessRate":0.699999988,"DriverGetOffRate":0.699999988}}
+{"row":"vehicle008","values":{"ExpropriateSuccessRate":0.800000012,"DriverGetOffRate":0.5}}
+{"row":"Vehicle009","values":{"ExpropriateSuccessRate":0.800000012,"DriverGetOffRate":0.5}}
+{"row":"Vehicle009a","values":{"ExpropriateSuccessRate":0.800000012,"DriverGetOffRate":0.5}}
+{"row":"Vehicle007a","values":{"ExpropriateSuccessRate":0.800000012,"DriverGetOffRate":0.5}}
+{"row":"vehicle018","values":{"ExpropriateSuccessRate":0.800000012,"DriverGetOffRate":0.5}}
+{"row":"vehicle020","values":{"ExpropriateSuccessRate":0.600000024,"DriverGetOffRate":0.5}}

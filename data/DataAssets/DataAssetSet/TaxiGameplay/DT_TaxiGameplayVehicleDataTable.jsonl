@@ -1,0 +1,13 @@
+{"kind":"DataTable","object":"/Game/DataAssets/DataAssetSet/TaxiGameplay/DT_TaxiGameplayVehicleDataTable.DT_TaxiGameplayVehicleDataTable","row_type":"/Script/HTGame.TaxiGameplayVehicleData","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"Vehicle007","values":{"VehicleID":"Vehicle007","DescForEditor":"None","SatisfactionMax":40,"Coefficient":25,"ExConsumeStamina":0}}
+{"row":"vehicle003","values":{"VehicleID":"vehicle003","DescForEditor":"None","SatisfactionMax":48,"Coefficient":28,"ExConsumeStamina":0}}
+{"row":"vehicle006","values":{"VehicleID":"vehicle006","DescForEditor":"None","SatisfactionMax":45,"Coefficient":25,"ExConsumeStamina":0}}
+{"row":"vehicle008","values":{"VehicleID":"vehicle008","DescForEditor":"None","SatisfactionMax":42,"Coefficient":25,"ExConsumeStamina":0}}
+{"row":"vehicle018","values":{"VehicleID":"vehicle018","DescForEditor":"None","SatisfactionMax":50,"Coefficient":25,"ExConsumeStamina":0}}
+{"row":"vehicle002","values":{"VehicleID":"vehicle002","DescForEditor":"None","SatisfactionMax":52,"Coefficient":25,"ExConsumeStamina":1}}
+{"row":"vehicle004","values":{"VehicleID":"vehicle004","DescForEditor":"None","SatisfactionMax":52,"Coefficient":25,"ExConsumeStamina":1}}
+{"row":"vehicle020","values":{"VehicleID":"vehicle020","DescForEditor":"None","SatisfactionMax":52,"Coefficient":25,"ExConsumeStamina":1}}
+{"row":"vehicle017","values":{"VehicleID":"vehicle017","DescForEditor":"None","SatisfactionMax":54,"Coefficient":25,"ExConsumeStamina":2}}
+{"row":"vehicle016","values":{"VehicleID":"vehicle016","DescForEditor":"None","SatisfactionMax":54,"Coefficient":25,"ExConsumeStamina":2}}
+{"row":"vehicle021","values":{"VehicleID":"vehicle021","DescForEditor":"None","SatisfactionMax":54,"Coefficient":25,"ExConsumeStamina":2}}
+{"row":"vehicle026","values":{"VehicleID":"vehicle026","DescForEditor":"None","SatisfactionMax":54,"Coefficient":25,"ExConsumeStamina":2}}

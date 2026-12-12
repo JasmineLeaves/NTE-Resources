@@ -1,0 +1,6 @@
+{"kind":"DataTable","object":"/Game/Maps_4N/DataTable/Armor/DT_FT_ArmorIdentifyData.DT_FT_ArmorIdentifyData","row_type":"/Script/HTGame.FinalTowerArmorIdentifyData","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"1","values":{"MinScore":1,"MaxScore":20,"LevelFix":-5}}
+{"row":"2","values":{"MinScore":21,"MaxScore":40,"LevelFix":0}}
+{"row":"3","values":{"MinScore":41,"MaxScore":60,"LevelFix":5}}
+{"row":"4","values":{"MinScore":61,"MaxScore":80,"LevelFix":10}}
+{"row":"5","values":{"MinScore":81,"MaxScore":100,"LevelFix":15}}

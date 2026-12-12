@@ -1,0 +1,1 @@
+{"kind":"ClassDefaults","object":"/Script/HTGame.Default__HTGetDesLocation_UnPossessedOffset","class":"/Script/HTGame.HTGetDesLocation_UnPossessedOffset","outer":"/Script/HTGame","is_default":true,"coverage":"loaded_reflected_values_only","values":{"TargetSpaceLocation":{"X":0,"Y":0,"Z":0},"CheckCanReachDes":true,"bDebug":false}}

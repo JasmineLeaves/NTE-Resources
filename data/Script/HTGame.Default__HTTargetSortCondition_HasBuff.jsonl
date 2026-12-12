@@ -1,0 +1,1 @@
+{"kind":"ClassDefaults","object":"/Script/HTGame.Default__HTTargetSortCondition_HasBuff","class":"/Script/HTGame.HTTargetSortCondition_HasBuff","outer":"/Script/HTGame","is_default":true,"coverage":"loaded_reflected_values_only","values":{"BuffName":"None","BuffTag":{"TagName":"None"}}}

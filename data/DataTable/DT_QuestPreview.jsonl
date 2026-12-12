@@ -1,0 +1,6 @@
+{"kind":"DataTable","object":"/Game/DataTable/DT_QuestPreview.DT_QuestPreview","row_type":"/Script/HTGame.QuestPreviewData","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"Q110101","values":{"ShowConditionRange":[{"_type":"/Script/HTGame.PlayerConditionRoleLevel","value":{"Level":6}},{"_type":"/Script/HTGame.PlayerConditionQuest","value":{"QuestId":"None","EndQuestID":"Q110101"}}]}}
+{"row":"L110001_F","values":{"ShowConditionRange":[{"_type":"/Script/HTGame.PlayerConditionRoleLevel","value":{"Level":10}},{"_type":"/Script/HTGame.PlayerConditionQuest","value":{"QuestId":"None","EndQuestID":"L110001_F"}}]}}
+{"row":"L110101","values":{"ShowConditionRange":[{"_type":"/Script/HTGame.PlayerConditionRoleLevel","value":{"Level":6}},{"_type":"/Script/HTGame.PlayerConditionQuest","value":{"QuestId":"None","EndQuestID":"L110101"}}]}}
+{"row":"L110201_F","values":{"ShowConditionRange":[{"_type":"/Script/HTGame.PlayerConditionRoleLevel","value":{"Level":15}},{"_type":"/Script/HTGame.PlayerConditionQuest","value":{"QuestId":"None","EndQuestID":"L110201_F"}}]}}
+{"row":"L110301_F","values":{"ShowConditionRange":[{"_type":"/Script/HTGame.PlayerConditionRoleLevel","value":{"Level":24}},{"_type":"/Script/HTGame.PlayerConditionQuest","value":{"QuestId":"None","EndQuestID":"L110301_F"}}]}}

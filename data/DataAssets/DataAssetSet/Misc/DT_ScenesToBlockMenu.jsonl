@@ -1,0 +1,2 @@
+{"kind":"DataTable","object":"/Game/DataAssets/DataAssetSet/Misc/DT_ScenesToBlockMenu.DT_ScenesToBlockMenu","row_type":"/Script/HTGame.BlockAbilitySceneConfig","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"Login","values":{"bIsBlockSceneType":true,"SceneNameToBlock":"","SceneTypeToBlock":{"value":10,"name":"ELevelSceneType::LEVEL_TYPE_MAX"}}}

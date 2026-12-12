@@ -1,0 +1,2 @@
+{"kind":"CurveTable","object":"/Game/DataAssets/DataAssetSet/PickAndSeek/CT_PickAndSeek.CT_PickAndSeek","class":"/Script/Engine.CurveTable","row_map_offset":48,"curve_mode":"SimpleCurves","layout":"validated_native_candidate"}
+{"row":"Cather_Detect_CD","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":15}]}}

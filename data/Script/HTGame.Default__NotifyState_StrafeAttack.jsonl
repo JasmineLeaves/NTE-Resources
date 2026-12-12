@@ -1,0 +1,1 @@
+{"kind":"ClassDefaults","object":"/Script/HTGame.Default__NotifyState_StrafeAttack","class":"/Script/HTGame.NotifyState_StrafeAttack","outer":"/Script/HTGame","is_default":true,"coverage":"loaded_reflected_values_only","values":{"DesiredDistanceToTarget":600,"DesiredDistanceRandomDeviation":50}}

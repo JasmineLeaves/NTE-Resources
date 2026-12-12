@@ -1,0 +1,6 @@
+{"kind":"DataTable","object":"/Game/DataTable/Reaction/DT_ReactionDamageData.DT_ReactionDamageData","row_type":"/Script/HTGame.ReactionDamageExecutionData","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"GE_ActorReaction_1_Damage","values":{"ProduceReactionType":{"value":1,"name":"REACTION_RESULT_TYPE_1"},"ReactionDamageArray":[80,120,200,300,400,600,800,1000,1700,2200,3600,5000,6000,7000,8000,9000]}}
+{"row":"GE_ActorReaction_1_1019_Damage","values":{"ProduceReactionType":{"value":1,"name":"REACTION_RESULT_TYPE_1"},"ReactionDamageArray":[30,45,75,112.5,150,225,300,375,637.5,825,1350,1875,2250,2625,3000,3375]}}
+{"row":"Buff_Reaction_5_new","values":{"ProduceReactionType":{"value":3,"name":"REACTION_RESULT_TYPE_3"},"ReactionDamageArray":[20,35,60,90,120,180,240,300,510,660,1080,1500,1800,2100,2400,2700]}}
+{"row":"Buff_Reaction_5_new_1036","values":{"ProduceReactionType":{"value":3,"name":"REACTION_RESULT_TYPE_3"},"ReactionDamageArray":[20,35,60,90,120,180,240,300,510,660,1080,1500,1800,2100,2400,2700]}}
+{"row":"Buff_Reaction_4_new","values":{"ProduceReactionType":{"value":4,"name":"REACTION_RESULT_TYPE_4"},"ReactionDamageArray":[400,600,1000,1500,2000,3000,4000,5000,8500,11000,18000,25000,30000,35000,40000,45000]}}

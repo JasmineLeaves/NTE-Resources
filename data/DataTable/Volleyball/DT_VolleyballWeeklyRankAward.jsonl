@@ -1,0 +1,6 @@
+{"kind":"DataTable","object":"/Game/DataTable/Volleyball/DT_VolleyballWeeklyRankAward.DT_VolleyballWeeklyRankAward","row_type":"/Script/HTGame.VolleyballWeeklyRankAwardRow","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"1","values":{"ID":"1","RankBegin":1,"RankEnd":1,"DropGroupID":"drop_VolleyballWeeklyPrice_lv1"}}
+{"row":"2","values":{"ID":"2","RankBegin":2,"RankEnd":10,"DropGroupID":"drop_VolleyballWeeklyPrice_lv10"}}
+{"row":"3","values":{"ID":"3","RankBegin":11,"RankEnd":30,"DropGroupID":"drop_VolleyballWeeklyPrice_lv30"}}
+{"row":"4","values":{"ID":"4","RankBegin":31,"RankEnd":60,"DropGroupID":"drop_VolleyballWeeklyPrice_lv60"}}
+{"row":"5","values":{"ID":"5","RankBegin":61,"RankEnd":100,"DropGroupID":"drop_VolleyballWeeklyPrice_lv100"}}

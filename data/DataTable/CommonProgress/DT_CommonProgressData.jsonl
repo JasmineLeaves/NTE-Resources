@@ -1,0 +1,2 @@
+{"kind":"DataTable","object":"/Game/DataTable/CommonProgress/DT_CommonProgressData.DT_CommonProgressData","row_type":"/Script/HTGame.CommonProgressBarConfig","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"1","values":{"IconResource":{"asset_path":"/Game/Environment/Building/Interior/Antiquestore/Build_Yiboen/Textures/01.01","value":{"AssetPath":{"PackageName":"/Game/Environment/Building/Interior/Antiquestore/Build_Yiboen/Textures/01","AssetName":"01"},"SubPathString":""}},"MaxValue":3,"GreenValue":3,"YellowValue":2,"RedValue":1}}

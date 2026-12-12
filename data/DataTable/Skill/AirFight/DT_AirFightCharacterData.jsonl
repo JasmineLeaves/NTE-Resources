@@ -1,0 +1,5 @@
+{"kind":"DataTable","object":"/Game/DataTable/Skill/AirFight/DT_AirFightCharacterData.DT_AirFightCharacterData","row_type":"/Script/HTGame.AirFightCharacterTable","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"1001_a","values":{"CharacterID":"1001","CharacterPackID":"早雾","CharacterLevel":10,"CharacterTopo":10,"CharacterAwaken":1,"WeaponID":"None","WeaponLevel":10,"WeaponTopo":10,"EquipSuit":"None"}}
+{"row":"1666_b","values":{"CharacterID":"1666","CharacterPackID":"早雾","CharacterLevel":10,"CharacterTopo":10,"CharacterAwaken":1,"WeaponID":"None","WeaponLevel":10,"WeaponTopo":10,"EquipSuit":"None"}}
+{"row":"1009_c","values":{"CharacterID":"1009","CharacterPackID":"早雾","CharacterLevel":10,"CharacterTopo":10,"CharacterAwaken":1,"WeaponID":"None","WeaponLevel":10,"WeaponTopo":10,"EquipSuit":"None"}}
+{"row":"1019_d","values":{"CharacterID":"1019","CharacterPackID":"早雾","CharacterLevel":10,"CharacterTopo":10,"CharacterAwaken":1,"WeaponID":"None","WeaponLevel":10,"WeaponTopo":10,"EquipSuit":"None"}}

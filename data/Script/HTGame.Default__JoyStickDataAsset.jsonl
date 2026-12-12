@@ -1,0 +1,1 @@
+{"kind":"DataAsset","object":"/Script/HTGame.Default__JoyStickDataAsset","class":"/Script/HTGame.JoyStickDataAsset","is_default":true,"values":{"_super":{"NativeClass":{"object":"/Script/HTGame.JoyStickDataAsset","index":10571}},"JoyMaxMoveDistance":100,"JoyChangeDistancePercentage":0.5,"DrivingStateJoyValueMappingCurve":null}}

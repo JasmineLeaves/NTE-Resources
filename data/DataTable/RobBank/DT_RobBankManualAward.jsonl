@@ -1,0 +1,5 @@
+{"kind":"DataTable","object":"/Game/DataTable/RobBank/DT_RobBankManualAward.DT_RobBankManualAward","row_type":"/Script/HTGame.RobBankManualAwardData","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"lv1","values":{"Count":10,"DropID":"drop_RobBankCollect_Lv1"}}
+{"row":"lv2","values":{"Count":20,"DropID":"drop_RobBankCollect_Lv2"}}
+{"row":"lv3","values":{"Count":30,"DropID":"drop_RobBankCollect_Lv3"}}
+{"row":"lv4","values":{"Count":40,"DropID":"drop_RobBankCollect_Lv4"}}

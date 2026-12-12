@@ -1,0 +1,2 @@
+{"kind":"DataTable","object":"/Game/DataTable/EidtPlayerInfo/DT_EidtPlayerInfoBaseConfig.DT_EidtPlayerInfoBaseConfig","row_type":"/Script/HTGame.EidtPlayerInfoBaseConfig","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"1","values":{"DefaultHeadIcon":{"asset_path":"None","value":{"AssetPath":{"PackageName":"None","AssetName":"None"},"SubPathString":""}},"SignLimit":50,"PlayerShowNum":8,"MedalShowNum":4,"ChangeNameCoolDown":259200}}

@@ -1,0 +1,1 @@
+{"kind":"ClassDefaults","object":"/Script/HTGame.Default__HTGetDesLocation_AimingResult","class":"/Script/HTGame.HTGetDesLocation_AimingResult","outer":"/Script/HTGame","is_default":true,"coverage":"loaded_reflected_values_only","values":{"bConvertToWallCenter":false,"WallMaxAdjacentAngle":30}}

@@ -1,0 +1,3 @@
+{"kind":"CurveTable","object":"/Game/DataAssets/DataAssetSet/EndlessTrial/DT_FloorPassScoreCurveTable.DT_FloorPassScoreCurveTable","class":"/Script/Engine.CurveTable","row_map_offset":48,"curve_mode":"SimpleCurves","layout":"validated_native_candidate"}
+{"row":"EndlessTrial_ScoreModel_1","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":0,"Keys":[{"Time":0,"Value":300},{"Time":60,"Value":300},{"Time":120,"Value":0}]}}
+{"row":"EndlessTrial_ScoreModel_2","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":0,"Keys":[{"Time":0,"Value":12000},{"Time":120,"Value":12000}]}}

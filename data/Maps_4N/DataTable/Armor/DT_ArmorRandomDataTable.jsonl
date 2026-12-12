@@ -1,0 +1,11 @@
+{"kind":"DataTable","object":"/Game/Maps_4N/DataTable/Armor/DT_ArmorRandomDataTable.DT_ArmorRandomDataTable","row_type":"/Script/HTGame.RandomModifyStaticData","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"strength_randompool_base_shoulder","values":{"ModifyData":[{"PropName":"DamageUpGeneralBase","WeightValue":1}]}}
+{"row":"strength_randompool_base_chest","values":{"ModifyData":[{"PropName":"HPMaxUp","WeightValue":1}]}}
+{"row":"strength_randompool_base_legs","values":{"ModifyData":[{"PropName":"DefUp","WeightValue":1}]}}
+{"row":"strength_randompool_base_shoes","values":{"ModifyData":[{"PropName":"DamageUpGeneralBase","WeightValue":1}]}}
+{"row":"strength_randompool_base_weapon","values":{"ModifyData":[{"PropName":"AtkUp","WeightValue":1}]}}
+{"row":"strength_randompool_base_accessory1","values":{"ModifyData":[{"PropName":"CritBase","WeightValue":1}]}}
+{"row":"strength_randompool_base_accessory2","values":{"ModifyData":[{"PropName":"CritDamageBase","WeightValue":1}]}}
+{"row":"strength_randompool_basesub","values":{"ModifyData":[{"PropName":"AtkUp","WeightValue":1},{"PropName":"DefUp","WeightValue":1},{"PropName":"HPMaxUp","WeightValue":1},{"PropName":"DamageUpGeneralBase","WeightValue":1},{"PropName":"CritBase","WeightValue":1},{"PropName":"CritDamageBase","WeightValue":1}]}}
+{"row":"strength_shinku","values":{"ModifyData":[{"PropName":"AtkAdd","WeightValue":1}]}}
+{"row":"strength_shinku_sub","values":{"ModifyData":[{"PropName":"HPMaxBase","WeightValue":1},{"PropName":"DefBase","WeightValue":1}]}}

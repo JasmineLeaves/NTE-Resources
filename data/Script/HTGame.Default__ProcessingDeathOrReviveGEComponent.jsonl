@@ -1,0 +1,1 @@
+{"kind":"ClassDefaults","object":"/Script/HTGame.Default__ProcessingDeathOrReviveGEComponent","class":"/Script/HTGame.ProcessingDeathOrReviveGEComponent","outer":"/Script/HTGame","is_default":true,"coverage":"loaded_reflected_values_only","values":{"DeathAddGEList":[],"DeathRemoveGEList":[],"ReviveAddGEList":[],"ReviveRemoveGEList":[]}}

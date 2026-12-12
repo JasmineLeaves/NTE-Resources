@@ -1,0 +1,1 @@
+{"kind":"ClassDefaults","object":"/Script/HTGame.Default__FindSpawnRotationObj_OwnerMesh","class":"/Script/HTGame.FindSpawnRotationObj_OwnerMesh","outer":"/Script/HTGame","is_default":true,"coverage":"loaded_reflected_values_only","values":{"_super":{"bDrawDebug":false},"SpawnOffsetRotation":{"Pitch":0,"Yaw":0,"Roll":0},"SpawnSocketName":"None"}}

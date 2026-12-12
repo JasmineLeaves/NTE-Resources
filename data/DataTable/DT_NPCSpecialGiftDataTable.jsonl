@@ -1,0 +1,17 @@
+{"kind":"DataTable","object":"/Game/DataTable/DT_NPCSpecialGiftDataTable.DT_NPCSpecialGiftDataTable","row_type":"/Script/HTGame.NPCSpecialGiftData","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"Test1","values":{"CharacterID":"1009","AwardDropID":"Drop_1019"}}
+{"row":"Fadia_001","values":{"CharacterID":"1039","AwardDropID":"drop_npcgift_fadia001"}}
+{"row":"Fadia_002","values":{"CharacterID":"1039","AwardDropID":"drop_npcgift_fadia002"}}
+{"row":"Fadia_003","values":{"CharacterID":"1039","AwardDropID":"drop_npcgift_fadia003"}}
+{"row":"Fadia_004","values":{"CharacterID":"1039","AwardDropID":"drop_npcgift_fadia004"}}
+{"row":"Fadia_005","values":{"CharacterID":"1039","AwardDropID":"drop_npcgift_fadia005"}}
+{"row":"Fadia_006","values":{"CharacterID":"1039","AwardDropID":"drop_npcgift_fadia006"}}
+{"row":"Fadia_007","values":{"CharacterID":"1039","AwardDropID":"drop_npcgift_fadia007"}}
+{"row":"Fadia_008","values":{"CharacterID":"1039","AwardDropID":"drop_npcgift_fadia008"}}
+{"row":"Fadia_009","values":{"CharacterID":"1039","AwardDropID":"drop_npcgift_fadia009"}}
+{"row":"Fadia_010","values":{"CharacterID":"1039","AwardDropID":"drop_npcgift_fadia010"}}
+{"row":"Fadia_011","values":{"CharacterID":"1039","AwardDropID":"drop_npcgift_fadia011"}}
+{"row":"Fadia_012","values":{"CharacterID":"1039","AwardDropID":"drop_npcgift_fadia012"}}
+{"row":"Fadia_013","values":{"CharacterID":"1039","AwardDropID":"drop_npcgift_fadia013"}}
+{"row":"Fadia_014","values":{"CharacterID":"1039","AwardDropID":"drop_npcgift_fadia014"}}
+{"row":"Fadia_015","values":{"CharacterID":"1039","AwardDropID":"drop_npcgift_fadia015"}}

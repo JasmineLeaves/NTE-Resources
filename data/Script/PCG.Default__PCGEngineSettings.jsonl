@@ -1,0 +1,1 @@
+{"kind":"GameplayAsset","object":"/Script/PCG.Default__PCGEngineSettings","class":"/Script/PCG.PCGEngineSettings","outer":"/Script/PCG","is_default":true,"coverage":"loaded_reflected_values_only","values":{"VolumeScale":{"X":25,"Y":25,"Z":10},"bGenerateOnDrop":true,"bDisplayCullingStateWhenDebugging":true}}

@@ -1,0 +1,5 @@
+{"kind":"DataTable","object":"/Game/DataTable/TankBattle/DT_TankBattleDropConfig.DT_TankBattleDropConfig","row_type":"/Script/HTGame.TankBattleDropConfig","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"TankBattleBox_Bullet","values":{"DropID":"drop_TankBattleBox_Bullet","score":10,"InteractDuration":5,"StyleSwitcherIndex":0}}
+{"row":"TankBattleBox_Defense","values":{"DropID":"drop_TankBattleBox_Defense","score":15,"InteractDuration":5,"StyleSwitcherIndex":1}}
+{"row":"TankBattleBox_Functional","values":{"DropID":"drop_TankBattleBox_Functional","score":15,"InteractDuration":5,"StyleSwitcherIndex":2}}
+{"row":"TankBattleBox_Airdrop","values":{"DropID":"drop_TankBattleBox_Airdrop","score":100,"InteractDuration":10,"StyleSwitcherIndex":3}}

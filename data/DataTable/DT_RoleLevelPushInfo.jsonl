@@ -1,0 +1,5 @@
+{"kind":"DataTable","object":"/Game/DataTable/DT_RoleLevelPushInfo.DT_RoleLevelPushInfo","row_type":"/Script/HTGame.RoleLevelPushConfig","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"15","values":{"PushConfigDatas":[{"PreQuestIDs":["q110088"],"PushQuestID":"L110001_F","PushChatItemID":"None"}]}}
+{"row":"8","values":{"PushConfigDatas":[{"PreQuestIDs":["q110088"],"PushQuestID":"L110101","PushChatItemID":"None"}]}}
+{"row":"22","values":{"PushConfigDatas":[{"PreQuestIDs":["q110394"],"PushQuestID":"L110201_F","PushChatItemID":"None"}]}}
+{"row":"24","values":{"PushConfigDatas":[{"PreQuestIDs":[],"PushQuestID":"B110072","PushChatItemID":"None"}]}}

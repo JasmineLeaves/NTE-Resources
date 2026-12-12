@@ -1,0 +1,8 @@
+{"kind":"CurveTable","object":"/Game/DataAssets/DataAssetSet/Divination/CT_DivnationBuff.CT_DivnationBuff","class":"/Script/Engine.CurveTable","row_map_offset":48,"curve_mode":"SimpleCurves","layout":"validated_native_candidate"}
+{"row":"Divination_AtkUp","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":0,"Keys":[{"Time":1,"Value":0.150000006}]}}
+{"row":"Divination_CritBase","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":0,"Keys":[{"Time":1,"Value":0.100000001}]}}
+{"row":"Divination_CritDamageBase","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":0,"Keys":[{"Time":1,"Value":0.200000003}]}}
+{"row":"Divination_DamageUpGeneralBase","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":0,"Keys":[{"Time":1,"Value":0.150000006}]}}
+{"row":"Divination_GetEfficiencyBase","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":0,"Keys":[{"Time":1,"Value":0.200000003}]}}
+{"row":"Divination_MagBase","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":0,"Keys":[{"Time":1,"Value":60}]}}
+{"row":"Divination_UnbalIntensityBase","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":0,"Keys":[{"Time":1,"Value":60}]}}

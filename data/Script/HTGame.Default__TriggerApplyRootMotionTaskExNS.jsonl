@@ -1,0 +1,1 @@
+{"kind":"ClassDefaults","object":"/Script/HTGame.Default__TriggerApplyRootMotionTaskExNS","class":"/Script/HTGame.TriggerApplyRootMotionTaskExNS","outer":"/Script/HTGame","is_default":true,"coverage":"loaded_reflected_values_only","values":{"AbilityRootMotionObj":null,"EndNotifyDisableRootMotionSource":false,"EndNotifyInterruptRootMotionTask":false,"bDebugNotify":false}}

@@ -1,0 +1,1 @@
+{"kind":"DataAsset","object":"/Script/MeshManager.Default__ReplaceStaticMeshWithBPDataAsset","class":"/Script/MeshManager.ReplaceStaticMeshWithBPDataAsset","is_default":true,"values":{"_super":{"NativeClass":{"object":"/Script/MeshManager.ReplaceStaticMeshWithBPDataAsset","index":4535}},"ReplaceConfig":[],"IgnoreDatalayerNames":[],"IngoreActorTag":"IgnoreReplaceSM"}}

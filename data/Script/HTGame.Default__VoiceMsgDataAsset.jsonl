@@ -1,0 +1,1 @@
+{"kind":"DataAsset","object":"/Script/HTGame.Default__VoiceMsgDataAsset","class":"/Script/HTGame.VoiceMsgDataAsset","is_default":true,"values":{"_super":{"NativeClass":{"object":"/Script/HTGame.VoiceMsgDataAsset","index":10886}},"VoiceMsgTable":null,"AutoActingTable":null,"BubbleVoiceMsgMap":[],"VoiceCaptionTable":null}}

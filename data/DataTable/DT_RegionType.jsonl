@@ -1,0 +1,4 @@
+{"kind":"DataTable","object":"/Game/DataTable/DT_RegionType.DT_RegionType","row_type":"/Script/HTGame.RegionTypeData","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"Region_MAINLAND","values":{"UrlThumbnailSuffix":"?imageView2/2/w/2560/h/1440/q/80/format/jpg"}}
+{"row":"Region_IWPLAY","values":{"UrlThumbnailSuffix":"?imageView2/2/w/2560/h/1440/q/80/format/jpg"}}
+{"row":"Region_GLOBAL","values":{"UrlThumbnailSuffix":"?imageView2/2/w/2560/h/1440/q/80/format/jpg"}}

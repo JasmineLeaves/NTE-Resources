@@ -1,0 +1,13 @@
+{"kind":"DataTable","object":"/Game/DataTable/Equipment/DT_LotteryBlueData.DT_LotteryBlueData","row_type":"/Script/HTGame.EquipmentLotteryBlueData","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"1","values":{"GeometryType":{"value":2,"name":"EquipmentGeometry_Hen2"},"Weight":10}}
+{"row":"2","values":{"GeometryType":{"value":3,"name":"EquipmentGeometry_Shu2"},"Weight":10}}
+{"row":"3","values":{"GeometryType":{"value":4,"name":"EquipmentGeometry_Hen3"},"Weight":10}}
+{"row":"4","values":{"GeometryType":{"value":5,"name":"EquipmentGeometry_Shu3"},"Weight":10}}
+{"row":"5","values":{"GeometryType":{"value":6,"name":"EquipmentGeometry_Hen4"},"Weight":10}}
+{"row":"6","values":{"GeometryType":{"value":7,"name":"EquipmentGeometry_Shu4"},"Weight":10}}
+{"row":"7","values":{"GeometryType":{"value":8,"name":"EquipmentGeometry_ZhiJiao1"},"Weight":10}}
+{"row":"8","values":{"GeometryType":{"value":9,"name":"EquipmentGeometry_ZhiJiao2"},"Weight":10}}
+{"row":"9","values":{"GeometryType":{"value":10,"name":"EquipmentGeometry_ZhiJiao3"},"Weight":10}}
+{"row":"10","values":{"GeometryType":{"value":11,"name":"EquipmentGeometry_ZhiJiao4"},"Weight":10}}
+{"row":"11","values":{"GeometryType":{"value":14,"name":"EquipmentGeometry_Z3"},"Weight":10}}
+{"row":"12","values":{"GeometryType":{"value":15,"name":"EquipmentGeometry_Z4"},"Weight":10}}

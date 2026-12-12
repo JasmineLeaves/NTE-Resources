@@ -1,0 +1,1 @@
+{"kind":"DataAsset","object":"/Script/MassTraffic.Default__MassTrafficParkingSpacesDataAsset","class":"/Script/MassTraffic.MassTrafficParkingSpacesDataAsset","is_default":true,"values":{"_super":{"NativeClass":{"object":"/Script/MassTraffic.MassTrafficParkingSpacesDataAsset","index":3777}},"TypedParkingSpaces":[],"NumParkingSpaces":0,"RandomTypedParkingSpaces":[]}}

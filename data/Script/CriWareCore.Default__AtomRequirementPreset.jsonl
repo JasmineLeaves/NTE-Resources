@@ -1,0 +1,1 @@
+{"kind":"DataAsset","object":"/Script/CriWareCore.Default__AtomRequirementPreset","class":"/Script/CriWareCore.AtomRequirementPreset","is_default":true,"values":{"_super":{"NativeClass":{"object":"/Script/CriWareCore.AtomRequirementPreset","index":4868}},"Query":{"TokenStreamVersion":0,"TagDictionary":[],"QueryTokenStream":[],"UserDescription":"","AutoDescription":""}}}

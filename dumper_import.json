@@ -1,0 +1,107 @@
+{
+  "format": "MintServerDumperImport-v1",
+  "build_sha256": "64ed3cae0b5fc61f3b56cdd933b4807cb23f0ec7913590db60d1a8642de2dfec",
+  "sources": [
+    {
+      "capture": "G:\\EbonCore-Dumper\\out\\reflection\\gameplay_20261121_001153\\resources\\res_1",
+      "build_sha256": "64ed3cae0b5fc61f3b56cdd933b4807cb23f0ec7913590db60d1a8642de2dfec",
+      "status": "complete_with_unresolved"
+    },
+    {
+      "capture": "G:\\EbonCore-Dumper\\out\\reflection\\retry_20261121_004626\\resources\\res_1",
+      "build_sha256": "64ed3cae0b5fc61f3b56cdd933b4807cb23f0ec7913590db60d1a8642de2dfec",
+      "status": "complete_with_unresolved"
+    },
+    {
+      "capture": "G:\\EbonCore-Dumper\\out\\reflection\\retry_20261121_004626\\resources\\res_2",
+      "build_sha256": "64ed3cae0b5fc61f3b56cdd933b4807cb23f0ec7913590db60d1a8642de2dfec",
+      "status": "complete_with_unresolved"
+    },
+    {
+      "capture": "G:\\EbonCore-Dumper\\out\\reflection\\injected_20261121_212921_27912\\resources\\res_1",
+      "build_sha256": "64ed3cae0b5fc61f3b56cdd933b4807cb23f0ec7913590db60d1a8642de2dfec",
+      "status": "complete_with_unresolved",
+      "selected_objects": [
+        "/Game/DataTable/MiniMap/DT_MiniMapFogBlock.DT_MiniMapFogBlock",
+        "/Game/DataTable/MiniMap/DT_MiniMapFixedIcons.DT_MiniMapFixedIcons"
+      ]
+    },
+    {
+      "capture": "G:\\EbonCore-Dumper\\out\\reflection\\injected_20261121_212921_27912\\resources\\res_1",
+      "build_sha256": "64ed3cae0b5fc61f3b56cdd933b4807cb23f0ec7913590db60d1a8642de2dfec",
+      "status": "complete_with_unresolved",
+      "selected_objects": [
+        "/Game/DataTable/Character/DT_CharacterUpgradeDataTable.DT_CharacterUpgradeDataTable",
+        "/Game/DataTable/Character/Awaken/1033AwakenEffect.1033AwakenEffect",
+        "/Game/DataTable/Character/Awaken/1009AwakenEffect.1009AwakenEffect",
+        "/Game/DataTable/Character/Awaken/1039AwakenEffect.1039AwakenEffect",
+        "/Game/DataTable/Character/Awaken/1046AwakenEffect.1046AwakenEffect",
+        "/Game/DataTable/Character/Awaken/1054AwakenEffect.1054AwakenEffect",
+        "/Game/DataTable/Character/Awaken/1075AwakenEffect.1075AwakenEffect",
+        "/Game/DataTable/Character/Awaken/1040AwakenEffect.1040AwakenEffect",
+        "/Game/DataTable/Character/Awaken/1025AwakenEffect.1025AwakenEffect",
+        "/Game/DataTable/Character/Awaken/1010AwakenEffect.1010AwakenEffect",
+        "/Game/DataTable/Character/Awaken/1055AwakenEffect.1055AwakenEffect",
+        "/Game/DataTable/Character/Awaken/1023AwakenEffect.1023AwakenEffect",
+        "/Game/DataTable/Character/DT_CharacterBreakthroughDataTable.DT_CharacterBreakthroughDataTable",
+        "/Game/DataTable/Character/Awaken/1019AwakenEffect1.1019AwakenEffect1",
+        "/Game/DataTable/Character/Awaken/1051AwakenEffect.1051AwakenEffect",
+        "/Game/DataTable/Character/Awaken/1003AwakenEffect.1003AwakenEffect",
+        "/Game/DataTable/Character/DT_CharacterAbilityConfig.DT_CharacterAbilityConfig",
+        "/Game/DataTable/Character/Awaken/1070AwakenEffect.1070AwakenEffect",
+        "/Game/DataTable/Character/Awaken/1021AwakenEffect.1021AwakenEffect",
+        "/Game/DataTable/Character/DT_CharacterAbilityEffectConfig.DT_CharacterAbilityEffectConfig",
+        "/Game/DataTable/Character/Awaken/1073AwakenEffect.1073AwakenEffect",
+        "/Game/DataTable/Character/Awaken/1004AwakenEffect.1004AwakenEffect",
+        "/Game/DataTable/Character/Awaken/1020AwakenEffect.1020AwakenEffect",
+        "/Game/DataTable/Character/Awaken/1052AwakenEffect.1052AwakenEffect",
+        "/Game/DataTable/Character/Awaken/1008AwakenEffect.1008AwakenEffect",
+        "/Game/DataTable/Character/Awaken/1090AwakenEffect.1090AwakenEffect",
+        "/Game/DataTable/Character/Awaken/1057AwakenEffect.1057AwakenEffect",
+        "/Game/DataTable/Character/Awaken/1071AwakenEffect.1071AwakenEffect",
+        "/Game/DataTable/Character/Awaken/1072AwakenEffect.1072AwakenEffect",
+        "/Game/DataTable/Character/Awaken/1042AwakenEffect.1042AwakenEffect",
+        "/Game/DataTable/Character/Awaken/1036AwakenEffect.1036AwakenEffect",
+        "/Game/DataTable/Character/Awaken/1074AwakenEffect.1074AwakenEffect",
+        "/Game/DataTable/Character/Awaken/1076AwakenEffect.1076AwakenEffect"
+      ]
+    },
+    {
+      "capture": "G:\\EbonCore-Dumper\\out\\reflection\\injected_20261121_212921_27912\\resources\\res_1",
+      "build_sha256": "64ed3cae0b5fc61f3b56cdd933b4807cb23f0ec7913590db60d1a8642de2dfec",
+      "status": "complete_with_unresolved",
+      "selected_objects": [
+        "/Game/DataTable/Skill/DT_GameplayAbilityCostData.DT_GameplayAbilityCostData"
+      ]
+    },
+    {
+      "capture": "G:\\EbonCore-Dumper\\out\\reflection\\injected_20261129_173851_19248\\resources\\res_1",
+      "build_sha256": "c3d9eecfb1854cb22e83c05ac592786123a06a573e3b73eea6f3a4dbc7bd0ff3",
+      "status": "complete_with_unresolved",
+      "selected_objects": [
+        "/Game/DataTable/DT_TeleportPoint.DT_TeleportPoint",
+        "/Game/Blueprints/Abilities/Player/Ability_033_Adler/GA_Adler_UltraSkill.Default__GA_Adler_UltraSkill_C.HTAbilityChargeCost_0",
+        "/Game/Blueprints/Abilities/Player/Ability_020_haniel/GA_Haniel_UltraSkill.Default__GA_Haniel_UltraSkill_C.HTAbilityChargeCost_0",
+        "/Game/Blueprints/Abilities/Player/Ability_046_Male/GA_Female046_UltraSkill.Default__GA_Female046_UltraSkill_C.HTAbilityChargeCost_0",
+        "/Game/Blueprints/Abilities/Player/Ability_033_Adler/GA_Adler_Evade.Default__GA_Adler_Evade_C.HTAbilityStrengthCost_0",
+        "/Game/Blueprints/Abilities/Player/Ability_020_haniel/GA_Haniel_Evade.Default__GA_Haniel_Evade_C.HTAbilityStrengthCost_0",
+        "/Game/Blueprints/Abilities/Player/Ability_046_Male/GA_Female046_Evade.Default__GA_Female046_Evade_C.HTAbilityStrengthCost_0"
+      ]
+    },
+    {
+      "capture": "G:\\EbonCore-Dumper\\out\\reflection\\injected_20261206_005055_30360\\resources\\res_1",
+      "build_sha256": "8cc26492f4d76a8cf4761eb8b13f853582b5feb02b86eeaca692a48c1f640657",
+      "status": "complete_with_unresolved",
+      "resources": 8750
+    },
+    {
+      "capture": "G:\\EbonCore-Dumper\\out\\reflection\\injected_20261212_164351_23304\\resources\\res_1",
+      "build_sha256": "8cc26492f4d76a8cf4761eb8b13f853582b5feb02b86eeaca692a48c1f640657",
+      "status": "complete_with_unresolved",
+      "resources": 30374
+    }
+  ],
+  "resources": 32657,
+  "merge_policy": "later_capture_wins_by_object",
+  "latest_build_sha256": "8cc26492f4d76a8cf4761eb8b13f853582b5feb02b86eeaca692a48c1f640657"
+}

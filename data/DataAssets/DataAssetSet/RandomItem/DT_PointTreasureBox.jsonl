@@ -1,0 +1,11 @@
+{"kind":"DataTable","object":"/Game/DataAssets/DataAssetSet/RandomItem/DT_PointTreasureBox.DT_PointTreasureBox","row_type":"/Script/HTGame.PointTreasureBoxConfig","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"HTTargetPoint_Safe_Box_Lv1_004_001","values":{"DropID":"drop_a01_humanholdtreasure_lv1","ActorLocation":{"X":-121179,"Y":5552,"Z":10735},"ProtectDistance":3000,"MapName":"XL_map_bigworld_test"}}
+{"row":"HTTargetPoint_Safe_Box_Lv1_004_002","values":{"DropID":"drop_a01_humanholdtreasure_lv1","ActorLocation":{"X":-39765,"Y":-26142,"Z":11264},"ProtectDistance":3000,"MapName":"XL_map_bigworld_test"}}
+{"row":"HTTargetPoint_Safe_Box_Lv1_004_003","values":{"DropID":"drop_a01_humanholdtreasure_lv1","ActorLocation":{"X":55264,"Y":13835,"Z":7165},"ProtectDistance":3000,"MapName":"XL_map_bigworld_test"}}
+{"row":"HTTargetPoint_Safe_Box_Lv1_004_004","values":{"DropID":"drop_a01_humanholdtreasure_lv1","ActorLocation":{"X":48035,"Y":6938,"Z":7412},"ProtectDistance":3000,"MapName":"XL_map_bigworld_test"}}
+{"row":"HTTargetPoint_Safe_Box_Lv1_004_005","values":{"DropID":"drop_a01_humanholdtreasure_lv1","ActorLocation":{"X":43443.498581,"Y":34831.646099999998,"Z":15358.930804},"ProtectDistance":3000,"MapName":"XL_map_bigworld_test"}}
+{"row":"HTTargetPoint_Safe_Box_Lv1_004_006","values":{"DropID":"drop_a01_humanholdtreasure_lv1","ActorLocation":{"X":43936,"Y":33046,"Z":11613},"ProtectDistance":3000,"MapName":"XL_map_bigworld_test"}}
+{"row":"HTTargetPoint_Safe_Box_Lv3_004_001","values":{"DropID":"drop_a01_humanholdtreasure_lv2","ActorLocation":{"X":53964,"Y":14241,"Z":7165},"ProtectDistance":3000,"MapName":"XL_map_bigworld_test"}}
+{"row":"HTTargetPoint_Safe_Box_Lv3_004_002","values":{"DropID":"drop_a01_humanholdtreasure_lv2","ActorLocation":{"X":43320,"Y":35521,"Z":15448},"ProtectDistance":3000,"MapName":"XL_map_bigworld_test"}}
+{"row":"HTTargetPoint_Safe_Box_Lv1_003_001","values":{"DropID":"drop_a01_humanholdtreasure_lv1","ActorLocation":{"X":-178284,"Y":111580,"Z":7080},"ProtectDistance":3000,"MapName":"XL_map_bigworld_test"}}
+{"row":"HTTargetPoint_Safe_Box_Lv1_003_002","values":{"DropID":"drop_a01_humanholdtreasure_lv1","ActorLocation":{"X":-125319,"Y":46886,"Z":7439},"ProtectDistance":3000,"MapName":"XL_map_bigworld_test"}}

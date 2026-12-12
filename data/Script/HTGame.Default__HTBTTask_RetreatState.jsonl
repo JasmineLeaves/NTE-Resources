@@ -1,0 +1,1 @@
+{"kind":"ClassDefaults","object":"/Script/HTGame.Default__HTBTTask_RetreatState","class":"/Script/HTGame.HTBTTask_RetreatState","outer":"/Script/HTGame","is_default":true,"coverage":"loaded_reflected_values_only","values":{"_super":{"_super":{"NodeName":"Retreat State","TreeAsset":null,"ParentNode":null},"Services":[],"bIgnoreRestartSelf":false}}}

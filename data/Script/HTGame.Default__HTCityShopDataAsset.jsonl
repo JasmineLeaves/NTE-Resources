@@ -1,0 +1,1 @@
+{"kind":"DataAsset","object":"/Script/HTGame.Default__HTCityShopDataAsset","class":"/Script/HTGame.HTCityShopDataAsset","is_default":true,"values":{"_super":{"NativeClass":{"object":"/Script/HTGame.HTCityShopDataAsset","index":6338}},"DT_CityShopLevel":null,"DT_CityShopBrand":null,"DT_CityShopQuest":null,"TotalQuestCount":0}}

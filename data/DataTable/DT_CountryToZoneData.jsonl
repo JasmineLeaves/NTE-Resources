@@ -1,0 +1,155 @@
+{"kind":"DataTable","object":"/Game/DataTable/DT_CountryToZoneData.DT_CountryToZoneData","row_type":"/Script/HTGame.CountryToZoneDataTable","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"AF","values":{"CountryName":"阿富汗(AFGHANISTAN)","ZoneID":"SE"}}
+{"row":"AU","values":{"CountryName":"澳大利亚(AUSTRALIA)","ZoneID":"SE"}}
+{"row":"BD","values":{"CountryName":"孟加拉(BANGLADESH)","ZoneID":"SE"}}
+{"row":"BN","values":{"CountryName":"文莱(BRUNEI DARUSSALAM)","ZoneID":"SE"}}
+{"row":"CN","values":{"CountryName":"中国(CHINA)","ZoneID":"AS"}}
+{"row":"FJ","values":{"CountryName":"斐济(FIJI)","ZoneID":"SE"}}
+{"row":"HK","values":{"CountryName":"香港特别行政区(HONG KONG)","ZoneID":"AS"}}
+{"row":"ID","values":{"CountryName":"印度尼西亚(INDONESIA)","ZoneID":"SE"}}
+{"row":"In","values":{"CountryName":"印度(INDIA)","ZoneID":"SE"}}
+{"row":"JP","values":{"CountryName":"日本(JAPAN)","ZoneID":"AS"}}
+{"row":"KH","values":{"CountryName":"柬埔寨(KAMPUCHEA(CAMBODIA))","ZoneID":"SE"}}
+{"row":"KP","values":{"CountryName":"北朝鲜(KOREA,DEM.PEOPLE’S)","ZoneID":"AS"}}
+{"row":"KR","values":{"CountryName":"韩国(REPUBLIC OF KOREA)","ZoneID":"AS"}}
+{"row":"LA","values":{"CountryName":"老挝(LAOS)","ZoneID":"SE"}}
+{"row":"MM","values":{"CountryName":"缅甸(BURMA(MYANMAR))","ZoneID":"SE"}}
+{"row":"MN","values":{"CountryName":"蒙古(MONGOLIA)","ZoneID":"AS"}}
+{"row":"MO","values":{"CountryName":"澳门地区(MACAU)","ZoneID":"AS"}}
+{"row":"MY","values":{"CountryName":"马来西亚(MALAYSIA)","ZoneID":"SE"}}
+{"row":"NP","values":{"CountryName":"尼泊尔(NEPAL)","ZoneID":"SE"}}
+{"row":"NZ","values":{"CountryName":"新西兰(NEW ZEALAND)","ZoneID":"SE"}}
+{"row":"PH","values":{"CountryName":"菲律宾(PHILIPPINES)","ZoneID":"SE"}}
+{"row":"PK","values":{"CountryName":"巴基斯坦(PAKISTAN)","ZoneID":"SE"}}
+{"row":"SG","values":{"CountryName":"新加坡(SINGAPORE)","ZoneID":"SE"}}
+{"row":"TH","values":{"CountryName":"泰国(THAILAND)","ZoneID":"SE"}}
+{"row":"TW","values":{"CountryName":"台湾省(TAIWAN)","ZoneID":"AS"}}
+{"row":"VN","values":{"CountryName":"越南(VIET NAM)","ZoneID":"SE"}}
+{"row":"KG","values":{"CountryName":"吉尔吉斯坦(KYRGYZSTAN)","ZoneID":"AS"}}
+{"row":"KZ","values":{"CountryName":"哈萨克(KAZAKHSTAN)","ZoneID":"AS"}}
+{"row":"LK","values":{"CountryName":"斯里兰卡(SRI LANKA)","ZoneID":"SE"}}
+{"row":"PG","values":{"CountryName":"巴布亚新几内亚(PAPUA NEW GUINEA)","ZoneID":"SE"}}
+{"row":"TJ","values":{"CountryName":"塔吉克斯坦(TAJIKISTAN)","ZoneID":"AS"}}
+{"row":"TM","values":{"CountryName":"土库曼(TURKMENISTAN)","ZoneID":"AS"}}
+{"row":"UZ","values":{"CountryName":"乌兹别克(UZBEKISTAN)","ZoneID":"AS"}}
+{"row":"BH","values":{"CountryName":"巴林(BAHREIN)","ZoneID":"EU"}}
+{"row":"AO","values":{"CountryName":"安哥拉(ANGOLA)","ZoneID":"EU"}}
+{"row":"AE","values":{"CountryName":"阿联酋(UNITED EMIRATES)","ZoneID":"EU"}}
+{"row":"AL","values":{"CountryName":"阿尔巴尼亚(ALBANIA)","ZoneID":"EU"}}
+{"row":"AM","values":{"CountryName":"亚美尼亚(ARMENIA)","ZoneID":"EU"}}
+{"row":"AT","values":{"CountryName":"奥地利(AUSTRIA)","ZoneID":"EU"}}
+{"row":"AZ","values":{"CountryName":"阿塞拜疆(AZERBAIJAN(REPUBLIC))","ZoneID":"EU"}}
+{"row":"BE","values":{"CountryName":"比利时(BELGIUM)","ZoneID":"EU"}}
+{"row":"BF","values":{"CountryName":"布基纳法索(BURKINA FASO)","ZoneID":"EU"}}
+{"row":"bg","values":{"CountryName":"保加利亚(BULGARIA)","ZoneID":"EU"}}
+{"row":"BI","values":{"CountryName":"布隆迪(BURUNDI)","ZoneID":"EU"}}
+{"row":"BJ","values":{"CountryName":"贝宁(BENIN)","ZoneID":"EU"}}
+{"row":"BL","values":{"CountryName":"巴勒斯坦(PALESTINE)","ZoneID":"EU"}}
+{"row":"BW","values":{"CountryName":"博茨瓦纳(BOTSWANA)","ZoneID":"EU"}}
+{"row":"bY","values":{"CountryName":"白俄罗斯(BYELORUSSIA)","ZoneID":"EU"}}
+{"row":"CF","values":{"CountryName":"中非(CENTRAL AFRICA)","ZoneID":"EU"}}
+{"row":"CG","values":{"CountryName":"刚果(CONGO)","ZoneID":"EU"}}
+{"row":"CH","values":{"CountryName":"瑞士(SWITZERLAND)","ZoneID":"EU"}}
+{"row":"CM","values":{"CountryName":"喀麦隆(CAMEROON)","ZoneID":"EU"}}
+{"row":"CS","values":{"CountryName":"捷克(CZECH REPUBIC)","ZoneID":"EU"}}
+{"row":"Cy","values":{"CountryName":"塞浦路斯(CYPRUS)","ZoneID":"EU"}}
+{"row":"De","values":{"CountryName":"德国(GERMANY)","ZoneID":"EU"}}
+{"row":"DK","values":{"CountryName":"丹麦(DENMARK)","ZoneID":"EU"}}
+{"row":"DZ","values":{"CountryName":"阿尔及利亚(ALGERIA)","ZoneID":"EU"}}
+{"row":"EE","values":{"CountryName":"爱沙尼亚(ESTONIA)","ZoneID":"EU"}}
+{"row":"EG","values":{"CountryName":"埃及(EGYPT)","ZoneID":"EU"}}
+{"row":"ES","values":{"CountryName":"西班牙(SPAIN)","ZoneID":"EU"}}
+{"row":"ET","values":{"CountryName":"埃塞俄比亚(ETHIOPIA)","ZoneID":"EU"}}
+{"row":"FI","values":{"CountryName":"芬兰(FINLAND)","ZoneID":"EU"}}
+{"row":"fR","values":{"CountryName":"法国(FRANCE)","ZoneID":"EU"}}
+{"row":"GA","values":{"CountryName":"加蓬(GABON)","ZoneID":"EU"}}
+{"row":"GB","values":{"CountryName":"英国(UNITED KINGDOM)","ZoneID":"EU"}}
+{"row":"GE","values":{"CountryName":"格鲁吉亚(GEORGIA)","ZoneID":"EU"}}
+{"row":"GH","values":{"CountryName":"加纳(GHANA)","ZoneID":"EU"}}
+{"row":"GN","values":{"CountryName":"几内亚(GUINEA)","ZoneID":"EU"}}
+{"row":"GR","values":{"CountryName":"希腊(GREECE)","ZoneID":"EU"}}
+{"row":"HU","values":{"CountryName":"匈牙利(HUNGARY)","ZoneID":"EU"}}
+{"row":"IE","values":{"CountryName":"爱尔兰(IRELAND)","ZoneID":"EU"}}
+{"row":"IL","values":{"CountryName":"以色列(ISRAEL)","ZoneID":"EU"}}
+{"row":"IQ","values":{"CountryName":"伊拉克(IRAQ)","ZoneID":"EU"}}
+{"row":"IR","values":{"CountryName":"伊朗(IRAN)","ZoneID":"EU"}}
+{"row":"IS","values":{"CountryName":"冰岛(ICELAND)","ZoneID":"EU"}}
+{"row":"IT","values":{"CountryName":"意大利(ITALY)","ZoneID":"EU"}}
+{"row":"JO","values":{"CountryName":"约旦(JORDAN)","ZoneID":"EU"}}
+{"row":"KT","values":{"CountryName":"科特迪瓦共和国(COTE O’IVOIRE)","ZoneID":"EU"}}
+{"row":"KW","values":{"CountryName":"科威特(KUWATI)","ZoneID":"EU"}}
+{"row":"LB","values":{"CountryName":"黎巴嫩(LEBANON)","ZoneID":"EU"}}
+{"row":"LI","values":{"CountryName":"列支敦士登(LIECHTENSTEIN)","ZoneID":"EU"}}
+{"row":"LR","values":{"CountryName":"利比里亚(LIBERIA)","ZoneID":"EU"}}
+{"row":"LT","values":{"CountryName":"立陶宛(LITHUANIA)","ZoneID":"EU"}}
+{"row":"LU","values":{"CountryName":"卢森堡(LUXEMBOURG)","ZoneID":"EU"}}
+{"row":"LV","values":{"CountryName":"拉脱维亚(LATVIA)","ZoneID":"EU"}}
+{"row":"LY","values":{"CountryName":"利比亚(LIBYAN)","ZoneID":"EU"}}
+{"row":"MA","values":{"CountryName":"摩洛哥(MOROCCO)","ZoneID":"EU"}}
+{"row":"MC","values":{"CountryName":"摩纳哥(MONACO)","ZoneID":"EU"}}
+{"row":"MD","values":{"CountryName":"摩尔多瓦(MOLDOVA,REPUBLIC OF)","ZoneID":"EU"}}
+{"row":"MG","values":{"CountryName":"马达加斯加(MADAGASCAR)","ZoneID":"EU"}}
+{"row":"ML","values":{"CountryName":"马里(MALI)","ZoneID":"EU"}}
+{"row":"MT","values":{"CountryName":"马耳他(MALTA)","ZoneID":"EU"}}
+{"row":"MU","values":{"CountryName":"毛里求斯(MAURITIUS)","ZoneID":"EU"}}
+{"row":"MW","values":{"CountryName":"马拉维(MALAWI)","ZoneID":"EU"}}
+{"row":"MZ","values":{"CountryName":"莫桑比克(MOZAMBIQUE)","ZoneID":"EU"}}
+{"row":"NA","values":{"CountryName":"纳米比亚(NAMIBIA)","ZoneID":"EU"}}
+{"row":"NE","values":{"CountryName":"尼日尔(NIGER)","ZoneID":"EU"}}
+{"row":"NG","values":{"CountryName":"尼日利亚(NIGERIA)","ZoneID":"EU"}}
+{"row":"NL","values":{"CountryName":"荷兰(NETHERLANDS)","ZoneID":"EU"}}
+{"row":"No","values":{"CountryName":"挪威(NORWAY)","ZoneID":"EU"}}
+{"row":"OM","values":{"CountryName":"阿曼(OMAN)","ZoneID":"EU"}}
+{"row":"PL","values":{"CountryName":"波兰(POLAND)","ZoneID":"EU"}}
+{"row":"PT","values":{"CountryName":"葡萄牙(PORTUGAL)","ZoneID":"EU"}}
+{"row":"QA","values":{"CountryName":"卡塔尔(QATAR)","ZoneID":"EU"}}
+{"row":"RO","values":{"CountryName":"罗马尼亚(ROMANIA)","ZoneID":"EU"}}
+{"row":"RU","values":{"CountryName":"俄罗斯(RUSSIAN FEDERATION)","ZoneID":"EU"}}
+{"row":"SA","values":{"CountryName":"沙特阿拉伯(SAUDI ARABIA)","ZoneID":"EU"}}
+{"row":"sc","values":{"CountryName":"塞舌尔(SEYCHELLES)","ZoneID":"EU"}}
+{"row":"sd","values":{"CountryName":"苏丹(SUDAN)","ZoneID":"EU"}}
+{"row":"SE","values":{"CountryName":"瑞典(SWEDEN)","ZoneID":"EU"}}
+{"row":"SI","values":{"CountryName":"斯洛文尼亚(SLOVENIA)","ZoneID":"EU"}}
+{"row":"SK","values":{"CountryName":"斯洛伐克(SLOVAKIA)","ZoneID":"EU"}}
+{"row":"SM","values":{"CountryName":"圣马力诺(SAN MARINO)","ZoneID":"EU"}}
+{"row":"SN","values":{"CountryName":"塞内加尔(SENEGAL)","ZoneID":"EU"}}
+{"row":"SO","values":{"CountryName":"索马里(SOMALIA)","ZoneID":"EU"}}
+{"row":"SY","values":{"CountryName":"叙利亚(SYRIA)","ZoneID":"EU"}}
+{"row":"SZ","values":{"CountryName":"斯威士兰(SWAZILAND)","ZoneID":"EU"}}
+{"row":"TD","values":{"CountryName":"乍得(CHAD)","ZoneID":"EU"}}
+{"row":"TG","values":{"CountryName":"多哥(TOGO)","ZoneID":"EU"}}
+{"row":"TN","values":{"CountryName":"突尼斯(TUNISIA)","ZoneID":"EU"}}
+{"row":"TR","values":{"CountryName":"土耳其(TURKEY)","ZoneID":"EU"}}
+{"row":"TZ","values":{"CountryName":"坦桑尼亚(TANZANIA)","ZoneID":"EU"}}
+{"row":"UA","values":{"CountryName":"乌克兰(UKRAINE)","ZoneID":"EU"}}
+{"row":"UG","values":{"CountryName":"乌干达(UGANDA)","ZoneID":"EU"}}
+{"row":"YE","values":{"CountryName":"也门(YEMEN)","ZoneID":"EU"}}
+{"row":"YU","values":{"CountryName":"南斯拉夫联盟(YUGOSLAVIA)","ZoneID":"EU"}}
+{"row":"za","values":{"CountryName":"南非(SOUTH AFRICA)","ZoneID":"EU"}}
+{"row":"ZM","values":{"CountryName":"赞比亚(ZAMBIA)","ZoneID":"EU"}}
+{"row":"ZR","values":{"CountryName":"扎伊尔(ZAIRE)","ZoneID":"EU"}}
+{"row":"ZW","values":{"CountryName":"津巴布韦(ZIMBABWE)","ZoneID":"EU"}}
+{"row":"CA","values":{"CountryName":"加拿大(CANADA)","ZoneID":"NA_SA"}}
+{"row":"CR","values":{"CountryName":"哥斯达黎加(COSTA RICA)","ZoneID":"NA_SA"}}
+{"row":"CU","values":{"CountryName":"古巴(CUBA)","ZoneID":"NA_SA"}}
+{"row":"DO","values":{"CountryName":"多米尼加共和国(DOMINICAN REPUBLIC)","ZoneID":"NA_SA"}}
+{"row":"HN","values":{"CountryName":"洪都拉斯(HONDURAS)","ZoneID":"NA_SA"}}
+{"row":"JM","values":{"CountryName":"牙买加(JAMAICA)","ZoneID":"NA_SA"}}
+{"row":"LC","values":{"CountryName":"圣卢西亚(SAINT LUEIA)","ZoneID":"NA_SA"}}
+{"row":"MX","values":{"CountryName":"墨西哥(MEXICO)","ZoneID":"NA_SA"}}
+{"row":"US","values":{"CountryName":"美国(UNITED STATES)","ZoneID":"NA_SA"}}
+{"row":"AR","values":{"CountryName":"阿根廷(ARGENTINA)","ZoneID":"NA_SA"}}
+{"row":"bo","values":{"CountryName":"玻利维亚(BOLIVIA)","ZoneID":"NA_SA"}}
+{"row":"BR","values":{"CountryName":"巴西(BRAZIL)","ZoneID":"NA_SA"}}
+{"row":"CL","values":{"CountryName":"智利(CHILE)","ZoneID":"NA_SA"}}
+{"row":"CO","values":{"CountryName":"哥伦比亚(COLOMBIA)","ZoneID":"NA_SA"}}
+{"row":"EC","values":{"CountryName":"厄瓜多尔(ECUADOR)","ZoneID":"NA_SA"}}
+{"row":"GT","values":{"CountryName":"危地马拉(GUATEMALA)","ZoneID":"NA_SA"}}
+{"row":"NI","values":{"CountryName":"尼加拉瓜(NICARAGUA)","ZoneID":"NA_SA"}}
+{"row":"PA","values":{"CountryName":"巴拿马(PANAMA)","ZoneID":"NA_SA"}}
+{"row":"PE","values":{"CountryName":"秘鲁(PERU)","ZoneID":"NA_SA"}}
+{"row":"PY","values":{"CountryName":"巴拉圭(PARAGUAY)","ZoneID":"NA_SA"}}
+{"row":"UY","values":{"CountryName":"乌拉圭(URUGUAY)","ZoneID":"NA_SA"}}
+{"row":"VE","values":{"CountryName":"委内瑞拉(VENEZUELA)","ZoneID":"NA_SA"}}
+{"row":"GD","values":{"CountryName":"格林纳达(GRENADA)","ZoneID":"NA_SA"}}
+{"row":"VC","values":{"CountryName":"圣文森特岛(SAINT VINCENT)","ZoneID":"NA_SA"}}

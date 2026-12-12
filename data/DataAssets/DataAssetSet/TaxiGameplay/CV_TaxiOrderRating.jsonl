@@ -1,0 +1,2 @@
+{"kind":"CurveTable","object":"/Game/DataAssets/DataAssetSet/TaxiGameplay/CV_TaxiOrderRating.CV_TaxiOrderRating","class":"/Script/Engine.CurveTable","row_map_offset":48,"curve_mode":"SimpleCurves","layout":"validated_native_candidate"}
+{"row":"Rating","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":0,"Keys":[{"Time":0,"Value":0},{"Time":140,"Value":1},{"Time":410,"Value":3},{"Time":550,"Value":4},{"Time":740,"Value":5},{"Time":5000,"Value":5}]}}

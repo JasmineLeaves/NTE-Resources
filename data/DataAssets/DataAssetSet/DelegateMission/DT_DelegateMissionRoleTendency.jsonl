@@ -1,0 +1,12 @@
+{"kind":"DataTable","object":"/Game/DataAssets/DataAssetSet/DelegateMission/DT_DelegateMissionRoleTendency.DT_DelegateMissionRoleTendency","row_type":"/Script/HTGame.DelegateMissionRoleTendencyData","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"1003","values":{"RoleId":"1003","RoleTags":[{"TagName":"DelegateMission.CreativePower"}],"bCannotDispatch":false}}
+{"row":"1005","values":{"RoleId":"1005","RoleTags":[{"TagName":"DelegateMission.Combat"},{"TagName":"DelegateMission.PhysicalPower"}],"bCannotDispatch":false}}
+{"row":"1008","values":{"RoleId":"1008","RoleTags":[{"TagName":"DelegateMission.Patience"},{"TagName":"DelegateMission.Skill"}],"bCannotDispatch":false}}
+{"row":"1010","values":{"RoleId":"1010","RoleTags":[{"TagName":"DelegateMission.PhysicalPower"},{"TagName":"DelegateMission.Curious"}],"bCannotDispatch":false}}
+{"row":"1019","values":{"RoleId":"1019","RoleTags":[{"TagName":"DelegateMission.PhysicalPower"},{"TagName":"DelegateMission.Curious"}],"bCannotDispatch":false}}
+{"row":"1020","values":{"RoleId":"1020","RoleTags":[{"TagName":"DelegateMission.SocialContact"},{"TagName":"DelegateMission.Curious"}],"bCannotDispatch":false}}
+{"row":"1021","values":{"RoleId":"1021","RoleTags":[{"TagName":"DelegateMission.Knowledge"},{"TagName":"DelegateMission.Patience"}],"bCannotDispatch":false}}
+{"row":"1024","values":{"RoleId":"1024","RoleTags":[{"TagName":"DelegateMission.SocialContact"},{"TagName":"DelegateMission.Knowledge"}],"bCannotDispatch":false}}
+{"row":"1029","values":{"RoleId":"1029","RoleTags":[{"TagName":"DelegateMission.Combat"},{"TagName":"DelegateMission.SocialContact"}],"bCannotDispatch":false}}
+{"row":"1033","values":{"RoleId":"1033","RoleTags":[{"TagName":"DelegateMission.Knowledge"},{"TagName":"DelegateMission.Skill"}],"bCannotDispatch":false}}
+{"row":"1039","values":{"RoleId":"1039","RoleTags":[{"TagName":"DelegateMission.PhysicalPower"},{"TagName":"DelegateMission.Combat"}],"bCannotDispatch":false}}

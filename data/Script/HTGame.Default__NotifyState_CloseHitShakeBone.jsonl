@@ -1,0 +1,1 @@
+{"kind":"ClassDefaults","object":"/Script/HTGame.Default__NotifyState_CloseHitShakeBone","class":"/Script/HTGame.NotifyState_CloseHitShakeBone","outer":"/Script/HTGame","is_default":true,"coverage":"loaded_reflected_values_only","values":{"HitShakeBoneOverride":{"bEnable":false,"TimeLength":0.5,"ShakeBoneAnimLayerInstace":null,"NewCurveScale":null,"NewCurveAlpha":null}}}

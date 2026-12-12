@@ -1,0 +1,14 @@
+{"kind":"DataTable","object":"/Game/DataTable/Locker/DT_RandomKeyLocker.DT_RandomKeyLocker","row_type":"/Script/HTGame.RandomKeyLockerData","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"Cabinet_A_1","values":{"Index":1,"Location":{"X":-83534.138993999994,"Y":161678.8002,"Z":3379.7912630000001}}}
+{"row":"Cabinet_A_2","values":{"Index":2,"Location":{"X":-104863.51628900001,"Y":185714.31440599999,"Z":3491.2211980000002}}}
+{"row":"Cabinet_A_3","values":{"Index":3,"Location":{"X":-146102.18655099999,"Y":174858.667912,"Z":7449.9662520000002}}}
+{"row":"Cabinet_B_1","values":{"Index":11,"Location":{"X":-136887.84187100001,"Y":138818.46926499999,"Z":6689.9950920000001}}}
+{"row":"Cabinet_B_2","values":{"Index":12,"Location":{"X":-172662.19893799999,"Y":110766.578853,"Z":7106.8756370000001}}}
+{"row":"Cabinet_B_3","values":{"Index":13,"Location":{"X":-118428.899444,"Y":78820.282009000002,"Z":7108.8746709999996}}}
+{"row":"Cabinet_C_1","values":{"Index":21,"Location":{"X":-42249.024662000003,"Y":-9758.6528560000006,"Z":7804.1174419999998}}}
+{"row":"Cabinet_C_2","values":{"Index":22,"Location":{"X":-63055.618035,"Y":47097.036422999998,"Z":7716.8252060000004}}}
+{"row":"Cabinet_C_3","values":{"Index":23,"Location":{"X":22143.275193000001,"Y":31814.027397999998,"Z":7663.3645020000004}}}
+{"row":"Cabinet_D_1","values":{"Index":31,"Location":{"X":-39283.906032999999,"Y":85067.366393999997,"Z":4816.0436259999997}}}
+{"row":"Cabinet_D_2","values":{"Index":32,"Location":{"X":22554.859213,"Y":78534.917663999993,"Z":6300.215459}}}
+{"row":"Cabinet_D_3","values":{"Index":33,"Location":{"X":-14881.632235999999,"Y":136901.77476500001,"Z":6336.9017789999998}}}
+{"row":"Cabinet_D_4","values":{"Index":34,"Location":{"X":35312.232889999999,"Y":126987.463858,"Z":6994.7673160000004}}}

@@ -1,0 +1,4 @@
+{"kind":"DataTable","object":"/Game/DataTable/TetrisGame/DT_TetrisAttackBlockStateChangeData.DT_TetrisAttackBlockStateChangeData","row_type":"/Script/HTGame.TetrisAttackBlockStateChangeData","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"1","values":{"LeftPlayerCount":4,"AttackBlockStateChangeTime":1.20000005}}
+{"row":"2","values":{"LeftPlayerCount":3,"AttackBlockStateChangeTime":0.75}}
+{"row":"3","values":{"LeftPlayerCount":2,"AttackBlockStateChangeTime":0.25}}

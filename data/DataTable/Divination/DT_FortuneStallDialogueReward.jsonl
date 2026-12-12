@@ -1,0 +1,4 @@
+{"kind":"DataTable","object":"/Game/DataTable/Divination/DT_FortuneStallDialogueReward.DT_FortuneStallDialogueReward","row_type":"/Script/HTGame.HTFortuneStallDialogueRewardData","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"DialogueReward001","values":{"RewardDropID":"drop_SpecialFurniture_DivinationShop","NPCEmotion":{"value":0,"name":"EHTFortuneStallNPCEmotion::Acceptance"}}}
+{"row":"DialogueReward002","values":{"RewardDropID":"None","NPCEmotion":{"value":1,"name":"EHTFortuneStallNPCEmotion::Rebuke"}}}
+{"row":"DialogueReward003","values":{"RewardDropID":"drop_SpecialFurniture_DivinationShop","NPCEmotion":{"value":2,"name":"EHTFortuneStallNPCEmotion::Skepticism"}}}

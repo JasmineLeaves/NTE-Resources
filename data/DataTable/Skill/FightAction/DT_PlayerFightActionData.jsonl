@@ -1,0 +1,13 @@
+{"kind":"DataTable","object":"/Game/DataTable/Skill/FightAction/DT_PlayerFightActionData.DT_PlayerFightActionData","row_type":"/Script/HTGame.PlayerFightActionConfig","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"Stand","values":{"ActionWeigt":0}}
+{"row":"Moveing","values":{"ActionWeigt":0}}
+{"row":"Jump","values":{"ActionWeigt":1}}
+{"row":"NormalAttack","values":{"ActionWeigt":1}}
+{"row":"Doge","values":{"ActionWeigt":2}}
+{"row":"ExtremeDodge","values":{"ActionWeigt":4}}
+{"row":"Skill","values":{"ActionWeigt":3}}
+{"row":"Ultra","values":{"ActionWeigt":6}}
+{"row":"QTE","values":{"ActionWeigt":4}}
+{"row":"Block","values":{"ActionWeigt":5}}
+{"row":"SwitchRole","values":{"ActionWeigt":1}}
+{"row":"BeAttack","values":{"ActionWeigt":-1}}

@@ -1,0 +1,1 @@
+{"kind":"ClassDefaults","object":"/Script/HTGame.Default__AutoCombatConditionObj_EnemyAroundGreaterOrEqualThan","class":"/Script/HTGame.AutoCombatConditionObj_EnemyAroundGreaterOrEqualThan","outer":"/Script/HTGame","is_default":true,"coverage":"loaded_reflected_values_only","values":{"EnemySearchRange":200,"CheckCount":0}}

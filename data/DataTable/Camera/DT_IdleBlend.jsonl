@@ -1,0 +1,2 @@
+{"kind":"DataTable","object":"/Game/DataTable/Camera/DT_IdleBlend.DT_IdleBlend","row_type":"/Script/HTGame.IdleLagSpeedAndMaxDistance","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"1001","values":{"IdleTime":1,"LagSpeedCurveFloatValue":{"object":"/Game/Curve/Camera/Player/Player1001_CameraLagSpeed.Player1001_CameraLagSpeed","index":99708},"LagMaxDistanceCurveFloatValue":null}}

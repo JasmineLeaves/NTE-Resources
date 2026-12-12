@@ -1,0 +1,2 @@
+{"kind":"DataTable","object":"/Game/DataAssets/DataAssetSet/Divination/DT_DivinationToAreaID.DT_DivinationToAreaID","row_type":"/Script/HTGame.DivinationIdToAreaId","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"Divination001","values":{"AreaIds":["001","002","003","004","005","009","006"]}}

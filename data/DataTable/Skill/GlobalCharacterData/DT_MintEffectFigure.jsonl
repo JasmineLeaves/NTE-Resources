@@ -1,0 +1,17 @@
+{"kind":"CurveTable","object":"/Game/DataTable/Skill/GlobalCharacterData/DT_MintEffectFigure.DT_MintEffectFigure","class":"/Script/Engine.CurveTable","row_map_offset":48,"curve_mode":"SimpleCurves","layout":"validated_native_candidate"}
+{"row":"Mint_Pas2_DefAdd","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":0.200000003}]}}
+{"row":"Mint_Pas2_TenacityAdd","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":0.300000012}]}}
+{"row":"Mint_Adcance_1_1_CD","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":3}]}}
+{"row":"Mint_Adcance_2_1","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":0.400000006}]}}
+{"row":"Mint_Adcance_3_1","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":0.150000006}]}}
+{"row":"Mint_Adcance_3_2","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":15}]}}
+{"row":"Mint_Adcance_4_1","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":0.119999997}]}}
+{"row":"Mint_Adcance_5_1","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":0.25}]}}
+{"row":"Mint_Adcance_5_2","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":6}]}}
+{"row":"Mint_Adcance_6_2","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":0.150000006}]}}
+{"row":"Mint_Adcance_6_1","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":0.400000006}]}}
+{"row":"Mint_Adcance_6_AddEnergy","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":2}]}}
+{"row":"Melee_Heterochrome_Show","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":19}]}}
+{"row":"Stamina_Persecond_Show","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":38}]}}
+{"row":"Attack_Duration_Show","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":6}]}}
+{"row":"Skill_Heterochrome_Show","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":1,"Keys":[{"Time":1,"Value":8}]}}

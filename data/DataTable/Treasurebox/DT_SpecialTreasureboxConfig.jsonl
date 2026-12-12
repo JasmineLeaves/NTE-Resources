@@ -1,0 +1,16 @@
+{"kind":"DataTable","object":"/Game/DataTable/Treasurebox/DT_SpecialTreasureboxConfig.DT_SpecialTreasureboxConfig","row_type":"/Script/HTGame.SpecialTreasureboxConfigData","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"OnlineCloneBox_Hospital_001","values":{"LevelName":"DLC_Hospital_FB","DropID":"drop_surprise_Hospital","bNeedUnlock":true}}
+{"row":"OnlineCloneBox_Hospital_002","values":{"LevelName":"DLC_Hospital_FB","DropID":"drop_surprise_Hospital","bNeedUnlock":true}}
+{"row":"OnlineCloneBox_Hospital_003","values":{"LevelName":"DLC_Hospital_FB","DropID":"drop_surprise_Hospital","bNeedUnlock":true}}
+{"row":"OnlineCloneBox_Scaled_001","values":{"LevelName":"DLC_Scaled_zx01","DropID":"drop_Vision_Scaled_Treasurebox","bNeedUnlock":true}}
+{"row":"OnlineCloneBox_Scaled_002","values":{"LevelName":"DLC_Scaled_zx01","DropID":"drop_Vision_Scaled_Treasurebox","bNeedUnlock":true}}
+{"row":"OnlineCloneBox_Scaled_003","values":{"LevelName":"DLC_Scaled_zx01","DropID":"drop_Vision_Scaled_Treasurebox","bNeedUnlock":true}}
+{"row":"OnlineCloneBox_Scaled_004","values":{"LevelName":"DLC_Scaled_zx01","DropID":"drop_Vision_Scaled_Treasurebox","bNeedUnlock":true}}
+{"row":"OnlineCloneBox_Scaled_005","values":{"LevelName":"DLC_Scaled_zx01","DropID":"drop_Vision_Scaled_Treasurebox","bNeedUnlock":true}}
+{"row":"OnlineCloneBox_Scaled_006","values":{"LevelName":"DLC_Scaled_zx01","DropID":"drop_Vision_Scaled_Treasurebox","bNeedUnlock":true}}
+{"row":"OnlineCloneBox_Scaled_007","values":{"LevelName":"DLC_Scaled_zx01","DropID":"drop_Vision_Scaled_Treasurebox","bNeedUnlock":true}}
+{"row":"OnlineCloneBox_Scaled_008","values":{"LevelName":"DLC_Scaled_zx01","DropID":"drop_Vision_Scaled_Treasurebox","bNeedUnlock":true}}
+{"row":"OnlineCloneBox_Scaled_009","values":{"LevelName":"DLC_Scaled_zx01","DropID":"drop_Vision_Scaled_Treasurebox","bNeedUnlock":true}}
+{"row":"OnlineCloneBox_Scaled_010","values":{"LevelName":"DLC_Scaled_zx01","DropID":"drop_Vision_Scaled_Treasurebox","bNeedUnlock":true}}
+{"row":"OnlineCloneBox_Scaled_011","values":{"LevelName":"DLC_Scaled_zx01","DropID":"drop_Vision_Scaled_Treasurebox","bNeedUnlock":true}}
+{"row":"OnlineCloneBox_Scaled_012","values":{"LevelName":"DLC_Scaled_zx01","DropID":"drop_Vision_Scaled_Treasurebox","bNeedUnlock":true}}

@@ -1,0 +1,223 @@
+{
+  "Sources": {
+    "DT_AppearanceData.jsonl": "1cfbeac1111355c08768f641031be4da2ab54d97f6c34772ad4746e19f0b5ddb",
+    "DT_DefaultAppearanceData.jsonl": "0bcf4ffc5d38468acff1c2cbea16f22a392cf8e61bf03cb561199a0fee9559e0"
+  },
+  "DefaultFashions": {
+    "1003": "Fashion_1003_0",
+    "1004": "Fashion_1004_0",
+    "1008": "Fashion_1008_0",
+    "1010": "Fashion_1010_0",
+    "1019": "Fashion_1019_0",
+    "1020": "Fashion_1020_0",
+    "1021": "Fashion_1021_0",
+    "1023": "Fashion_1023_0",
+    "1025": "Fashion_1025_0",
+    "1033": "Fashion_1033_0",
+    "1036": "Fashion_1036_0",
+    "1039": "Fashion_1039_0",
+    "1042": "Fashion_1042_0",
+    "1046": "Fashion_1046_0",
+    "1051": "Fashion_1051_0",
+    "1052": "Fashion_1052_0",
+    "1054": "Fashion_1054_0",
+    "1055": "Fashion_1055_0",
+    "1057": "Fashion_1057_0",
+    "1070": "Fashion_1070_0",
+    "1071": "Fashion_1071_0",
+    "1072": "Fashion_1072_0",
+    "1073": "Fashion_1073_0",
+    "1074": "Fashion_1074_0",
+    "1075": "Fashion_1075_0",
+    "1076": "Fashion_1076_0",
+    "1090": "Fashion_1090_0"
+  },
+  "CharacterFashions": {
+    "1003": [
+      "Fashion_1003_0",
+      "Fashion_1003_1",
+      "Fashion_1003_2"
+    ],
+    "1004": [
+      "Fashion_1004_0",
+      "Fashion_1004_1",
+      "Fashion_1004_2",
+      "Fashion_1004_3",
+      "Fashion_1004_4",
+      "Fashion_1004_nighty"
+    ],
+    "1008": [
+      "Fashion_1008_0"
+    ],
+    "1010": [
+      "Fashion_1010_0",
+      "Fashion_1010_1",
+      "Fashion_1010_2",
+      "Fashion_1010_3",
+      "Fashion_1010_nighty",
+      "Fashion_1010_swimsuit"
+    ],
+    "1019": [
+      "Fashion_1019_0",
+      "Fashion_1019_1",
+      "Fashion_1019_nighty",
+      "Fashion_1019_rpg_level1",
+      "Fashion_1019_rpg_level2",
+      "Fashion_1019_rpg_level3",
+      "Fashion_1019_swimsuit"
+    ],
+    "1020": [
+      "Fashion_1020_0",
+      "Fashion_1020_1"
+    ],
+    "1021": [
+      "Fashion_1021_0"
+    ],
+    "1023": [
+      "Fashion_1023_0",
+      "Fashion_1023_1"
+    ],
+    "1025": [
+      "Fashion_1025_0"
+    ],
+    "1033": [
+      "Fashion_1033_0"
+    ],
+    "1036": [
+      "Fashion_1036_0",
+      "Fashion_1036_1",
+      "Fashion_1036_2",
+      "Fashion_1036_3",
+      "Fashion_1036_nighty",
+      "Fashion_1036_swimsuit"
+    ],
+    "1039": [
+      "Fashion_1039_0",
+      "Fashion_1039_nighty"
+    ],
+    "1042": [
+      "Fashion_1042_0",
+      "Fashion_1042_1",
+      "Fashion_1042_2",
+      "Fashion_1042_nighty",
+      "Fashion_1042_nighty_Balatrolike_CutIn"
+    ],
+    "1046": [
+      "Fashion_1046_0",
+      "Fashion_1046_2",
+      "Fashion_1046_3",
+      "Fashion_1046_4",
+      "Fashion_1046_5",
+      "Fashion_1046_6",
+      "Fashion_1046_7",
+      "Fashion_1046_rpg_level1",
+      "Fashion_1046_rpg_level2",
+      "Fashion_1046_rpg_level3",
+      "Fashion_1046_swimsuit"
+    ],
+    "1051": [
+      "Fashion_1051_0",
+      "Fashion_1051_2",
+      "Fashion_1051_3",
+      "Fashion_1051_4",
+      "Fashion_1051_5",
+      "Fashion_1051_6",
+      "Fashion_1051_7",
+      "Fashion_1051_rpg_level1",
+      "Fashion_1051_rpg_level2",
+      "Fashion_1051_rpg_level3",
+      "Fashion_1051_swimsuit"
+    ],
+    "1052": [
+      "Fashion_1052_0",
+      "Fashion_1052_1",
+      "Fashion_1052_nighty"
+    ],
+    "1054": [
+      "Fashion_1054_0",
+      "Fashion_1054_1",
+      "Fashion_1054_2"
+    ],
+    "1055": [
+      "Fashion_1055_0",
+      "Fashion_1055_nighty"
+    ],
+    "1057": [
+      "Fashion_1057_0",
+      "Fashion_1057_1",
+      "Fashion_1057_2",
+      "Fashion_1057_3",
+      "Fashion_1057_4",
+      "Fashion_1057_nighty"
+    ],
+    "1070": [
+      "Fashion_1070_0"
+    ],
+    "1071": [
+      "Fashion_1071_0",
+      "Fashion_1071_1",
+      "Fashion_1071_nighty",
+      "Fashion_1071_swimsuit"
+    ],
+    "1072": [
+      "Fashion_1072_0",
+      "Fashion_1072_nighty",
+      "Fashion_1072_school",
+      "Fashion_1072_space"
+    ],
+    "1073": [
+      "Fashion_1073_0",
+      "Fashion_1073_1",
+      "Fashion_1073_nighty"
+    ],
+    "1074": [
+      "Fashion_1074_0",
+      "Fashion_1074_1",
+      "Fashion_1074_2",
+      "Fashion_1074_nighty"
+    ],
+    "1075": [
+      "Fashion_1075_0",
+      "Fashion_1075_1",
+      "Fashion_1075_nighty",
+      "Fashion_1075_rpg_level1",
+      "Fashion_1075_rpg_level2",
+      "Fashion_1075_rpg_level3"
+    ],
+    "1076": [
+      "Fashion_1076_0",
+      "Fashion_1076_1",
+      "Fashion_1076_2",
+      "Fashion_1076_3",
+      "Fashion_1076_nighty",
+      "Fashion_1076_rpg_level1"
+    ],
+    "1090": [
+      "Fashion_1090_0",
+      "Fashion_1090_1",
+      "Fashion_1090_2",
+      "Fashion_1090_nighty"
+    ]
+  },
+  "OtherAppearances": [
+    "Fashion_Glide_1004",
+    "Fashion_Glide_1010",
+    "Fashion_Glide_1036",
+    "Fashion_Glide_1042",
+    "Fashion_Glide_1052",
+    "Fashion_Glide_1057",
+    "Fashion_Glide_1070",
+    "Fashion_Glide_1071",
+    "Fashion_Glide_1072",
+    "Fashion_Glide_1074",
+    "Fashion_Glide_1075",
+    "Fashion_Glide_1076",
+    "Fashion_Glide_1090",
+    "Fashion_Glide_all_1",
+    "Fashion_Glide_all_2",
+    "Fashion_Glide_all_3",
+    "Fashion_Glide_all_4",
+    "Fashion_Glide_all_5",
+    "Glide_all_Default"
+  ]
+}

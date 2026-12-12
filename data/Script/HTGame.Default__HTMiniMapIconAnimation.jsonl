@@ -1,0 +1,1 @@
+{"kind":"ClassDefaults","object":"/Script/HTGame.Default__HTMiniMapIconAnimation","class":"/Script/HTGame.HTMiniMapIconAnimation","outer":"/Script/HTGame","is_default":true,"coverage":"loaded_reflected_values_only","values":{"AnimationTime":0,"IconObject":null,"IconWidget":null,"AnimTimecount":0,"bAnimationPlaying":false}}

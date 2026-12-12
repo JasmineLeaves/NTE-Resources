@@ -1,0 +1,1 @@
+{"kind":"ClassDefaults","object":"/Script/HTGame.Default__HTBTTask_WaitForMsg","class":"/Script/HTGame.HTBTTask_WaitForMsg","outer":"/Script/HTGame","is_default":true,"coverage":"loaded_reflected_values_only","values":{"_super":{"_super":{"NodeName":"Keep Wait For Msg","TreeAsset":null,"ParentNode":null},"Services":[],"bIgnoreRestartSelf":false},"WaitMsgArray":[]}}

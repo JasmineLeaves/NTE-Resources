@@ -1,0 +1,1 @@
+{"kind":"ClassDefaults","object":"/Script/HTGame.Default__AnimNotifyState_SwitchRole","class":"/Script/HTGame.AnimNotifyState_SwitchRole","outer":"/Script/HTGame","is_default":true,"coverage":"loaded_reflected_values_only","values":{"CameraModifierClass":null,"bPossessedCharacter":true,"bSkipActivateCamera":false,"CurrentCameraModifier":null}}

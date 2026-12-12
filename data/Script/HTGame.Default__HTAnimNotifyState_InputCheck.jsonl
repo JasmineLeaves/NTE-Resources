@@ -1,0 +1,1 @@
+{"kind":"ClassDefaults","object":"/Script/HTGame.Default__HTAnimNotifyState_InputCheck","class":"/Script/HTGame.HTAnimNotifyState_InputCheck","outer":"/Script/HTGame","is_default":true,"coverage":"loaded_reflected_values_only","values":{"bCheckTranistByInput":false,"bSetOverrideTypeByInput":false,"OverrideVinesIdleTypeByInput":{"value":1,"name":"EVinesIdle::VinesIdle_FootL"}}}

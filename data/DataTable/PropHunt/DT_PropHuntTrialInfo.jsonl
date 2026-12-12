@@ -1,0 +1,3 @@
+{"kind":"DataTable","object":"/Game/DataTable/PropHunt/DT_PropHuntTrialInfo.DT_PropHuntTrialInfo","row_type":"/Script/HTGame.PropHuntTrialInfo","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"PropHunt_jiuyuan","values":{"TrialID":"PropHunt_jiuyuan","GameplayEffect":{"object":"/Game/Blueprints/Abilities/Player/Ability_HideAndSeek/Catcher/Buff_PickAndSeek_Catcher.Buff_PickAndSeek_Catcher_C","index":232689}}}
+{"row":"PropHunt_nanali","values":{"TrialID":"PropHunt_nanali","GameplayEffect":{"object":"/Game/Blueprints/Abilities/Player/Ability_HideAndSeek/Catcher/Buff_PickAndSeek_Catcher.Buff_PickAndSeek_Catcher_C","index":232689}}}

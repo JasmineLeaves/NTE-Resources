@@ -1,0 +1,1 @@
+{"kind":"ClassDefaults","object":"/Script/HTGame.Default__NotifyState_UseSkillDerived","class":"/Script/HTGame.NotifyState_UseSkillDerived","outer":"/Script/HTGame","is_default":true,"coverage":"loaded_reflected_values_only","values":{"TriggerProbabiity":1,"SkillsDerived":[],"bIgnoreSkillCD":false,"OverrideComboCount":-1,"NotifyID":0,"bDebug":false}}

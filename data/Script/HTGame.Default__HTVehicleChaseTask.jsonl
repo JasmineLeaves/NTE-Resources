@@ -1,0 +1,1 @@
+{"kind":"ClassDefaults","object":"/Script/HTGame.Default__HTVehicleChaseTask","class":"/Script/HTGame.HTVehicleChaseTask","outer":"/Script/HTGame","is_default":true,"coverage":"loaded_reflected_values_only","values":{"_super":{"ChaseConfigAsset":null,"ChaseTargetReference":null,"ChaseControllerPrivate":null},"VehicleChaseControllerPrivate":null}}

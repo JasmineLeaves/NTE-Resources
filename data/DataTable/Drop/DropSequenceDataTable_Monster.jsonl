@@ -1,0 +1,6 @@
+{"kind":"DataTable","object":"/Game/DataTable/Drop/DropSequenceDataTable_Monster.DropSequenceDataTable_Monster","row_type":"/Script/HTGame.DropSequenceStaticRangeData","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"droplist_test_0","values":{"ItemID":"drop_test1","SequenceNumType":{"value":0,"name":"DROPSEQUENCENUMTYPE_FIXED"},"Num":1,"SequenceProbability":[],"MinNum":500,"MaxNum":1000,"Formula":"","Weight":-1,"LimitLevel":""}}
+{"row":"droplist_test_1","values":{"ItemID":"drop_test2","SequenceNumType":{"value":0,"name":"DROPSEQUENCENUMTYPE_FIXED"},"Num":1,"SequenceProbability":[],"MinNum":500,"MaxNum":1000,"Formula":"","Weight":-1,"LimitLevel":""}}
+{"row":"droplist_test_2","values":{"ItemID":"drop_test3","SequenceNumType":{"value":0,"name":"DROPSEQUENCENUMTYPE_FIXED"},"Num":1,"SequenceProbability":[],"MinNum":500,"MaxNum":1000,"Formula":"","Weight":-1,"LimitLevel":""}}
+{"row":"droplist_test_3","values":{"ItemID":"drop_test4","SequenceNumType":{"value":0,"name":"DROPSEQUENCENUMTYPE_FIXED"},"Num":1,"SequenceProbability":[],"MinNum":500,"MaxNum":1000,"Formula":"","Weight":-1,"LimitLevel":""}}
+{"row":"droplist_test_4","values":{"ItemID":"drop_test5","SequenceNumType":{"value":0,"name":"DROPSEQUENCENUMTYPE_FIXED"},"Num":1,"SequenceProbability":[],"MinNum":500,"MaxNum":1000,"Formula":"","Weight":-1,"LimitLevel":""}}

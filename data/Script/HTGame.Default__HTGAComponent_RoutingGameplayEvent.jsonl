@@ -1,0 +1,1 @@
+{"kind":"ClassDefaults","object":"/Script/HTGame.Default__HTGAComponent_RoutingGameplayEvent","class":"/Script/HTGame.HTGAComponent_RoutingGameplayEvent","outer":"/Script/HTGame","is_default":true,"coverage":"loaded_reflected_values_only","values":{"EventTagFilter":{"GameplayTags":[],"ParentTags":[]},"DefaultEventTag":{"TagName":"None"}}}

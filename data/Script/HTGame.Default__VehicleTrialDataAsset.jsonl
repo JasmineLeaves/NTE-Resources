@@ -1,0 +1,1 @@
+{"kind":"DataAsset","object":"/Script/HTGame.Default__VehicleTrialDataAsset","class":"/Script/HTGame.VehicleTrialDataAsset","is_default":true,"values":{"_super":{"_super":{"NativeClass":{"object":"/Script/HTGame.VehicleTrialDataAsset","index":10881}},"LoadPolicy":{"value":0,"name":"EHTDataAssetSetLoadPolicy::Never"}},"EditorModeUseVehicleID":"None"}}

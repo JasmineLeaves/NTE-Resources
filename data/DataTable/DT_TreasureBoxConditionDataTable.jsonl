@@ -1,0 +1,2 @@
+{"kind":"DataTable","object":"/Game/DataTable/DT_TreasureBoxConditionDataTable.DT_TreasureBoxConditionDataTable","row_type":"/Script/HTGame.AIRefreshConfig","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"MB_AbandonedCastle_L110049","values":{"RefreshOperation":{"value":0,"name":"ESpawnResultsOperation::AND"},"AIRefreshConditionEntriesOverride":[{"object":"/Game/Blueprints/AI/AIRefreshCondition/Quest/L110049.L110049_C","index":223193}]}}

@@ -1,0 +1,1 @@
+{"kind":"ClassDefaults","object":"/Script/HTGame.Default__HTPlayerGameplayExampleModule","class":"/Script/HTGame.HTPlayerGameplayExampleModule","outer":"/Script/HTGame","is_default":true,"coverage":"loaded_reflected_values_only","values":{"_super":{"SaveData":{"_type":"/Script/HTGame.HTPlayerGameplayExampleSaveData","value":{"Progress":0,"BestScore":0}}},"ReplicatedProgress":0}}

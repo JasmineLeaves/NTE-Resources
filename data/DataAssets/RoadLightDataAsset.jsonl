@@ -1,0 +1,1 @@
+{"kind":"DataAsset","object":"/Game/DataAssets/RoadLightDataAsset.RoadLightDataAsset","class":"/Script/HTGame.HTRoadLightDataAsset","is_default":false,"values":{"_super":{"_super":{"NativeClass":{"object":"/Script/HTGame.HTRoadLightDataAsset","index":7568}}},"PCShowDis":15000,"MobileShowDis":10000,"ShadowsShowDis":3500,"BackfaceCullingDis":3500}}

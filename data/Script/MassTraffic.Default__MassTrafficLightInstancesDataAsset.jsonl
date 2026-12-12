@@ -1,0 +1,1 @@
+{"kind":"DataAsset","object":"/Script/MassTraffic.Default__MassTrafficLightInstancesDataAsset","class":"/Script/MassTraffic.MassTrafficLightInstancesDataAsset","is_default":true,"values":{"_super":{"NativeClass":{"object":"/Script/MassTraffic.MassTrafficLightInstancesDataAsset","index":3768}},"TrafficLightTypesData":null,"TrafficLights":[],"NumTrafficLights":0}}

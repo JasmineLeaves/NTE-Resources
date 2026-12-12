@@ -1,0 +1,1 @@
+{"kind":"ClassDefaults","object":"/Script/HTGame.Default__RCEvent_PlayCharacterMontage","class":"/Script/HTGame.RCEvent_PlayCharacterMontage","outer":"/Script/HTGame","is_default":true,"coverage":"loaded_reflected_values_only","values":{"_super":{"EventName":""},"Montage":null,"PlayRate":1,"StartSectionName":"None","bReplicated":true}}

@@ -1,0 +1,10 @@
+{"kind":"DataTable","object":"/Game/DataTable/DefendAthena/DT_DefendAthenaVendingMachine.DT_DefendAthenaVendingMachine","row_type":"/Script/HTGame.DefendAthenaVendingMachineItemData","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"1","values":{"ItemID":"DefendAthenaTower_1001","RandomWeight":2000,"UnlockWaveLevel":1}}
+{"row":"2","values":{"ItemID":"DefendAthenaTower_1002","RandomWeight":1400,"UnlockWaveLevel":1}}
+{"row":"3","values":{"ItemID":"DefendAthenaTower_1003","RandomWeight":533,"UnlockWaveLevel":1}}
+{"row":"4","values":{"ItemID":"DefendAthenaTower_1004","RandomWeight":1400,"UnlockWaveLevel":1}}
+{"row":"5","values":{"ItemID":"DefendAthenaTower_1005","RandomWeight":1067,"UnlockWaveLevel":1}}
+{"row":"6","values":{"ItemID":"DefendAthenaTower_2001","RandomWeight":533,"UnlockWaveLevel":1}}
+{"row":"7","values":{"ItemID":"DefendAthenaTower_2002","RandomWeight":1267,"UnlockWaveLevel":1}}
+{"row":"8","values":{"ItemID":"DefendAthenaTower_2003","RandomWeight":1267,"UnlockWaveLevel":1}}
+{"row":"9","values":{"ItemID":"DefendAthenaTower_2004","RandomWeight":533,"UnlockWaveLevel":1}}

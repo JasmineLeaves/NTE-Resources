@@ -1,0 +1,6 @@
+{"kind":"DataTable","object":"/Game/DataAssets/DataAssetSet/Activity/BossRush/DT_BossRushCharacterRule.DT_BossRushCharacterRule","row_type":"/Script/HTGame.BossRushCharacterRule","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"1051","values":{"InitialStamina":-1,"TrialID":"1051"}}
+{"row":"1057","values":{"InitialStamina":-1,"TrialID":"1057"}}
+{"row":"1010","values":{"InitialStamina":-1,"TrialID":"1010"}}
+{"row":"1020","values":{"InitialStamina":-1,"TrialID":"1020"}}
+{"row":"1046","values":{"InitialStamina":-1,"TrialID":"1051"}}

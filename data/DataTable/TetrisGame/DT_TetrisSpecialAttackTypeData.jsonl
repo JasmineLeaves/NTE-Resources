@@ -1,0 +1,12 @@
+{"kind":"DataTable","object":"/Game/DataTable/TetrisGame/DT_TetrisSpecialAttackTypeData.DT_TetrisSpecialAttackTypeData","row_type":"/Script/HTGame.TetrisSpecialAttackTypeData","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"1","values":{"AttackType":{"value":1,"name":"ETetrisSpecialAttackType::RemoveRows_One"},"AttackRows":0}}
+{"row":"2","values":{"AttackType":{"value":2,"name":"ETetrisSpecialAttackType::RemoveRows_Two"},"AttackRows":1}}
+{"row":"3","values":{"AttackType":{"value":3,"name":"ETetrisSpecialAttackType::RemoveRows_Three"},"AttackRows":2}}
+{"row":"4","values":{"AttackType":{"value":4,"name":"ETetrisSpecialAttackType::RemoveRows_Four"},"AttackRows":4}}
+{"row":"5","values":{"AttackType":{"value":5,"name":"ETetrisSpecialAttackType::T_Spin_Single"},"AttackRows":2}}
+{"row":"6","values":{"AttackType":{"value":6,"name":"ETetrisSpecialAttackType::T_Spin_Double"},"AttackRows":4}}
+{"row":"7","values":{"AttackType":{"value":7,"name":"ETetrisSpecialAttackType::T_Spin_Triple"},"AttackRows":6}}
+{"row":"8","values":{"AttackType":{"value":8,"name":"ETetrisSpecialAttackType::Mini_T_Single"},"AttackRows":0}}
+{"row":"9","values":{"AttackType":{"value":9,"name":"ETetrisSpecialAttackType::Mini_T_Double"},"AttackRows":1}}
+{"row":"10","values":{"AttackType":{"value":10,"name":"ETetrisSpecialAttackType::Back_To_Back"},"AttackRows":1}}
+{"row":"11","values":{"AttackType":{"value":11,"name":"ETetrisSpecialAttackType::Perfect_Clear"},"AttackRows":4}}

@@ -1,0 +1,1 @@
+{"kind":"ClassDefaults","object":"/Script/HTGame.Default__DividePositionLogicObj","class":"/Script/HTGame.DividePositionLogicObj","outer":"/Script/HTGame","is_default":true,"coverage":"loaded_reflected_values_only","values":{"bEnableDebug":false,"DebugSphereRadius":30,"DebugSphereColor":{"B":0,"G":0,"R":255,"A":255},"DebugDuration":2}}

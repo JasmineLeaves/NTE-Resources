@@ -1,0 +1,4 @@
+{"kind":"DataTable","object":"/Game/DataAssets/DataAssetSet/TaxiGameplay/DT_TaxiGameplayGuestPointRandomRange.DT_TaxiGameplayGuestPointRandomRange","row_type":"/Script/HTGame.TaxiGameplayRandomPointBase","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"800_1200","values":{"RadiusRange":{"LowerBound":{"Type":{"value":0,"name":"ERangeBoundTypes::Exclusive"},"Value":80000},"UpperBound":{"Type":{"value":1,"name":"ERangeBoundTypes::Inclusive"},"Value":120000}},"Prop":10}}
+{"row":"400_800","values":{"RadiusRange":{"LowerBound":{"Type":{"value":0,"name":"ERangeBoundTypes::Exclusive"},"Value":40000},"UpperBound":{"Type":{"value":1,"name":"ERangeBoundTypes::Inclusive"},"Value":80000}},"Prop":80}}
+{"row":"200_400","values":{"RadiusRange":{"LowerBound":{"Type":{"value":1,"name":"ERangeBoundTypes::Inclusive"},"Value":20000},"UpperBound":{"Type":{"value":1,"name":"ERangeBoundTypes::Inclusive"},"Value":40000}},"Prop":10}}

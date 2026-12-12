@@ -1,0 +1,9 @@
+{"kind":"DataTable","object":"/Game/DataTable/TetrisGame/DT_TetrisNormalElementKickWallData.DT_TetrisNormalElementKickWallData","row_type":"/Script/HTGame.TetrisNormalElementKickWallData","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"1","values":{"BeforeRotationIndex":0,"TargetRotationIndex":1,"TryPositions":[{"X":0,"Y":0},{"X":-1,"Y":0},{"X":-1,"Y":1},{"X":0,"Y":-2},{"X":-1,"Y":-2}]}}
+{"row":"2","values":{"BeforeRotationIndex":1,"TargetRotationIndex":0,"TryPositions":[{"X":0,"Y":0},{"X":1,"Y":0},{"X":1,"Y":-1},{"X":0,"Y":2},{"X":1,"Y":2}]}}
+{"row":"3","values":{"BeforeRotationIndex":1,"TargetRotationIndex":2,"TryPositions":[{"X":0,"Y":0},{"X":1,"Y":0},{"X":1,"Y":-1},{"X":0,"Y":2},{"X":1,"Y":2}]}}
+{"row":"4","values":{"BeforeRotationIndex":2,"TargetRotationIndex":1,"TryPositions":[{"X":0,"Y":0},{"X":-1,"Y":0},{"X":-1,"Y":1},{"X":0,"Y":-2},{"X":-1,"Y":-2}]}}
+{"row":"5","values":{"BeforeRotationIndex":2,"TargetRotationIndex":3,"TryPositions":[{"X":0,"Y":0},{"X":1,"Y":0},{"X":1,"Y":1},{"X":0,"Y":-2},{"X":1,"Y":-2}]}}
+{"row":"6","values":{"BeforeRotationIndex":3,"TargetRotationIndex":2,"TryPositions":[{"X":0,"Y":0},{"X":-1,"Y":0},{"X":-1,"Y":-1},{"X":0,"Y":2},{"X":-1,"Y":2}]}}
+{"row":"7","values":{"BeforeRotationIndex":3,"TargetRotationIndex":0,"TryPositions":[{"X":0,"Y":0},{"X":-1,"Y":0},{"X":-1,"Y":-1},{"X":0,"Y":2},{"X":-1,"Y":2}]}}
+{"row":"8","values":{"BeforeRotationIndex":0,"TargetRotationIndex":3,"TryPositions":[{"X":0,"Y":0},{"X":1,"Y":0},{"X":1,"Y":1},{"X":0,"Y":-2},{"X":1,"Y":-2}]}}

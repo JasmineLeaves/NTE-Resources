@@ -1,0 +1,7 @@
+{"kind":"DataTable","object":"/Game/DataTable/Setting/DT_CameraSettingSliderOption.DT_CameraSettingSliderOption","row_type":"/Script/HTGame.SettingOptionSliderDataRow","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"fAimmingTouchRateX","values":{"DefaultValue":5}}
+{"row":"fAimmingTouchRateY","values":{"DefaultValue":5}}
+{"row":"fCameraSlideYawSpeed","values":{"DefaultValue":5}}
+{"row":"fCameraSlidePitchSpeed","values":{"DefaultValue":5}}
+{"row":"fFPCameraSlideYawSpeed","values":{"DefaultValue":5}}
+{"row":"fFPCameraSlidePitchSpeed","values":{"DefaultValue":7}}

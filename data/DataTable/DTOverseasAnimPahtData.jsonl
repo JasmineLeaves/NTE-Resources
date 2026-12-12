@@ -1,0 +1,3 @@
+{"kind":"DataTable","object":"/Game/DataTable/DTOverseasAnimPahtData.DTOverseasAnimPahtData","row_type":"/Script/HTGame.OverseasAnimPahtData","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"/Game/Characters","values":{"Path":"/Game/Characters","OverseasPath":"/Game/Characters/L10N_mouth/"}}
+{"row":"/Game/Maps_4N/Characters","values":{"Path":"/Game/Maps_4N/Characters","OverseasPath":"/Game/Maps_4N/Characters/L10N_mouth/"}}

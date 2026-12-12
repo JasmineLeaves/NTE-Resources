@@ -1,0 +1,1 @@
+{"kind":"GameplayAsset","object":"/Script/CriWareMana.Default__CriWareManaSettings","class":"/Script/CriWareMana.CriWareManaSettings","outer":"/Script/CriWareMana","is_default":true,"coverage":"loaded_reflected_values_only","values":{"bEnableLoggingMana":false,"ManaMovieSettings":{"MaxMovieDecoderHandles":4,"MaxMovieBitRate":0,"MaxMovieStreams":1,"bDoFrameSkipping":false}}}

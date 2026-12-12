@@ -1,0 +1,1 @@
+{"kind":"ClassDefaults","object":"/Script/HTGame.Default__HTATT_LoadAllBlueprints","class":"/Script/HTGame.HTATT_LoadAllBlueprints","outer":"/Script/HTGame","is_default":true,"coverage":"loaded_reflected_values_only","values":{"BatchSize":10,"BatchInterval":0.300000012,"ReleaseWaitTime":3,"SpawnSpacing":200,"AllBlueprintAssets":[],"SpawnedActors":[]}}

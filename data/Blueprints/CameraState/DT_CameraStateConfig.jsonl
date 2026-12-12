@@ -1,0 +1,2 @@
+{"kind":"DataTable","object":"/Game/Blueprints/CameraState/DT_CameraStateConfig.DT_CameraStateConfig","row_type":"/Script/HTGame.HTCameraStateConfigRow","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"CameraState.Fighting","values":{"CameraStateID":{"TagName":"CameraState.Fighting"},"CameraStateClass":{"asset_path":"/Game/Blueprints/CameraState/CS_Fighting.CS_Fighting_C","value":{"AssetPath":{"PackageName":"/Game/Blueprints/CameraState/CS_Fighting","AssetName":"CS_Fighting_C"},"SubPathString":""}}}}

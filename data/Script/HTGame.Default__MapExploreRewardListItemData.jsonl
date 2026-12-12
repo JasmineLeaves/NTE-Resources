@@ -1,0 +1,1 @@
+{"kind":"ClassDefaults","object":"/Script/HTGame.Default__MapExploreRewardListItemData","class":"/Script/HTGame.MapExploreRewardListItemData","outer":"/Script/HTGame","is_default":true,"coverage":"loaded_reflected_values_only","values":{"DropID":"None","ActiveValue":0,"RewardType":{"value":0,"name":"EMapExploreRewardType::UnActive"}}}

@@ -1,0 +1,1 @@
+{"kind":"ClassDefaults","object":"/Script/HTGame.Default__HTMassTrafficBusSpawnDataGenerator","class":"/Script/HTGame.HTMassTrafficBusSpawnDataGenerator","outer":"/Script/HTGame","is_default":true,"coverage":"loaded_reflected_values_only","values":{"_super":{"RandomSelectionSeed":0,"bUseCustomSeed":false},"VehicleTypeSpacings":[],"RandomSeed":0,"ObstacleExclusionRadius":5000}}

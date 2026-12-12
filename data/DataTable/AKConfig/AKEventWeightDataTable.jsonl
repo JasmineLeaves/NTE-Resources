@@ -1,0 +1,8 @@
+{"kind":"DataTable","object":"/Game/DataTable/AKConfig/AKEventWeightDataTable.AKEventWeightDataTable","row_type":"/Script/HTGame.AKEventWeightRow","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"EventWeight_0","values":{"ContainsString":"Skill","EventWeight":100,"Comments":"技能"}}
+{"row":"NewRow","values":{"ContainsString":"Atk","EventWeight":90,"Comments":"普攻"}}
+{"row":"NewRow_0","values":{"ContainsString":"Vo","EventWeight":100,"Comments":"语音"}}
+{"row":"NewRow_1","values":{"ContainsString":"Fts","EventWeight":70,"Comments":"脚步"}}
+{"row":"NewRow_2","values":{"ContainsString":"Cloth","EventWeight":50,"Comments":"衣物"}}
+{"row":"NewRow_3","values":{"ContainsString":"Pendant","EventWeight":50,"Comments":"挂件"}}
+{"row":"NewRow_4","values":{"ContainsString":"Impact","EventWeight":90,"Comments":"击中"}}

@@ -1,0 +1,1 @@
+{"kind":"ClassDefaults","object":"/Game/Blueprints/Abilities/Condition/Player/pvp/con_ispvp.Default__con_ispvp_C","class":"/Game/Blueprints/Abilities/Condition/Player/pvp/con_ispvp.con_ispvp_C","outer":"/Game/Blueprints/Abilities/Condition/Player/pvp/con_ispvp","is_default":true,"coverage":"loaded_reflected_values_only","values":{"_super":{"ServerCheck":true}}}

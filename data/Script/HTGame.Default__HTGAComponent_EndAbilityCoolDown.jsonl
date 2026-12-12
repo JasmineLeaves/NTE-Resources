@@ -1,0 +1,1 @@
+{"kind":"ClassDefaults","object":"/Script/HTGame.Default__HTGAComponent_EndAbilityCoolDown","class":"/Script/HTGame.HTGAComponent_EndAbilityCoolDown","outer":"/Script/HTGame","is_default":true,"coverage":"loaded_reflected_values_only","values":{"ActivatedInfiniteCD":null,"TriggerEndEventTags":{"GameplayTags":[],"ParentTags":[]}}}

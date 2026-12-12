@@ -1,0 +1,10 @@
+{
+  "ModuleSha256": "8cc26492f4d76a8cf4761eb8b13f853582b5feb02b86eeaca692a48c1f640657",
+  "Source": "Target level row and residual EXP: native 0x1491590e0; per-card costs: DT_ItemConfig; overflow card refund: greedy DT_ItemConfig decomposition with gold adjustment (0x14915ac00).",
+  "UsesTargetLevelRow": true,
+  "CurrencyId": "gold",
+  "CurrencyNumerator": 1,
+  "CurrencyDenominator": 4,
+  "RetainOverflow": false,
+  "ReturnOverflowCards": true
+}

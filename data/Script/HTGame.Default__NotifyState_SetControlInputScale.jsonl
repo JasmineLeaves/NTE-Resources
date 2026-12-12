@@ -1,0 +1,1 @@
+{"kind":"ClassDefaults","object":"/Script/HTGame.Default__NotifyState_SetControlInputScale","class":"/Script/HTGame.NotifyState_SetControlInputScale","outer":"/Script/HTGame","is_default":true,"coverage":"loaded_reflected_values_only","values":{"YawInputScale":1,"PitchInputScale":1}}

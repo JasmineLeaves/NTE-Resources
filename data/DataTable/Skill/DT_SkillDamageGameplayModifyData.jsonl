@@ -1,0 +1,15 @@
+{"kind":"DataTable","object":"/Game/DataTable/Skill/DT_SkillDamageGameplayModifyData.DT_SkillDamageGameplayModifyData","row_type":"/Script/HTGame.DamageGameplayModifyData","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"GE_Player_Oneiroi_Melee1_Damage","values":{"FTAtkRateBaseCoefficient":0.899999976}}
+{"row":"GE_Player_Oneiroi_Melee2_Damage","values":{"FTAtkRateBaseCoefficient":0.899999976}}
+{"row":"GE_Player_Oneiroi_Melee3_Damage","values":{"FTAtkRateBaseCoefficient":0.899999976}}
+{"row":"GE_Player_Oneiroi_Melee4_Damage","values":{"FTAtkRateBaseCoefficient":0.75}}
+{"row":"GE_Player_Oneiroi_Melee5_Damage","values":{"FTAtkRateBaseCoefficient":0.800000012}}
+{"row":"GE_Player_Oneiroi_Branch1_Damage","values":{"FTAtkRateBaseCoefficient":0.75}}
+{"row":"GE_Player_Oneiroi_Branch2_Damage","values":{"FTAtkRateBaseCoefficient":0.899999976}}
+{"row":"GE_Player_Oneiroi_Branch3_Damage","values":{"FTAtkRateBaseCoefficient":0.899999976}}
+{"row":"GE_Player_Oneiroi_Branch5_Damage","values":{"FTAtkRateBaseCoefficient":0.899999976}}
+{"row":"GE_Player_Oneiroi_Skill_Gun_Damage","values":{"FTAtkRateBaseCoefficient":0.75}}
+{"row":"GE_Player_Oneiroi_Skill_Syringe_Damage","values":{"FTAtkRateBaseCoefficient":0.75}}
+{"row":"GE_Player_Oneiroi_Skill_Trumpet_Damage","values":{"FTAtkRateBaseCoefficient":0.75}}
+{"row":"GE_Player_Oneiroi_UltraSkill_Damage","values":{"FTAtkRateBaseCoefficient":0.600000024}}
+{"row":"GE_Player_Oneiroi_UltraSkill1_Damage","values":{"FTAtkRateBaseCoefficient":0.600000024}}

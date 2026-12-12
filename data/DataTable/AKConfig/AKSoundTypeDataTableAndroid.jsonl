@@ -1,0 +1,14 @@
+{"kind":"DataTable","object":"/Game/DataTable/AKConfig/AKSoundTypeDataTableAndroid.AKSoundTypeDataTableAndroid","row_type":"/Script/HTGame.AKSoundLimitCountRow","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"SoundType_5","values":{"SoundObjectName":"Player","MaxLimitCount":20,"Commont":"玩家相关，脚步衣服，武器，击中等"}}
+{"row":"SoundType_4","values":{"SoundObjectName":"Npc_Boss","MaxLimitCount":10,"Commont":"世界boss相关"}}
+{"row":"SoundType_2","values":{"SoundObjectName":"Npc_Mon","MaxLimitCount":10,"Commont":"小怪相关"}}
+{"row":"SoundType_1","values":{"SoundObjectName":"Character","MaxLimitCount":5,"Commont":"重要的npc，局长"}}
+{"row":"SoundType_0","values":{"SoundObjectName":"Amb_3D","MaxLimitCount":4,"Commont":"环境声，3d点声源相关"}}
+{"row":"NewRow","values":{"SoundObjectName":"Npc_Crowd","MaxLimitCount":2,"Commont":"群杂"}}
+{"row":"NewRow_0","values":{"SoundObjectName":"Items","MaxLimitCount":10,"Commont":"物品相关"}}
+{"row":"NewRow_1","values":{"SoundObjectName":"CrowdCarHigh","MaxLimitCount":4,"Commont":"路网载具"}}
+{"row":"NewRow_2","values":{"SoundObjectName":"Vehicle","MaxLimitCount":16,"Commont":"玩家载具"}}
+{"row":"NewRow_3","values":{"SoundObjectName":"Npc_Animal","MaxLimitCount":5,"Commont":"动物相关"}}
+{"row":"NewRow_4","values":{"SoundObjectName":"Npc_Anomaly","MaxLimitCount":10,"Commont":"异象怪物"}}
+{"row":"NewRow_5","values":{"SoundObjectName":"CrowdCarLow","MaxLimitCount":3,"Commont":"低精度路网载具"}}
+{"row":"NewRow_6","values":{"SoundObjectName":"Amb_2D","MaxLimitCount":8,"Commont":"2D环境声"}}

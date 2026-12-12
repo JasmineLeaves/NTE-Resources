@@ -1,0 +1,16 @@
+{"kind":"DataTable","object":"/Game/DataTable/TetrisGame/DT_TetrisElementSourceType.DT_TetrisElementSourceType","row_type":"/Script/HTGame.TetrisElementSourceType","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"1","values":{"SourceType":{"value":3,"name":"ETetrisElementBlockType::IsUsed_Type1"},"ElementColor":{"B":255,"G":203,"R":123,"A":255}}}
+{"row":"0","values":{"SourceType":{"value":0,"name":"ETetrisElementBlockType::None"},"ElementColor":{"B":255,"G":255,"R":255,"A":0}}}
+{"row":"2","values":{"SourceType":{"value":4,"name":"ETetrisElementBlockType::IsUsed_Type2"},"ElementColor":{"B":254,"G":86,"R":165,"A":255}}}
+{"row":"3","values":{"SourceType":{"value":5,"name":"ETetrisElementBlockType::IsUsed_Type3"},"ElementColor":{"B":108,"G":209,"R":255,"A":255}}}
+{"row":"4","values":{"SourceType":{"value":6,"name":"ETetrisElementBlockType::IsUsed_Type4"},"ElementColor":{"B":64,"G":145,"R":254,"A":255}}}
+{"row":"5","values":{"SourceType":{"value":7,"name":"ETetrisElementBlockType::IsUsed_Type5"},"ElementColor":{"B":243,"G":74,"R":74,"A":255}}}
+{"row":"6","values":{"SourceType":{"value":8,"name":"ETetrisElementBlockType::IsUsed_Type6"},"ElementColor":{"B":142,"G":221,"R":76,"A":255}}}
+{"row":"7","values":{"SourceType":{"value":9,"name":"ETetrisElementBlockType::IsUsed_Type7"},"ElementColor":{"B":100,"G":96,"R":255,"A":255}}}
+{"row":"8","values":{"SourceType":{"value":1,"name":"ETetrisElementBlockType::Shadow_Type"},"ElementColor":{"B":0,"G":0,"R":0,"A":26}}}
+{"row":"9","values":{"SourceType":{"value":2,"name":"ETetrisElementBlockType::PreviewBg_Type"},"ElementColor":{"B":29,"G":29,"R":29,"A":255}}}
+{"row":"10","values":{"SourceType":{"value":11,"name":"ETetrisElementBlockType::AttackBlock_None"},"ElementColor":{"B":95,"G":95,"R":95,"A":255}}}
+{"row":"11","values":{"SourceType":{"value":12,"name":"ETetrisElementBlockType::AttackBlock_FirstStage"},"ElementColor":{"B":75,"G":190,"R":255,"A":255}}}
+{"row":"12","values":{"SourceType":{"value":13,"name":"ETetrisElementBlockType::AttackBlock_SecondStage"},"ElementColor":{"B":64,"G":60,"R":224,"A":255}}}
+{"row":"13","values":{"SourceType":{"value":14,"name":"ETetrisElementBlockType::AttackBlock_ThirdStage"},"ElementColor":{"B":64,"G":60,"R":224,"A":255}}}
+{"row":"14","values":{"SourceType":{"value":10,"name":"ETetrisElementBlockType::IsUsed_AttackBlock"},"ElementColor":{"B":249,"G":255,"R":250,"A":255}}}

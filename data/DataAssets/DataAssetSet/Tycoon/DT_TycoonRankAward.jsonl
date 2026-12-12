@@ -1,0 +1,11 @@
+{"kind":"DataTable","object":"/Game/DataAssets/DataAssetSet/Tycoon/DT_TycoonRankAward.DT_TycoonRankAward","row_type":"/Script/HTGame.TycoonRankAwardConfig","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"testFirstAward","values":{"ID":"testFirstAward","PeriodID":"P1","RankBegin":1,"RankEnd":5,"DropGroupID":"drop_Title_TycoonRank_001"}}
+{"row":"testSecondAward","values":{"ID":"testSecondAward","PeriodID":"P1","RankBegin":6,"RankEnd":15,"DropGroupID":"drop_Title_TycoonRank_002"}}
+{"row":"testThirdAward","values":{"ID":"testThirdAward","PeriodID":"P1","RankBegin":16,"RankEnd":30,"DropGroupID":"drop_Title_TycoonRank_003"}}
+{"row":"testForthAward","values":{"ID":"testForthAward","PeriodID":"P1","RankBegin":31,"RankEnd":60,"DropGroupID":"drop_Title_TycoonRank_004"}}
+{"row":"testFifthAward","values":{"ID":"testFifthAward","PeriodID":"P1","RankBegin":61,"RankEnd":100,"DropGroupID":"drop_Title_TycoonRank_005"}}
+{"row":"FirstAward","values":{"ID":"FirstAward","PeriodID":"P2","RankBegin":1,"RankEnd":5,"DropGroupID":"drop_Title_TycoonRank_001"}}
+{"row":"SecondAward","values":{"ID":"SecondAward","PeriodID":"P2","RankBegin":6,"RankEnd":15,"DropGroupID":"drop_Title_TycoonRank_002"}}
+{"row":"ThirdAward","values":{"ID":"ThirdAward","PeriodID":"P2","RankBegin":16,"RankEnd":30,"DropGroupID":"drop_Title_TycoonRank_003"}}
+{"row":"ForthAward","values":{"ID":"ForthAward","PeriodID":"P2","RankBegin":31,"RankEnd":60,"DropGroupID":"drop_Title_TycoonRank_004"}}
+{"row":"FifthAward","values":{"ID":"FifthAward","PeriodID":"P2","RankBegin":61,"RankEnd":100,"DropGroupID":"drop_Title_TycoonRank_005"}}

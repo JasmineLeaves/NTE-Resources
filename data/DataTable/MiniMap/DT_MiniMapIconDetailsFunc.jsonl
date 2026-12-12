@@ -1,0 +1,5 @@
+{"kind":"DataTable","object":"/Game/DataTable/MiniMap/DT_MiniMapIconDetailsFunc.DT_MiniMapIconDetailsFunc","row_type":"/Script/HTGame.MiniMapIconDetailsFuncData","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"Trace","values":{"FuncName":{"_unresolved":"FText native layout unverified; candidates are not confirmed translations","address":"0x2f96e2148","raw_hex":"a0ccdafa020000000000000000000000","candidates":[]}}}
+{"row":"Transfer","values":{"FuncName":{"_unresolved":"FText native layout unverified; candidates are not confirmed translations","address":"0x2f96e21c8","raw_hex":"70ccdafa020000000000000000000000","candidates":[]}}}
+{"row":"InActived","values":{"FuncName":{"_unresolved":"FText native layout unverified; candidates are not confirmed translations","address":"0x2f96ef088","raw_hex":"40ccdafa020000000000000000000000","candidates":[]}}}
+{"row":"CancelTrace","values":{"FuncName":{"_unresolved":"FText native layout unverified; candidates are not confirmed translations","address":"0x2f96ef068","raw_hex":"70d8dafa020000000000000000000000","candidates":[]}}}

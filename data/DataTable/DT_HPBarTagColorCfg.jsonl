@@ -1,0 +1,2 @@
+{"kind":"DataTable","object":"/Game/DataTable/DT_HPBarTagColorCfg.DT_HPBarTagColorCfg","row_type":"/Script/HTGame.HPBarTagColorCfg","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"UI_HeadUpInfo","values":{"HPBarTagColorMap":[{"key":{"TagName":"Ability.Monster.HPBar.Green"},"value":{"Priority":-1,"ForeColor":{"R":0,"G":1,"B":0.0557079986,"A":1},"BackColor":{"R":1,"G":1,"B":1,"A":1}}}],"DefaultHPBarColor":{"Priority":-1,"ForeColor":{"R":1,"G":0,"B":0,"A":1},"BackColor":{"R":1,"G":1,"B":1,"A":1}}}}

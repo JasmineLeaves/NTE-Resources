@@ -1,0 +1,3 @@
+{"kind":"DataTable","object":"/Game/Blueprints/GameFeatures/Meta/DT_MetaAlbumPage.DT_MetaAlbumPage","row_type":"/Script/HTGame.HTMetaAlbumPageConfig","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"Page_001","values":{"SortOrder":0,"PhotoIds":["Photo_001","Photo_002","Photo_003","Photo_004","Photo_005","Photo_006"]}}
+{"row":"Page_002","values":{"SortOrder":1,"PhotoIds":["Photo_007","Photo_008","Photo_009","Photo_010","Photo_011","Photo_012"]}}

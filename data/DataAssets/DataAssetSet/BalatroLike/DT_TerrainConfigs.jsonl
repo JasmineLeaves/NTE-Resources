@@ -1,0 +1,3 @@
+{"kind":"DataTable","object":"/Game/DataAssets/DataAssetSet/BalatroLike/DT_TerrainConfigs.DT_TerrainConfigs","row_type":"/Script/HTGame.HTBalatroTerrainConfig","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"TestTerrainRiverside","values":{"PlotType":{"value":1,"name":"EHTBalatroPlotType::Riverside"},"Weight":1,"FromAct":1,"bLocked":false}}
+{"row":"TestTerrainPark","values":{"PlotType":{"value":3,"name":"EHTBalatroPlotType::Park"},"Weight":1,"FromAct":1,"bLocked":false}}

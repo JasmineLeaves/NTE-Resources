@@ -1,0 +1,9 @@
+{"kind":"DataTable","object":"/Game/DataTable/DT_Platform.DT_Platform","row_type":"/Script/HTGame.PlatformData","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"Windows","values":{"ShowJoyStick":false}}
+{"row":"IOS","values":{"ShowJoyStick":true}}
+{"row":"Android","values":{"ShowJoyStick":true}}
+{"row":"Mac","values":{"ShowJoyStick":false}}
+{"row":"Linux","values":{"ShowJoyStick":false}}
+{"row":"PS4","values":{"ShowJoyStick":false}}
+{"row":"PS5","values":{"ShowJoyStick":false}}
+{"row":"OpenHarmony","values":{"ShowJoyStick":true}}

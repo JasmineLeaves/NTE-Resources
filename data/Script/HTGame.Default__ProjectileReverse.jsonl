@@ -1,0 +1,1 @@
+{"kind":"ClassDefaults","object":"/Script/HTGame.Default__ProjectileReverse","class":"/Script/HTGame.ProjectileReverse","outer":"/Script/HTGame","is_default":true,"coverage":"loaded_reflected_values_only","values":{"_super":{"_super":{"OwnerProjectile":null,"SortPriority":0}},"LerpCurveSpeed":null,"LerpTimeDuration":0,"ProjectStopTime":0,"ServerDelayDestroyTime":0.5}}

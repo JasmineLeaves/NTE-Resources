@@ -1,0 +1,8 @@
+{"kind":"DataTable","object":"/Game/DataTable/Shop/CurrencySlotDataTable.CurrencySlotDataTable","row_type":"/Script/HTGame.CurrencySlotData","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"Fons","values":{"ItemID":"Fons","OpenUIName":""}}
+{"row":"Annulith","values":{"ItemID":"Annulith","OpenUIName":""}}
+{"row":"Riftcrystal","values":{"ItemID":"Riftcrystal","OpenUIName":""}}
+{"row":"ExchangeTicket","values":{"ItemID":"ExchangeTicket","OpenUIName":""}}
+{"row":"OracleStone","values":{"ItemID":"OracleStone","OpenUIName":""}}
+{"row":"AnnulithAdd","values":{"ItemID":"Annulith","OpenUIName":"CurrencyConvert"}}
+{"row":"RiftcrystalAdd","values":{"ItemID":"Riftcrystal","OpenUIName":"Mall&RechargeShop"}}

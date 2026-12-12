@@ -1,0 +1,6 @@
+{"kind":"DataTable","object":"/Game/DataTable/AKConfig/AKDirctorWeightDataTable.AKDirctorWeightDataTable","row_type":"/Script/HTGame.AKDirctorWeightRow","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"NewRow","values":{"End":500,"Weight":100}}
+{"row":"NewRow_0","values":{"End":1500,"Weight":90}}
+{"row":"NewRow_1","values":{"End":3000,"Weight":80}}
+{"row":"NewRow_2","values":{"End":5000,"Weight":70}}
+{"row":"NewRow_3","values":{"End":10000,"Weight":60}}

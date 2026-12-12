@@ -1,0 +1,3 @@
+{"kind":"DataTable","object":"/Game/DataTable/Skill/AirFight/DT_AirFightExecutionData.DT_AirFightExecutionData","row_type":"/Script/HTGame.AirFightExecutionTable","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"1000001","values":{"FightID":"100001","ExeNum":10,"IsOutLog":true}}
+{"row":"1000002","values":{"FightID":"100002","ExeNum":10,"IsOutLog":false}}

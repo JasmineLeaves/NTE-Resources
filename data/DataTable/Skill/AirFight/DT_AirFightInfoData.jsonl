@@ -1,0 +1,3 @@
+{"kind":"DataTable","object":"/Game/DataTable/Skill/AirFight/DT_AirFightInfoData.DT_AirFightInfoData","row_type":"/Script/HTGame.AirFightInfoTable","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"100001","values":{"CharacterInfoList":["1001_a","1666_b","1009_c","1019_d"],"MonsterInfo":"mon_01_BP_a","HandInfo":"1000000"}}
+{"row":"100002","values":{"CharacterInfoList":["1001_a","1001_b","1001_c"],"MonsterInfo":"mon_01_BP_a","HandInfo":"1000000"}}

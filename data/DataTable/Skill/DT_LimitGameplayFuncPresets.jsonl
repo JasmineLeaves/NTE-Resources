@@ -1,0 +1,16 @@
+{"kind":"DataTable","object":"/Game/DataTable/Skill/DT_LimitGameplayFuncPresets.DT_LimitGameplayFuncPresets","row_type":"/Script/HTGame.LimitEffectPreset","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"TrainState","values":{"LimitGamePlayFun":4325374,"LimitSpecialAbilities":0}}
+{"row":"BusState","values":{"LimitGamePlayFun":4317182,"LimitSpecialAbilities":0}}
+{"row":"SpecialBanState","values":{"LimitGamePlayFun":135168,"LimitSpecialAbilities":4}}
+{"row":"ClimbBanState","values":{"LimitGamePlayFun":163846,"LimitSpecialAbilities":4}}
+{"row":"OnlyGroundMoveState","values":{"LimitGamePlayFun":37997054,"LimitSpecialAbilities":4}}
+{"row":"GroundMoveBattleState","values":{"LimitGamePlayFun":166086,"LimitSpecialAbilities":4}}
+{"row":"ResourceCloneState","values":{"LimitGamePlayFun":2129920,"LimitSpecialAbilities":0}}
+{"row":"Default","values":{"LimitGamePlayFun":6412702,"LimitSpecialAbilities":0}}
+{"row":"WorldBoss","values":{"LimitGamePlayFun":52465670,"LimitSpecialAbilities":4}}
+{"row":"Elevator","values":{"LimitGamePlayFun":6412798,"LimitSpecialAbilities":0}}
+{"row":"CarBuild","values":{"LimitGamePlayFun":4282782,"LimitSpecialAbilities":0}}
+{"row":"WeeklyClone","values":{"LimitGamePlayFun":52461574,"LimitSpecialAbilities":4}}
+{"row":"PrisonBoxing","values":{"LimitGamePlayFun":2143270918,"LimitSpecialAbilities":6}}
+{"row":"4N_M","values":{"LimitGamePlayFun":2942818782,"LimitSpecialAbilities":6}}
+{"row":"4N_FB","values":{"LimitGamePlayFun":3173423110,"LimitSpecialAbilities":6}}

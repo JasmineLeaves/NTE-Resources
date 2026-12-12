@@ -1,0 +1,2 @@
+{"kind":"DataTable","object":"/Game/DataTable/Skill/AirFight/DT_AirFightMonsterData.DT_AirFightMonsterData","row_type":"/Script/HTGame.AirFightMonsterTable","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"mon_01_BP_a","values":{"MonsterID":"mon_01_BP","SapwnMonsterClass":{"asset_path":"/Game/Blueprints/Character/Monster/mon_01/mon_01_BP.mon_01_BP_C","value":{"AssetPath":{"PackageName":"/Game/Blueprints/Character/Monster/mon_01/mon_01_BP","AssetName":"mon_01_BP_C"},"SubPathString":""}},"MonsterLevel":10,"MonsterPackID":"20000"}}

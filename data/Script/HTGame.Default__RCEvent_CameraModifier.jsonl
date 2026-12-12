@@ -1,0 +1,1 @@
+{"kind":"ClassDefaults","object":"/Script/HTGame.Default__RCEvent_CameraModifier","class":"/Script/HTGame.RCEvent_CameraModifier","outer":"/Script/HTGame","is_default":true,"coverage":"loaded_reflected_values_only","values":{"_super":{"EventName":""},"CameraSettingModifier":null}}

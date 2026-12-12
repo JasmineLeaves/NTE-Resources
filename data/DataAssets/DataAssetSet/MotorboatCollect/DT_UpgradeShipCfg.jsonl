@@ -1,0 +1,4 @@
+{"kind":"DataTable","object":"/Game/DataAssets/DataAssetSet/MotorboatCollect/DT_UpgradeShipCfg.DT_UpgradeShipCfg","row_type":"/Script/HTGame.MotorboatUpgradeRow","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"1","values":{"MaxSpeed":40,"MaxCargoWeight":5000,"MaxFuel":800,"RequiredScrewMaterials":[{"key":"FloatItem_Screw_01","value":8}],"VehicleID":"Vehicle044Collect"}}
+{"row":"2","values":{"MaxSpeed":50,"MaxCargoWeight":10000,"MaxFuel":1200,"RequiredScrewMaterials":[{"key":"FloatItem_Screw_02","value":12}],"VehicleID":"Vehicle044Collect"}}
+{"row":"3","values":{"MaxSpeed":60,"MaxCargoWeight":15000,"MaxFuel":1800,"RequiredScrewMaterials":[],"VehicleID":"Vehicle044Collect"}}

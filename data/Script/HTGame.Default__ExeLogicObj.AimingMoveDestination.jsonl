@@ -1,0 +1,1 @@
+{"kind":"GameplayObject","object":"/Script/HTGame.Default__ExeLogicObj.AimingMoveDestination","class":"/Script/HTGame.HTGetDesLocation_AimingResult","outer":"/Script/HTGame.Default__ExeLogicObj","is_default":false,"coverage":"loaded_reflected_values_only","values":{"bConvertToWallCenter":false,"WallMaxAdjacentAngle":30}}

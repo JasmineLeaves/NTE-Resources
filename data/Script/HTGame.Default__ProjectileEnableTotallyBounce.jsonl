@@ -1,0 +1,1 @@
+{"kind":"ClassDefaults","object":"/Script/HTGame.Default__ProjectileEnableTotallyBounce","class":"/Script/HTGame.ProjectileEnableTotallyBounce","outer":"/Script/HTGame","is_default":true,"coverage":"loaded_reflected_values_only","values":{"_super":{"_super":{"OwnerProjectile":null,"SortPriority":100}},"MaxBounceAmount":40}}

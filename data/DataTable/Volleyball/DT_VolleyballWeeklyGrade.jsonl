@@ -1,0 +1,6 @@
+{"kind":"DataTable","object":"/Game/DataTable/Volleyball/DT_VolleyballWeeklyGrade.DT_VolleyballWeeklyGrade","row_type":"/Script/HTGame.VolleyballWeeklyGradeRow","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"1","values":{"Grade":{"value":4,"name":"EVolleyballWeeklyGradeType::Champion"},"Fons":500000,"ExtraItemId":"drop_VolleyballWeeklyGrade1"}}
+{"row":"2","values":{"Grade":{"value":3,"name":"EVolleyballWeeklyGradeType::Final"},"Fons":400000,"ExtraItemId":"drop_VolleyballWeeklyGrade2"}}
+{"row":"3","values":{"Grade":{"value":2,"name":"EVolleyballWeeklyGradeType::Top4"},"Fons":300000,"ExtraItemId":"drop_VolleyballWeeklyGrade3"}}
+{"row":"4","values":{"Grade":{"value":1,"name":"EVolleyballWeeklyGradeType::Top8"},"Fons":200000,"ExtraItemId":"drop_VolleyballWeeklyGrade4"}}
+{"row":"5","values":{"Grade":{"value":0,"name":"EVolleyballWeeklyGradeType::None"},"Fons":50000,"ExtraItemId":"drop_VolleyballWeeklyGrade5"}}

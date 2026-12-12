@@ -1,0 +1,1 @@
+{"kind":"ClassDefaults","object":"/Script/HTGame.Default__HTAnimNotifyState_RollDice","class":"/Script/HTGame.HTAnimNotifyState_RollDice","outer":"/Script/HTGame","is_default":true,"coverage":"loaded_reflected_values_only","values":{"bPlayAudio":true,"bGuaranteed":false,"bPauseAnimCtr":false,"fPauseTime":1,"bNotifyAnimEnd":false}}

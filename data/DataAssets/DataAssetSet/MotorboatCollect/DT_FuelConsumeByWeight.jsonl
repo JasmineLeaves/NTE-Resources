@@ -1,0 +1,12 @@
+{"kind":"DataTable","object":"/Game/DataAssets/DataAssetSet/MotorboatCollect/DT_FuelConsumeByWeight.DT_FuelConsumeByWeight","row_type":"/Script/HTGame.MotorboatFuelRow","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"WeightConsume_01","values":{"WeightRatioLower":0,"WeightRatioUpper":0.100000001,"FuelConsumptionPerSecond":2,"MaxSpeedPercent":1,"FuelConsumptionPerCm":0.00100000005,"FuelLoadGear":1}}
+{"row":"WeightConsume_02","values":{"WeightRatioLower":0.100000001,"WeightRatioUpper":0.200000003,"FuelConsumptionPerSecond":2,"MaxSpeedPercent":0.949999988,"FuelConsumptionPerCm":0.00120000006,"FuelLoadGear":1}}
+{"row":"WeightConsume_03","values":{"WeightRatioLower":0.200000003,"WeightRatioUpper":0.300000012,"FuelConsumptionPerSecond":2,"MaxSpeedPercent":0.899999976,"FuelConsumptionPerCm":0.00159999996,"FuelLoadGear":1}}
+{"row":"WeightConsume_04","values":{"WeightRatioLower":0.300000012,"WeightRatioUpper":0.400000006,"FuelConsumptionPerSecond":3,"MaxSpeedPercent":0.850000024,"FuelConsumptionPerCm":0.00200000009,"FuelLoadGear":2}}
+{"row":"WeightConsume_05","values":{"WeightRatioLower":0.400000006,"WeightRatioUpper":0.5,"FuelConsumptionPerSecond":3,"MaxSpeedPercent":0.800000012,"FuelConsumptionPerCm":0.00249999994,"FuelLoadGear":2}}
+{"row":"WeightConsume_06","values":{"WeightRatioLower":0.5,"WeightRatioUpper":0.600000024,"FuelConsumptionPerSecond":3,"MaxSpeedPercent":0.75,"FuelConsumptionPerCm":0.00350000011,"FuelLoadGear":2}}
+{"row":"WeightConsume_07","values":{"WeightRatioLower":0.600000024,"WeightRatioUpper":0.699999988,"FuelConsumptionPerSecond":3,"MaxSpeedPercent":0.699999988,"FuelConsumptionPerCm":0.00499999989,"FuelLoadGear":2}}
+{"row":"WeightConsume_08","values":{"WeightRatioLower":0.699999988,"WeightRatioUpper":0.800000012,"FuelConsumptionPerSecond":4,"MaxSpeedPercent":0.649999976,"FuelConsumptionPerCm":0.00800000038,"FuelLoadGear":3}}
+{"row":"WeightConsume_09","values":{"WeightRatioLower":0.800000012,"WeightRatioUpper":0.899999976,"FuelConsumptionPerSecond":4,"MaxSpeedPercent":0.5,"FuelConsumptionPerCm":0.0199999996,"FuelLoadGear":3}}
+{"row":"WeightConsume_10","values":{"WeightRatioLower":0.899999976,"WeightRatioUpper":0.99000001,"FuelConsumptionPerSecond":4,"MaxSpeedPercent":0.300000012,"FuelConsumptionPerCm":0.0399999991,"FuelLoadGear":3}}
+{"row":"WeightConsume_11","values":{"WeightRatioLower":0.99000001,"WeightRatioUpper":1,"FuelConsumptionPerSecond":5,"MaxSpeedPercent":0.100000001,"FuelConsumptionPerCm":0.100000001,"FuelLoadGear":4}}
