@@ -1,1 +1,1 @@
-{"kind":"DataAsset","object":"/Script/HTGame.Default__HTDataAsset","class":"/Script/HTGame.HTDataAsset","is_default":true,"values":{"_super":{"NativeClass":{"object":"/Script/HTGame.HTDataAsset","index":5310}},"LoadPolicy":{"value":0,"name":"EHTDataAssetSetLoadPolicy::Never"}}}
+{"kind":"DataAsset","object":"/Script/HTGame.Default__HTDataAsset","class":"/Script/HTGame.HTDataAsset","is_default":true,"values":{"_super":{"NativeClass":{"object":"/Script/HTGame.HTDataAsset","index":5311}},"LoadPolicy":{"value":0,"name":"EHTDataAssetSetLoadPolicy::Never"}}}

@@ -1,0 +1,1 @@
+{"kind":"ClassDefaults","object":"/Script/HTGame.Default__HTAnimNotify_BigEaterHandFood","class":"/Script/HTGame.HTAnimNotify_BigEaterHandFood","outer":"/Script/HTGame","is_default":true,"coverage":"loaded_reflected_values_only","values":{"Action":{"value":0,"name":"EBigEaterHandFoodAction::Grab"},"SlotIndex":-1,"SocketNameOverride":"None"}}

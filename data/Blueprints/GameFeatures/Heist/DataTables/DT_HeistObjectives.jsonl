@@ -1,0 +1,4 @@
+{"kind":"DataTable","object":"/Game/Blueprints/GameFeatures/Heist/DataTables/DT_HeistObjectives.DT_HeistObjectives","row_type":"/Script/HTGame.HTHeistObjectiveDefinition","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"MainBreach_1","values":{"Comment":"","Prerequisite":"None","Event":{"value":2,"name":"EHTHeistEventType::BreachCompleted"},"TargetId":"MainDoor_1","StageOnComplete":{"value":4,"name":"EHTHeistStage::Robbery"}}}
+{"row":"MainBreach_2","values":{"Comment":"","Prerequisite":"MainBreach_1","Event":{"value":2,"name":"EHTHeistEventType::BreachCompleted"},"TargetId":"MainDoor_2","StageOnComplete":{"value":5,"name":"EHTHeistStage::Extraction"}}}
+{"row":"MainBreach_3","values":{"Comment":"","Prerequisite":"None","Event":{"value":2,"name":"EHTHeistEventType::BreachCompleted"},"TargetId":"MainDoor_3","StageOnComplete":{"value":4,"name":"EHTHeistStage::Robbery"}}}

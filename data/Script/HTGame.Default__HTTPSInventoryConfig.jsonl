@@ -1,1 +1,1 @@
-{"kind":"DataAsset","object":"/Script/HTGame.Default__HTTPSInventoryConfig","class":"/Script/HTGame.HTTPSInventoryConfig","is_default":true,"values":{"_super":{"NativeClass":{"object":"/Script/HTGame.HTTPSInventoryConfig","index":7857}},"Items":[],"AmmoLimits":[],"PickupDistance":250}}
+{"kind":"DataAsset","object":"/Script/HTGame.Default__HTTPSInventoryConfig","class":"/Script/HTGame.HTTPSInventoryConfig","is_default":true,"values":{"_super":{"NativeClass":{"object":"/Script/HTGame.HTTPSInventoryConfig","index":8166}},"Items":[],"AmmoLimits":[],"PickupDistance":250}}

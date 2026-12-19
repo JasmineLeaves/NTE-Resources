@@ -5,4 +5,4 @@
 {"row":"UGC_PVE","values":{"UseVehicleKeyTypes":[{"value":0,"name":"EVehicleKeyUseType::EKUT_Car"},{"value":4,"name":"EVehicleKeyUseType::EKUT_Kart"}]}}
 {"row":"UGC_Preview","values":{"UseVehicleKeyTypes":[{"value":0,"name":"EVehicleKeyUseType::EKUT_Car"},{"value":4,"name":"EVehicleKeyUseType::EKUT_Kart"}]}}
 {"row":"UGC_PVP","values":{"UseVehicleKeyTypes":[{"value":0,"name":"EVehicleKeyUseType::EKUT_Car"},{"value":4,"name":"EVehicleKeyUseType::EKUT_Kart"}]}}
-{"row":"UGC_Friend","values":{"UseVehicleKeyTypes":[{"value":0,"name":"EVehicleKeyUseType::EKUT_Car"},{"value":4,"name":"EVehicleKeyUseType::EKUT_Kart"}]}}
+{"row":"UGC_Invite","values":{"UseVehicleKeyTypes":[{"value":0,"name":"EVehicleKeyUseType::EKUT_Car"},{"value":4,"name":"EVehicleKeyUseType::EKUT_Kart"}]}}

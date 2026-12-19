@@ -1,0 +1,3 @@
+{"kind":"DataTable","object":"/Game/Blueprints/GameFeatures/Gang/DT_TPSSwitch.DT_TPSSwitch","row_type":"/Script/HTGame.HTTPSSwitchConfigRow","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"TPS_Heist","values":{"TrialID":"Trial_TPS_Heist","Priority":0}}
+{"row":"Trial_InventoryTest","values":{"TrialID":"Trial_TPS_InventoryTest","Priority":1}}

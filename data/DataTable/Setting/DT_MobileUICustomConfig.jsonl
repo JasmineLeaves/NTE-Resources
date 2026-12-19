@@ -10,7 +10,7 @@
 {"row":"WidgetAim","values":{"WidgetNames":["AimingPanel","GSkillPanel"],"WidgetOffset":{"Left":-667.200012,"Top":-261.799988,"Right":120,"Bottom":120},"RenderScale":{"X":0.90909099999999998,"Y":0.90909099999999998},"Opacity":1}}
 {"row":"WidgetShortCut","values":{"WidgetNames":["UIExtensionShortcut"],"WidgetOffset":{"Left":126,"Top":13,"Right":240,"Bottom":160},"RenderScale":{"X":1,"Y":1},"Opacity":1}}
 {"row":"WidgetChat","values":{"WidgetNames":["ChatCP"],"WidgetOffset":{"Left":48,"Top":-68,"Right":60,"Bottom":60},"RenderScale":{"X":1,"Y":1},"Opacity":1}}
-{"row":"WidgetRole","values":{"WidgetNames":["WrapBoxCharacter"],"WidgetOffset":{"Left":-350,"Top":-354,"Right":333,"Bottom":560},"RenderScale":{"X":1,"Y":1},"Opacity":1}}
+{"row":"WidgetRole","values":{"WidgetNames":["CharacterListCanvas"],"WidgetOffset":{"Left":-350,"Top":-354,"Right":333,"Bottom":560},"RenderScale":{"X":1,"Y":1},"Opacity":1}}
 {"row":"WidgetDriveLeft","values":{"WidgetNames":["CP_Left"],"WidgetOffset":{"Left":-20,"Top":-621.818176,"Right":450,"Bottom":650},"RenderScale":{"X":0.90909099999999998,"Y":0.90909099999999998},"Opacity":1}}
 {"row":"WidgetDriveRight","values":{"WidgetNames":["CP_Right"],"WidgetOffset":{"Left":361,"Top":-621.818176,"Right":450,"Bottom":650},"RenderScale":{"X":0.90909099999999998,"Y":0.90909099999999998},"Opacity":1}}
 {"row":"WidgetDriveThrottle","values":{"WidgetNames":["CP_Throttle","CP_Throttle_1"],"WidgetOffset":{"Left":-270.899994,"Top":-512.200012,"Right":200,"Bottom":350},"RenderScale":{"X":0.90909099999999998,"Y":0.90909099999999998},"Opacity":1}}
@@ -25,7 +25,7 @@
 {"row":"WidgetJoyStick","values":{"WidgetNames":["UIExtensionJoyStick"],"WidgetOffset":{"Left":0,"Top":-550,"Right":700,"Bottom":550},"RenderScale":{"X":1,"Y":1},"Opacity":1}}
 {"row":"WidgetJoyStickWheel","values":{"WidgetNames":["UIExtensionJoyStickWheel"],"WidgetOffset":{"Left":190,"Top":-500,"Right":400,"Bottom":400},"RenderScale":{"X":1,"Y":1},"Opacity":1}}
 {"row":"WidgetComfortMode","values":{"WidgetNames":["CP_ComfortMode","CP_ComfortMode_1"],"WidgetOffset":{"Left":-640.299988,"Top":-458.5,"Right":86,"Bottom":86},"RenderScale":{"X":0.90909099999999998,"Y":0.90909099999999998},"Opacity":1}}
-{"row":"WidgetVehicleNitrous","values":{"WidgetNames":["CP_VehicleNitrous","CP_VehicleBoost","CP_Jump","CP_VehicleCombat_Fire"],"WidgetOffset":{"Left":-480.799988,"Top":-410.5,"Right":156,"Bottom":156},"RenderScale":{"X":0.90909099999999998,"Y":0.90909099999999998},"Opacity":1}}
+{"row":"WidgetVehicleNitrous","values":{"WidgetNames":["CP_VehicleNitrous","CP_VehicleBoost","CP_Jump","CP_VehicleCombat_Fire","CP_Camp"],"WidgetOffset":{"Left":-480.799988,"Top":-410.5,"Right":156,"Bottom":156},"RenderScale":{"X":0.90909099999999998,"Y":0.90909099999999998},"Opacity":1}}
 {"row":"WidgetAutopilot","values":{"WidgetNames":["CP_Autopilot"],"WidgetOffset":{"Left":650,"Top":-550,"Right":86,"Bottom":86},"RenderScale":{"X":0.90909099999999998,"Y":0.90909099999999998},"Opacity":1}}
 {"row":"WidgetVolleyInput","values":{"WidgetNames":["BPUI_VolleyInput"],"WidgetOffset":{"Left":-520,"Top":-260,"Right":160,"Bottom":160},"RenderScale":{"X":1,"Y":1},"Opacity":1}}
 {"row":"WidgetVolleyInput_1","values":{"WidgetNames":["BPUI_VolleyInput_1"],"WidgetOffset":{"Left":-260,"Top":-520,"Right":160,"Bottom":160},"RenderScale":{"X":1,"Y":1},"Opacity":1}}

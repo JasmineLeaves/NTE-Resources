@@ -1,0 +1,2 @@
+{"kind":"CurveTable","object":"/Game/DataTable/Billiards/CT_StrikePower.CT_StrikePower","class":"/Script/Engine.CurveTable","row_map_offset":48,"curve_mode":"SimpleCurves","layout":"validated_native_candidate"}
+{"row":"BilliardsStrikePower","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":0,"Keys":[{"Time":0.100000001,"Value":0.100000001},{"Time":0.800000012,"Value":0.800000012},{"Time":0.900000036,"Value":0.899999976},{"Time":1,"Value":1}]}}

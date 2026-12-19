@@ -18,3 +18,9 @@
 {"row":"BossRush","values":{"TextTable":{"asset_path":"/Game/Text/ST_BossRush.ST_BossRush","value":{"AssetPath":{"PackageName":"/Game/Text/ST_BossRush","AssetName":"ST_BossRush"},"SubPathString":""}}}}
 {"row":"VehicleData","values":{"TextTable":{"asset_path":"/Game/Text/ST_VehicleData.ST_VehicleData","value":{"AssetPath":{"PackageName":"/Game/Text/ST_VehicleData","AssetName":"ST_VehicleData"},"SubPathString":""}}}}
 {"row":"deadNumber","values":{"TextTable":{"asset_path":"/Game/Text/Dialogue/ST_Main_Exe01.ST_Main_Exe01","value":{"AssetPath":{"PackageName":"/Game/Text/Dialogue/ST_Main_Exe01","AssetName":"ST_Main_Exe01"},"SubPathString":""}}}}
+{"row":"Heist","values":{"TextTable":{"asset_path":"/Game/Text/ST_Heist.ST_Heist","value":{"AssetPath":{"PackageName":"/Game/Text/ST_Heist","AssetName":"ST_Heist"},"SubPathString":""}}}}
+{"row":"BigEater","values":{"TextTable":{"asset_path":"/Game/Text/ST_BigEater.ST_BigEater","value":{"AssetPath":{"PackageName":"/Game/Text/ST_BigEater","AssetName":"ST_BigEater"},"SubPathString":""}}}}
+{"row":"Bowling","values":{"TextTable":{"asset_path":"/Game/Text/ST_Bowling.ST_Bowling","value":{"AssetPath":{"PackageName":"/Game/Text/ST_Bowling","AssetName":"ST_Bowling"},"SubPathString":""}}}}
+{"row":"GymCommon","values":{"TextTable":{"asset_path":"/Game/Text/ST_GymCommon.ST_GymCommon","value":{"AssetPath":{"PackageName":"/Game/Text/ST_GymCommon","AssetName":"ST_GymCommon"},"SubPathString":""}}}}
+{"row":"Billiards","values":{"TextTable":{"asset_path":"/Game/Text/ST_Billiards.ST_Billiards","value":{"AssetPath":{"PackageName":"/Game/Text/ST_Billiards","AssetName":"ST_Billiards"},"SubPathString":""}}}}
+{"row":"MainQuestPUKA","values":{"TextTable":{"asset_path":"/Game/Text/Dialogue/ST_MainDialogue_PUKA.ST_MainDialogue_PUKA","value":{"AssetPath":{"PackageName":"/Game/Text/Dialogue/ST_MainDialogue_PUKA","AssetName":"ST_MainDialogue_PUKA"},"SubPathString":""}}}}

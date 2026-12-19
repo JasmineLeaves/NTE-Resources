@@ -81,3 +81,5 @@
 {"row":"GA_Nitsa_Evade","values":{"GACost":0,"GAStrengthCost":15}}
 {"row":"GA_Elyms_UltraSkill","values":{"GACost":100,"GAStrengthCost":0}}
 {"row":"GA_Elyms_UltraSkillB","values":{"GACost":100,"GAStrengthCost":0}}
+{"row":"GA_Eri044_Evade","values":{"GACost":0,"GAStrengthCost":15}}
+{"row":"GA_Eri044_UltraSkill","values":{"GACost":100,"GAStrengthCost":0}}

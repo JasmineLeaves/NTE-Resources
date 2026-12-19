@@ -24,3 +24,5 @@
 {"row":"likeatt_1057","values":{"ConditionArray":[],"ModifyData":[{"PropName":"CritDamageBase","PropValue":0.0799999982,"ModifierOp":{"value":0,"name":"MODIFY_MODOP_ADDITIVE"},"SortKey":0}]}}
 {"row":"likeatt_1090","values":{"ConditionArray":[],"ModifyData":[{"PropName":"AtkUp","PropValue":0.0500000007,"ModifierOp":{"value":0,"name":"MODIFY_MODOP_ADDITIVE"},"SortKey":0}]}}
 {"row":"likeatt_1074","values":{"ConditionArray":[],"ModifyData":[{"PropName":"CritDamageBase","PropValue":0.0799999982,"ModifierOp":{"value":0,"name":"MODIFY_MODOP_ADDITIVE"},"SortKey":0}]}}
+{"row":"likeatt_1078","values":{"ConditionArray":[],"ModifyData":[{"PropName":"CritDamageBase","PropValue":0.0799999982,"ModifierOp":{"value":0,"name":"MODIFY_MODOP_ADDITIVE"},"SortKey":0}]}}
+{"row":"likeatt_1044","values":{"ConditionArray":[],"ModifyData":[{"PropName":"HPMaxUp","PropValue":0.0500000007,"ModifierOp":{"value":0,"name":"MODIFY_MODOP_ADDITIVE"},"SortKey":0}]}}

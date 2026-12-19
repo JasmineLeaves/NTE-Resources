@@ -58,6 +58,7 @@
 {"row":"BigFlower0005","values":{"Comfort":14,"Fortune":0,"Love":0,"Collect":72,"isShow":true}}
 {"row":"Figure_eri_01_001","values":{"Comfort":36,"Fortune":0,"Love":0,"Collect":180,"isShow":true}}
 {"row":"Figure_eri_01_002","values":{"Comfort":36,"Fortune":0,"Love":0,"Collect":180,"isShow":true}}
+{"row":"Figure_eri_02_001","values":{"Comfort":36,"Fortune":0,"Love":0,"Collect":180,"isShow":true}}
 {"row":"Figure_maskerrider_01_001","values":{"Comfort":28,"Fortune":0,"Love":0,"Collect":144,"isShow":true}}
 {"row":"Figure_maskerrider_01_002","values":{"Comfort":28,"Fortune":0,"Love":0,"Collect":144,"isShow":true}}
 {"row":"Figure_maskerrider_02_001","values":{"Comfort":28,"Fortune":0,"Love":0,"Collect":144,"isShow":true}}
@@ -379,6 +380,8 @@
 {"row":"Figure_mingyinlin_01","values":{"Comfort":20,"Fortune":0,"Love":0,"Collect":100,"isShow":true}}
 {"row":"Figure_yeermu_01","values":{"Comfort":20,"Fortune":0,"Love":0,"Collect":100,"isShow":true}}
 {"row":"Figure_exe_01","values":{"Comfort":20,"Fortune":0,"Love":0,"Collect":100,"isShow":true}}
+{"row":"Figure_Nitsa_01","values":{"Comfort":20,"Fortune":0,"Love":0,"Collect":100,"isShow":true}}
+{"row":"Figure_Eri_01","values":{"Comfort":20,"Fortune":0,"Love":0,"Collect":100,"isShow":true}}
 {"row":"Furniture_carpet001","values":{"Comfort":15,"Fortune":0,"Love":0,"Collect":75,"isShow":true}}
 {"row":"Furniture_carpet002","values":{"Comfort":15,"Fortune":0,"Love":0,"Collect":75,"isShow":true}}
 {"row":"Furniture_carpet003","values":{"Comfort":10,"Fortune":0,"Love":0,"Collect":50,"isShow":true}}

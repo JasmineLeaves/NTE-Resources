@@ -421,3 +421,7 @@
 {"row":"Trialfork_elyms_80_max","values":{"ItemID":"fork_elyms","StrengthenLevel":80,"BreakthroughLevel":6,"StarLevel":5}}
 {"row":"Trialfork_exe_80","values":{"ItemID":"fork_exe","StrengthenLevel":80,"BreakthroughLevel":6,"StarLevel":1}}
 {"row":"Trialfork_exe_80_max","values":{"ItemID":"fork_exe","StrengthenLevel":80,"BreakthroughLevel":6,"StarLevel":5}}
+{"row":"Trialfork_nitsa_80","values":{"ItemID":"fork_nitsa","StrengthenLevel":80,"BreakthroughLevel":6,"StarLevel":1}}
+{"row":"Trialfork_nitsa_80_max","values":{"ItemID":"fork_nitsa","StrengthenLevel":80,"BreakthroughLevel":6,"StarLevel":5}}
+{"row":"Trialfork_ellie_80","values":{"ItemID":"fork_ellie","StrengthenLevel":80,"BreakthroughLevel":6,"StarLevel":1}}
+{"row":"Trialfork_ellie_80_max","values":{"ItemID":"fork_ellie","StrengthenLevel":80,"BreakthroughLevel":6,"StarLevel":5}}

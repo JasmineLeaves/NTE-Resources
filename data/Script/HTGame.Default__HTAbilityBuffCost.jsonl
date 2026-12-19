@@ -1,0 +1,1 @@
+{"kind":"ClassDefaults","object":"/Script/HTGame.Default__HTAbilityBuffCost","class":"/Script/HTGame.HTAbilityBuffCost","outer":"/Script/HTGame","is_default":true,"coverage":"loaded_reflected_values_only","values":{"CostBuff":null,"CostStackCount":1,"bHybridModeServerAlwaysPass":false}}

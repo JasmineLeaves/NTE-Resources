@@ -1,1 +1,1 @@
-{"kind":"DataAsset","object":"/Script/HTGame.Default__HTSplineWallSpawnDataAsset","class":"/Script/HTGame.HTSplineWallSpawnDataAsset","is_default":true,"values":{"_super":{"NativeClass":{"object":"/Script/HTGame.HTSplineWallSpawnDataAsset","index":7731}},"SimpleSceneActorClasses":[]}}
+{"kind":"DataAsset","object":"/Script/HTGame.Default__HTSplineWallSpawnDataAsset","class":"/Script/HTGame.HTSplineWallSpawnDataAsset","is_default":true,"values":{"_super":{"NativeClass":{"object":"/Script/HTGame.HTSplineWallSpawnDataAsset","index":8023}},"SimpleSceneActorClasses":[]}}

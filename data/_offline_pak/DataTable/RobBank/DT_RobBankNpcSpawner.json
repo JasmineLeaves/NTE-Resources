@@ -1,1 +1,0 @@
-[{"Type":"DataTable","Name":"DT_RobBankNpcSpawner","Flags":"RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted","Class":"UScriptClass'DataTable'","Package":"/Game/DataTable/RobBank/DT_RobBankNpcSpawner","Properties":{"RowStruct":{"ObjectName":"Class'AISpawnerChangeConfig'","ObjectPath":"/Script/HTGame"}},"Rows":{"Testmonster":{"SpawnEntries":[]}}}]

@@ -28,3 +28,5 @@
 {"row":"1042","values":{"LightBarName":"1042","ColorR":74,"ColorG":166,"ColorB":206,"BlendInTime":0.200000003,"bPulse":true,"PulseSpeed":12,"PulseMinBrightness":0.5,"iPriority":10,"duration":-1}}
 {"row":"1074","values":{"LightBarName":"1074","ColorR":225,"ColorG":235,"ColorB":255,"BlendInTime":0.200000003,"bPulse":true,"PulseSpeed":12,"PulseMinBrightness":0.5,"iPriority":10,"duration":-1}}
 {"row":"1090","values":{"LightBarName":"1090","ColorR":90,"ColorG":80,"ColorB":230,"BlendInTime":0.200000003,"bPulse":true,"PulseSpeed":12,"PulseMinBrightness":0.5,"iPriority":10,"duration":-1}}
+{"row":"1044","values":{"LightBarName":"1044","ColorR":214,"ColorG":165,"ColorB":232,"BlendInTime":0.200000003,"bPulse":true,"PulseSpeed":12,"PulseMinBrightness":0.5,"iPriority":10,"duration":-1}}
+{"row":"1078","values":{"LightBarName":"1078","ColorR":68,"ColorG":68,"ColorB":240,"BlendInTime":0.200000003,"bPulse":true,"PulseSpeed":12,"PulseMinBrightness":0.5,"iPriority":10,"duration":-1}}

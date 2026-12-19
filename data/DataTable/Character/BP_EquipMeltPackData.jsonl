@@ -55,6 +55,10 @@
 {"row":"melt_Characterawaken_elyms","values":{"ReturnItems":"Dice_ticket_01:40"}}
 {"row":"melt_Exe","values":{"ReturnItems":"Characterawaken_Exe:1;Dice_ticket_01:40"}}
 {"row":"melt_Characterawaken_Exe","values":{"ReturnItems":"Dice_ticket_01:40"}}
+{"row":"melt_Nitsa","values":{"ReturnItems":"Characterawaken_Nitsa:1;Dice_ticket_01:40"}}
+{"row":"melt_Characterawaken_Nitsa","values":{"ReturnItems":"Dice_ticket_01:40"}}
+{"row":"melt_Eri","values":{"ReturnItems":"Characterawaken_Eri:1;Dice_ticket_01:40"}}
+{"row":"melt_Characterawaken_Eri","values":{"ReturnItems":"Dice_ticket_01:40"}}
 {"row":"melt_Fashion_character","values":{"ReturnItems":"Dice_ticket_01:16"}}
 {"row":"melt_Fashion_vehicle","values":{"ReturnItems":"Dice_ticket_01:16"}}
 {"row":"melt_Fashion_glide","values":{"ReturnItems":"Dice_ticket_01:4"}}

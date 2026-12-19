@@ -1,6 +1,6 @@
 {"kind":"DataTable","object":"/Game/DataAssets/DataAssetSet/Gamepad/ItemFunctionInputAction/DT_ItemFunctionInputAction.DT_ItemFunctionInputAction","row_type":"/Script/HTGame.ItemFunctionInputAction","row_map_offset":48,"layout":"validated_native_candidate"}
 {"row":"Use","values":{"Key":{"KeyName":"Gamepad_FaceButton_Left"}}}
-{"row":"develop","values":{"Key":{"KeyName":"Gamepad_FaceButton_Top"}}}
+{"row":"Develop","values":{"Key":{"KeyName":"Gamepad_FaceButton_Top"}}}
 {"row":"Details","values":{"Key":{"KeyName":"Gamepad_FaceButton_Top"}}}
 {"row":"cookbook","values":{"Key":{"KeyName":"Gamepad_FaceButton_Top"}}}
 {"row":"Return","values":{"Key":{"KeyName":"Gamepad_FaceButton_Top"}}}

@@ -86,3 +86,5 @@
 {"row":"NewRow_45","values":{"LimitTag":{"TagName":"State.Property.CantEquipAppearance"},"LimitPropertyType":{"value":211,"name":"ECharacterLimitProptiesType::CantEquipAppearance"}}}
 {"row":"InVisible","values":{"LimitTag":{"TagName":"State.Property.Invisible"},"LimitPropertyType":{"value":209,"name":"ECharacterLimitProptiesType::Invisible"}}}
 {"row":"IngoreInvisible","values":{"LimitTag":{"TagName":"State.Property.IgnoreInvisible"},"LimitPropertyType":{"value":210,"name":"ECharacterLimitProptiesType::IgnoreInvisible"}}}
+{"row":"NewRow_46","values":{"LimitTag":{"TagName":"State.Property.CantAIMove"},"LimitPropertyType":{"value":212,"name":"ECharacterLimitProptiesType::CantAIMove"}}}
+{"row":"TPSInfiniteReserveAmmo","values":{"LimitTag":{"TagName":"State.Property.TPSInfiniteReserveAmmo"},"LimitPropertyType":{"value":213,"name":"ECharacterLimitProptiesType::TPSInfiniteReserveAmmo"}}}

@@ -30,7 +30,7 @@
 {"row":"LK","values":{"CountryName":"斯里兰卡(SRI LANKA)","ZoneID":"SE"}}
 {"row":"PG","values":{"CountryName":"巴布亚新几内亚(PAPUA NEW GUINEA)","ZoneID":"SE"}}
 {"row":"TJ","values":{"CountryName":"塔吉克斯坦(TAJIKISTAN)","ZoneID":"AS"}}
-{"row":"TM","values":{"CountryName":"土库曼(TURKMENISTAN)","ZoneID":"AS"}}
+{"row":"tm","values":{"CountryName":"土库曼(TURKMENISTAN)","ZoneID":"AS"}}
 {"row":"UZ","values":{"CountryName":"乌兹别克(UZBEKISTAN)","ZoneID":"AS"}}
 {"row":"BH","values":{"CountryName":"巴林(BAHREIN)","ZoneID":"EU"}}
 {"row":"AO","values":{"CountryName":"安哥拉(ANGOLA)","ZoneID":"EU"}}

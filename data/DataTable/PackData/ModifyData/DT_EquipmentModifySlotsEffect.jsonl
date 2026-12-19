@@ -25,3 +25,5 @@
 {"row":"SlotsEffect_akane","values":{"ConditionArray":[],"ModifyData":[{"PropName":"AtkUp","PropValue":0.100000001,"ModifierOp":{"value":0,"name":"MODIFY_MODOP_ADDITIVE"},"SortKey":0}]}}
 {"row":"SlotsEffect_elyms","values":{"ConditionArray":[],"ModifyData":[{"PropName":"CritBase","PropValue":0.0799999982,"ModifierOp":{"value":0,"name":"MODIFY_MODOP_ADDITIVE"},"SortKey":0}]}}
 {"row":"SlotsEffect_exe","values":{"ConditionArray":[],"ModifyData":[{"PropName":"CritBase","PropValue":0.0799999982,"ModifierOp":{"value":0,"name":"MODIFY_MODOP_ADDITIVE"},"SortKey":0}]}}
+{"row":"SlotsEffect_nitsa","values":{"ConditionArray":[],"ModifyData":[{"PropName":"AtkUp","PropValue":0.075000003,"ModifierOp":{"value":0,"name":"MODIFY_MODOP_ADDITIVE"},"SortKey":0}]}}
+{"row":"SlotsEffect_ellie","values":{"ConditionArray":[],"ModifyData":[{"PropName":"HPMaxUp","PropValue":0.100000001,"ModifierOp":{"value":0,"name":"MODIFY_MODOP_ADDITIVE"},"SortKey":0}]}}

@@ -35,3 +35,5 @@
 {"row":"AkaneClone","values":{"TrialID":"TeachChar_Akane","MonsterID":"TrailTeach01_MonsterWood_01","CloneSystemID":"TeachClone"}}
 {"row":"ElymsClone","values":{"TrialID":"TeachChar_elyms_single","MonsterID":"TrailTeach01_MonsterWood_01","CloneSystemID":"TeachClone"}}
 {"row":"ExeClone","values":{"TrialID":"TeachChar_exe","MonsterID":"TrailTeach01_MonsterWood_01","CloneSystemID":"TeachClone"}}
+{"row":"NitasClone","values":{"TrialID":"TeachChar_Nitas_single","MonsterID":"TrailTeach01_MonsterWood_01","CloneSystemID":"TeachClone"}}
+{"row":"EriClone","values":{"TrialID":"TeachChar_ellie_single","MonsterID":"TrailTeach01_MonsterWood_01","CloneSystemID":"TeachClone"}}

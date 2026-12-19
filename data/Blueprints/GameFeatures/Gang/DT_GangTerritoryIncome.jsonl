@@ -1,0 +1,5 @@
+{"kind":"DataTable","object":"/Game/Blueprints/GameFeatures/Gang/DT_GangTerritoryIncome.DT_GangTerritoryIncome","row_type":"/Script/HTGame.HTGangTerritoryIncomeConfigRow","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"Test_TPS_Gold","values":{"TerritoryID":"Territory_Test_TPS","ItemID":"gold","AmountPerHour":3600,"MaxAmount":30}}
+{"row":"Test_TPS_MemoryBread","values":{"TerritoryID":"Territory_Test_TPS","ItemID":"MemoryBread","AmountPerHour":360,"MaxAmount":6}}
+{"row":"Test_TPSHeist_Gold","values":{"TerritoryID":"Territory_Test_TPS_Heist","ItemID":"gold","AmountPerHour":7200,"MaxAmount":20}}
+{"row":"Test_Area012_Gold","values":{"TerritoryID":"Territory_SubArea01201","ItemID":"gold","AmountPerHour":3600,"MaxAmount":15}}

@@ -6,7 +6,7 @@
 {"row":"Acc_05_DmgDown","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":0,"Keys":[{"Time":1,"Value":0.200000003}]}}
 {"row":"Acc_05_DmgUp","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":0,"Keys":[{"Time":1,"Value":0.200000003}]}}
 {"row":"Acc_06_DefUp","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":0,"Keys":[{"Time":1,"Value":0.5}]}}
-{"row":"ACC_07_HP","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":0,"Keys":[{"Time":1,"Value":0.200000003}]}}
+{"row":"Acc_07_HP","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":0,"Keys":[{"Time":1,"Value":0.200000003}]}}
 {"row":"Acc_07_Speed","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":0,"Keys":[{"Time":1,"Value":0.600000024}]}}
 {"row":"Acc_09_AtkUp","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":0,"Keys":[{"Time":1,"Value":2}]}}
 {"row":"Acc_09_DmgUp","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":0,"Keys":[{"Time":1,"Value":1}]}}
@@ -348,3 +348,11 @@
 {"row":"Element08DamS","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":0,"Keys":[{"Time":1,"Value":0.5}]}}
 {"row":"Buff_Bag_Heal","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":0,"Keys":[{"Time":1,"Value":1}]}}
 {"row":"Buff_Bag_DMG","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":0,"Keys":[{"Time":1,"Value":1}]}}
+{"row":"Buff_Bag_BDmg_Reduce","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":0,"Keys":[{"Time":1,"Value":0.00999999978}]}}
+{"row":"Buff_Bag_BDmg_UP","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":0,"Keys":[{"Time":1,"Value":0.00999999978}]}}
+{"row":"Buff_Bag_Dmg_UP","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":0,"Keys":[{"Time":1,"Value":0.00999999978}]}}
+{"row":"Buff_Bag_Dmg_Reducation","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":0,"Keys":[{"Time":1,"Value":0.00999999978}]}}
+{"row":"Buff_Bag_PoisonTick","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":0,"Keys":[{"Time":1,"Value":1}]}}
+{"row":"Buff_Bag_RecoverReducation","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":0,"Keys":[{"Time":1,"Value":0.00999999978}]}}
+{"row":"Buff_Bag_Thorns","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":0,"Keys":[{"Time":1,"Value":1}]}}
+{"row":"Buff_Bag_LifeSteal","values":{"DefaultValue":3.40282347e+38,"PreInfinityExtrap":4,"PostInfinityExtrap":4,"InterpMode":0,"Keys":[{"Time":1,"Value":0.00999999978}]}}

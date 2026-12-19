@@ -1,0 +1,2 @@
+{"kind":"DataTable","object":"/Game/Blueprints/Vehicle/Data/DT_MagneticRoadData.DT_MagneticRoadData","row_type":"/Script/HTGame.VehicleMagneticRoadData","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"Magnetic_1","values":{"MagneticRoadID":"Magnetic_1","MagneticStrength":1.5}}

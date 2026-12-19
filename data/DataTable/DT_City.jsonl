@@ -1,2 +1,3 @@
 {"kind":"DataTable","object":"/Game/DataTable/DT_City.DT_City","row_type":"/Script/HTGame.CityData","row_map_offset":48,"layout":"validated_native_candidate"}
-{"row":"City001","values":{"CityName":{"_unresolved":"FText native layout unverified; candidates are not confirmed translations","address":"0x2f13f9f88","raw_hex":"20114af6020000000000000000000000","candidates":[{"offset":104,"text":"Impact"}]},"BelongsMapName":"XL_map_bigworld_test"}}
+{"row":"City001","values":{"CityName":{"_unresolved":"FText native layout unverified; candidates are not confirmed translations","address":"0x2d4ea8668","raw_hex":"307f63ce020000000000000000000000","candidates":[]},"BelongsMapName":"XL_map_bigworld_test"}}
+{"row":"City002","values":{"CityName":{"_unresolved":"FText native layout unverified; candidates are not confirmed translations","address":"0x2d4ea8688","raw_hex":"007f63ce020000000000000000000000","candidates":[]},"BelongsMapName":"Map_BigWorld2_island"}}

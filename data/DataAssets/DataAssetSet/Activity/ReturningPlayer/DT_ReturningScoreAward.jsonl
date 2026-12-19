@@ -1,6 +1,6 @@
 {"kind":"DataTable","object":"/Game/DataAssets/DataAssetSet/Activity/ReturningPlayer/DT_ReturningScoreAward.DT_ReturningScoreAward","row_type":"/Script/HTGame.HTReturningScoreAward","row_map_offset":48,"layout":"validated_native_candidate"}
-{"row":"1","values":{"score":20,"DropID":"drop_return_progress_20"}}
-{"row":"2","values":{"score":40,"DropID":"drop_return_progress_40"}}
-{"row":"3","values":{"score":60,"DropID":"drop_return_progress_60"}}
-{"row":"4","values":{"score":80,"DropID":"drop_return_progress_80"}}
-{"row":"5","values":{"score":100,"DropID":"drop_return_progress_100"}}
+{"row":"1","values":{"Score":20,"DropID":"drop_return_progress_20"}}
+{"row":"2","values":{"Score":40,"DropID":"drop_return_progress_40"}}
+{"row":"3","values":{"Score":60,"DropID":"drop_return_progress_60"}}
+{"row":"4","values":{"Score":80,"DropID":"drop_return_progress_80"}}
+{"row":"5","values":{"Score":100,"DropID":"drop_return_progress_100"}}

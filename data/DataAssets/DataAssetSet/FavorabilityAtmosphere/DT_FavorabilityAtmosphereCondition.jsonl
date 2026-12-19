@@ -23,4 +23,6 @@
 {"row":"Backbird_Main","values":{"UnlockConditionID":"Backbird_Main","UnlockConditions":[],"UnlockQuestID":["q110978"],"Conditions":[],"CharacterID":"1042","RandomWeight":10}}
 {"row":"Akane_Main","values":{"UnlockConditionID":"Akane_Main","UnlockConditions":[],"UnlockQuestID":["L110266"],"Conditions":[],"CharacterID":"1057","RandomWeight":10}}
 {"row":"Elyms_Main","values":{"UnlockConditionID":"Elyms_Main","UnlockConditions":[],"UnlockQuestID":["q111088"],"Conditions":[],"CharacterID":"1090","RandomWeight":10}}
-{"row":"Exe_Main","values":{"UnlockConditionID":"Exe_Main","UnlockConditions":[],"UnlockQuestID":["q111088"],"Conditions":[],"CharacterID":"1074","RandomWeight":1000}}
+{"row":"Exe_Main","values":{"UnlockConditionID":"Exe_Main","UnlockConditions":[],"UnlockQuestID":["q111088"],"Conditions":[],"CharacterID":"1074","RandomWeight":10}}
+{"row":"Fangche_main","values":{"UnlockConditionID":"Fangche_main","UnlockConditions":[],"UnlockQuestID":["q110088"],"Conditions":[],"CharacterID":"None","RandomWeight":1000}}
+{"row":"Nitsa_main","values":{"UnlockConditionID":"Nitsa_main","UnlockConditions":[],"UnlockQuestID":["q112090"],"Conditions":[],"CharacterID":"1078","RandomWeight":1000}}

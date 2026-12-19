@@ -16,3 +16,7 @@
 {"row":"mon36_traction","values":{"OuterRadius":1000,"InnerRadius":50,"DistanceAttenuationCoeff":1,"strength":500,"duration":10,"MaxSpeed":100,"MassRange":{"LimitMin":0,"LimitMax":1000}}}
 {"row":"LinkoUltralSkill2","values":{"OuterRadius":2000,"InnerRadius":100,"DistanceAttenuationCoeff":1,"strength":200,"duration":0.5,"MaxSpeed":1000,"MassRange":{"LimitMin":0,"LimitMax":4000}}}
 {"row":"ExeSkill","values":{"OuterRadius":1000,"InnerRadius":50,"DistanceAttenuationCoeff":0,"strength":2000,"duration":0.150000006,"MaxSpeed":100000,"MassRange":{"LimitMin":0,"LimitMax":1000}}}
+{"row":"EllieQTE","values":{"OuterRadius":1000,"InnerRadius":50,"DistanceAttenuationCoeff":0,"strength":1500,"duration":0.300000012,"MaxSpeed":2000,"MassRange":{"LimitMin":0,"LimitMax":1000}}}
+{"row":"EllieQ","values":{"OuterRadius":1500,"InnerRadius":50,"DistanceAttenuationCoeff":0,"strength":3000,"duration":0.300000012,"MaxSpeed":2000,"MassRange":{"LimitMin":0,"LimitMax":1000}}}
+{"row":"EllieMelee5","values":{"OuterRadius":1000,"InnerRadius":50,"DistanceAttenuationCoeff":1,"strength":2000,"duration":0.100000001,"MaxSpeed":1000,"MassRange":{"LimitMin":0,"LimitMax":1000}}}
+{"row":"NimoSkill3","values":{"OuterRadius":1000,"InnerRadius":50,"DistanceAttenuationCoeff":0,"strength":2000,"duration":0.150000006,"MaxSpeed":100000,"MassRange":{"LimitMin":0,"LimitMax":1000}}}

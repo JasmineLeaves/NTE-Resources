@@ -1,2 +1,11 @@
 {"kind":"DataTable","object":"/Game/DataAssets/DataAssetSet/Activity/BossRush/DT_BossRushRoundAttribute.DT_BossRushRoundAttribute","row_type":"/Script/HTGame.BossRushRoundAttributeConfig","row_map_offset":48,"layout":"validated_native_candidate"}
-{"row":"Round_Base","values":{"StartRound":1,"EndRound":0,"HealthMultiplier":1,"AttackMultiplier":1,"DefenseMultiplier":1}}
+{"row":"round_1","values":{"StartRound":1,"EndRound":1,"HealthMultiplier":1,"AttackMultiplier":1,"DefenseMultiplier":1}}
+{"row":"round_2","values":{"StartRound":2,"EndRound":2,"HealthMultiplier":1.5,"AttackMultiplier":1.20000005,"DefenseMultiplier":1}}
+{"row":"round_3","values":{"StartRound":3,"EndRound":3,"HealthMultiplier":2.20000005,"AttackMultiplier":1.39999998,"DefenseMultiplier":1}}
+{"row":"round_4","values":{"StartRound":4,"EndRound":4,"HealthMultiplier":3,"AttackMultiplier":1.60000002,"DefenseMultiplier":1}}
+{"row":"round_5","values":{"StartRound":5,"EndRound":5,"HealthMultiplier":3.79999995,"AttackMultiplier":1.79999995,"DefenseMultiplier":1}}
+{"row":"round_6","values":{"StartRound":6,"EndRound":6,"HealthMultiplier":4.80000019,"AttackMultiplier":2,"DefenseMultiplier":1}}
+{"row":"round_7","values":{"StartRound":7,"EndRound":7,"HealthMultiplier":5.80000019,"AttackMultiplier":2.20000005,"DefenseMultiplier":1}}
+{"row":"round_8","values":{"StartRound":8,"EndRound":8,"HealthMultiplier":6.80000019,"AttackMultiplier":2.4000001,"DefenseMultiplier":1}}
+{"row":"round_9","values":{"StartRound":9,"EndRound":9,"HealthMultiplier":7.80000019,"AttackMultiplier":2.5999999,"DefenseMultiplier":1}}
+{"row":"round_10","values":{"StartRound":10,"EndRound":0,"HealthMultiplier":8.80000019,"AttackMultiplier":2.79999995,"DefenseMultiplier":1}}

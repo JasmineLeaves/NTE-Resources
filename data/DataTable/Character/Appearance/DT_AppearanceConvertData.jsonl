@@ -1,0 +1,2 @@
+{"kind":"DataTable","object":"/Game/DataTable/Character/Appearance/DT_AppearanceConvertData.DT_AppearanceConvertData","row_type":"/Script/HTGame.AppearanceConvertData","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"Fashion_1019_nighty","values":{"Time":{"MainlandTime":{"Year":2037,"Month":12,"Day":17,"Hour":6,"minute":30,"Second":0},"OverseaTime":{"Year":0,"Month":0,"Day":0,"Hour":0,"minute":0,"Second":0},"OverseaUseUTCTime":true},"TargetFashionID":"Fashion_1019_nighty_Re"}}

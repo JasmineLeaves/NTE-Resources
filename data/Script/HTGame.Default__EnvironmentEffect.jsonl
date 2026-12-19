@@ -1,1 +1,1 @@
-{"kind":"DataAsset","object":"/Script/HTGame.Default__EnvironmentEffect","class":"/Script/HTGame.EnvironmentEffect","is_default":true,"values":{"_super":{"_super":{"NativeClass":{"object":"/Script/HTGame.EnvironmentEffect","index":5679}}},"EnvironmentNiagaraS":[]}}
+{"kind":"DataAsset","object":"/Script/HTGame.Default__EnvironmentEffect","class":"/Script/HTGame.EnvironmentEffect","is_default":true,"values":{"_super":{"_super":{"NativeClass":{"object":"/Script/HTGame.EnvironmentEffect","index":5696}}},"EnvironmentNiagaraS":[]}}

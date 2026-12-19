@@ -6,10 +6,10 @@ Neverness to Everness (异环) merged resource snapshot exported via EbonCore-Du
 
 - Format: `EbonResources-v1` / `MintServerDumperImport-v1`
 - Status: `complete_with_unresolved`
-- Latest `build_sha256`: `8cc26492f4d76a8cf4761eb8b13f853582b5feb02b86eeaca692a48c1f640657`
-- Total merged resources: `32,657`
-- Rows: `189,126`
-- Unresolved references: `535,932`
+- Latest `build_sha256`: `6417e7c8dbfb69ffe097acbb42ff972a19f5b330e6c160a8e1782a903dcb35e3`
+- Total merged resources: `30,546`
+- Rows: `197,385`
+- Unresolved references: `510,748`
 - Merge policy: `later_capture_wins_by_object`
 
 ## Layout

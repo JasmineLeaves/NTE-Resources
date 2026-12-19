@@ -1,1 +1,1 @@
-{"kind":"DataAsset","object":"/Script/HTGame.Default__HTPlankWallSpawnDataAsset","class":"/Script/HTGame.HTPlankWallSpawnDataAsset","is_default":true,"values":{"_super":{"NativeClass":{"object":"/Script/HTGame.HTPlankWallSpawnDataAsset","index":7230}},"PlankWallSpawnInfos":[]}}
+{"kind":"DataAsset","object":"/Script/HTGame.Default__HTPlankWallSpawnDataAsset","class":"/Script/HTGame.HTPlankWallSpawnDataAsset","is_default":true,"values":{"_super":{"NativeClass":{"object":"/Script/HTGame.HTPlankWallSpawnDataAsset","index":7485}},"PlankWallSpawnInfos":[]}}

@@ -1,3 +1,4 @@
 {"kind":"DataTable","object":"/Game/DataAssets/DataAssetSet/Logistics/DT_LogisticsManagerDataTable.DT_LogisticsManagerDataTable","row_type":"/Script/HTGame.HTLogisticsManagerConfig","row_map_offset":48,"layout":"validated_native_candidate"}
 {"row":"1090","values":{"CharacterID":"1090","bEnabled":true}}
 {"row":"1074","values":{"CharacterID":"1074","bEnabled":true}}
+{"row":"1078","values":{"CharacterID":"1078","bEnabled":true}}

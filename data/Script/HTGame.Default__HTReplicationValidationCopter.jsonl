@@ -1,0 +1,1 @@
+{"kind":"ClassDefaults","object":"/Script/HTGame.Default__HTReplicationValidationCopter","class":"/Script/HTGame.HTReplicationValidationCopter","outer":"/Script/HTGame","is_default":true,"coverage":"loaded_reflected_values_only","values":{"_super":{"LastValidationResult":{"ResultType":{"value":0,"name":"EValidationErrorType::VE_NoError"},"bIsComplete":false},"TargetActor":null}}}

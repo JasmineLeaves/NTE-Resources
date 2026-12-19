@@ -1,0 +1,2 @@
+{"kind":"DataTable","object":"/Game/DataTable/BigEater/DT_BigEaterFoodGroup.DT_BigEaterFoodGroup","row_type":"/Script/HTGame.BigEaterFoodGroup","row_map_offset":48,"layout":"validated_native_candidate"}
+{"row":"BigEater_Default","values":{"Describe":"大胃王-默认","FoodWeights":[{"FoodId":"Burger","Weight":38},{"FoodId":"DoubleBurger","Weight":43},{"FoodId":"Salad","Weight":14},{"FoodId":"TomatoBurger","Weight":5}],"ColaFoodId":"Cola","BonusFoodId":"BonusBurgers"}}

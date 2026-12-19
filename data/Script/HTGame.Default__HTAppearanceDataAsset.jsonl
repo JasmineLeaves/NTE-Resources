@@ -1,1 +1,1 @@
-{"kind":"DataAsset","object":"/Script/HTGame.Default__HTAppearanceDataAsset","class":"/Script/HTGame.HTAppearanceDataAsset","is_default":true,"values":{"_super":{"NativeClass":{"object":"/Script/HTGame.HTAppearanceDataAsset","index":5972}},"AudioEventMap":[]}}
+{"kind":"DataAsset","object":"/Script/HTGame.Default__HTAppearanceDataAsset","class":"/Script/HTGame.HTAppearanceDataAsset","is_default":true,"values":{"_super":{"NativeClass":{"object":"/Script/HTGame.HTAppearanceDataAsset","index":5995}},"AudioEventMap":[]}}

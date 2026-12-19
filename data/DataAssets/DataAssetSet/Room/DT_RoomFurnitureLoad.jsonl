@@ -35,6 +35,7 @@
 {"row":"BigFlower0005","values":{"FurnitureLoad":0,"MaxCount":999}}
 {"row":"Figure_eri_01_001","values":{"FurnitureLoad":0,"MaxCount":999}}
 {"row":"Figure_eri_01_002","values":{"FurnitureLoad":0,"MaxCount":999}}
+{"row":"Figure_eri_02_001","values":{"FurnitureLoad":0,"MaxCount":999}}
 {"row":"Figure_maskerrider_01_001","values":{"FurnitureLoad":0,"MaxCount":999}}
 {"row":"Figure_maskerrider_01_002","values":{"FurnitureLoad":0,"MaxCount":999}}
 {"row":"Figure_maskerrider_02_001","values":{"FurnitureLoad":0,"MaxCount":999}}
@@ -384,6 +385,8 @@
 {"row":"Figure_mingyinlin_01","values":{"FurnitureLoad":0,"MaxCount":999}}
 {"row":"Figure_yeermu_01","values":{"FurnitureLoad":0,"MaxCount":999}}
 {"row":"Figure_exe_01","values":{"FurnitureLoad":0,"MaxCount":999}}
+{"row":"Figure_Nitsa_01","values":{"FurnitureLoad":0,"MaxCount":999}}
+{"row":"Figure_Eri_01","values":{"FurnitureLoad":0,"MaxCount":999}}
 {"row":"Furniture_carpet001","values":{"FurnitureLoad":5,"MaxCount":999}}
 {"row":"Furniture_carpet002","values":{"FurnitureLoad":5,"MaxCount":999}}
 {"row":"Furniture_carpet003","values":{"FurnitureLoad":5,"MaxCount":999}}
