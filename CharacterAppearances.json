@@ -1,7 +1,7 @@
 {
   "Sources": {
-    "DT_AppearanceData.jsonl": "1cfbeac1111355c08768f641031be4da2ab54d97f6c34772ad4746e19f0b5ddb",
-    "DT_DefaultAppearanceData.jsonl": "0bcf4ffc5d38468acff1c2cbea16f22a392cf8e61bf03cb561199a0fee9559e0"
+    "DT_AppearanceData.jsonl": "c8c5fb554af600ac8262b47d267fbf74ea47415421e489a10cfa0647b8f169d4",
+    "DT_DefaultAppearanceData.jsonl": "d98bc3da4397a49f8f0a86a433bd59cbd630086ce6faed96c0c348cd68540ddc"
   },
   "DefaultFashions": {
     "1003": "Fashion_1003_0",
@@ -17,6 +17,7 @@
     "1036": "Fashion_1036_0",
     "1039": "Fashion_1039_0",
     "1042": "Fashion_1042_0",
+    "1044": "Fashion_1044_0",
     "1046": "Fashion_1046_0",
     "1051": "Fashion_1051_0",
     "1052": "Fashion_1052_0",
@@ -30,7 +31,9 @@
     "1074": "Fashion_1074_0",
     "1075": "Fashion_1075_0",
     "1076": "Fashion_1076_0",
-    "1090": "Fashion_1090_0"
+    "1078": "Fashion_1078_0",
+    "1090": "Fashion_1090_0",
+    "1096": "Fashion_1096_0"
   },
   "CharacterFashions": {
     "1003": [
@@ -61,6 +64,7 @@
       "Fashion_1019_0",
       "Fashion_1019_1",
       "Fashion_1019_nighty",
+      "Fashion_1019_nighty_Re",
       "Fashion_1019_rpg_level1",
       "Fashion_1019_rpg_level2",
       "Fashion_1019_rpg_level3",
@@ -101,6 +105,12 @@
       "Fashion_1042_2",
       "Fashion_1042_nighty",
       "Fashion_1042_nighty_Balatrolike_CutIn"
+    ],
+    "1044": [
+      "Fashion_1044_0",
+      "Fashion_1044_1",
+      "Fashion_1044_2",
+      "Fashion_1044_nighty"
     ],
     "1046": [
       "Fashion_1046_0",
@@ -192,11 +202,21 @@
       "Fashion_1076_nighty",
       "Fashion_1076_rpg_level1"
     ],
+    "1078": [
+      "Fashion_1078_0",
+      "Fashion_1078_1",
+      "Fashion_1078_2",
+      "Fashion_1078_3",
+      "Fashion_1078_nighty"
+    ],
     "1090": [
       "Fashion_1090_0",
       "Fashion_1090_1",
       "Fashion_1090_2",
       "Fashion_1090_nighty"
+    ],
+    "1096": [
+      "Fashion_1096_0"
     ]
   },
   "OtherAppearances": [
@@ -204,6 +224,7 @@
     "Fashion_Glide_1010",
     "Fashion_Glide_1036",
     "Fashion_Glide_1042",
+    "Fashion_Glide_1044",
     "Fashion_Glide_1052",
     "Fashion_Glide_1057",
     "Fashion_Glide_1070",
@@ -212,6 +233,7 @@
     "Fashion_Glide_1074",
     "Fashion_Glide_1075",
     "Fashion_Glide_1076",
+    "Fashion_Glide_1078",
     "Fashion_Glide_1090",
     "Fashion_Glide_all_1",
     "Fashion_Glide_all_2",

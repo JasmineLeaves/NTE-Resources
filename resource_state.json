@@ -3,7 +3,7 @@
   "status": "complete_with_unresolved",
   "success": true,
   "build_sha256": "6417e7c8dbfb69ffe097acbb42ff972a19f5b330e6c160a8e1782a903dcb35e3",
-  "resources": 30546,
-  "unresolved": 510748,
-  "rows": 197385
+  "resources": 40385,
+  "unresolved": 610176,
+  "rows": 197393
 }
